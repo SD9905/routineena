@@ -3,29 +3,47 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Routineena | Care, in a rhythm.</title>
+  <title>Routineena | عناية تتكرر… بذكاء</title>
   <meta name="description" content="Routineena: أساسيات عناية شهرية باختيار واضح وبدون مبالغة. فيتامينات، عناية شخصية، ومستلزمات يومية — مع إفصاح كامل عن الروابط التابعة.">
-  <meta property="og:title" content="Routineena | Care, in a rhythm.">
+  <meta property="og:title" content="Routineena | عناية تتكرر… بذكاء">
   <meta property="og:description" content="أساسيات شهرية للبيت والعيلة، باختيار واضح وبدون مبالغة.">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:image" content="https://raw.githubusercontent.com/SD9905/routineena/main/site/assets/og-cover.png">
   <meta name="theme-color" content="#16382E">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2731%27 fill=%27%23C76E4B%27/%3E%3Cpath d=%27M32 15v34M15 32h34M20 20l24 24M44 20L20 44%27 stroke=%27%23F8F2E8%27 stroke-width=%274.5%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&family=Tajawal:wght@400;500;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&family=Tajawal:wght@400;500;700;800&family=DM+Sans:wght@400;500;600;700&family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <script>
+    (function(){
+      var keys=['ar','en','he'];
+      try{
+        var q=new URLSearchParams(location.search).get('lang');
+        var s=localStorage.getItem('routineena-lang-v1');
+        var l=(q&&keys.indexOf(q)>-1)?q:((s&&keys.indexOf(s)>-1)?s:'ar');
+        document.documentElement.lang=l;
+        document.documentElement.dir=(l==='en')?'ltr':'rtl';
+      }catch(e){}
+    })();
+  </script>
   <style>
     :root{
+      --font-body:'Tajawal',system-ui,sans-serif;--font-head:'Tajawal',system-ui,sans-serif;
       --ink:#193B31;--forest:#16382E;--forest-2:#244C3F;--cream:#F7F0E4;--paper:#FFFCF7;
       --sage:#A8B99A;--sage-soft:#DDE4D3;--peach:#EDC4A9;--terra:#D26A4A;--gold:#E3B263;
       --muted:rgba(32,56,45,.67);--line:rgba(32,56,45,.11);--radius:34px;
       --shadow:0 24px 60px rgba(32,56,45,.10);
     }
+    html[lang="en"]{--font-body:'DM Sans',system-ui,sans-serif;--font-head:'Fraunces',Georgia,serif}
+    html[lang="he"]{--font-body:'Heebo',system-ui,sans-serif;--font-head:'Heebo',system-ui,sans-serif}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
-    body{font-family:'Tajawal',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
+    body{font-family:var(--font-body);background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
     body:before{content:"";position:fixed;inset:0;z-index:-2;background:
       radial-gradient(circle at 8% 3%,rgba(232,194,172,.45),transparent 28%),
       radial-gradient(circle at 95% 18%,rgba(170,184,156,.30),transparent 26%),var(--cream)}
+    h1,h2,h3{font-family:var(--font-head)}
     a{color:inherit;text-decoration:none}
     button{font:inherit}
     .en{font-family:'DM Sans',sans-serif;direction:ltr;text-transform:uppercase;letter-spacing:.24em}
@@ -37,42 +55,56 @@
     .brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces',serif;font-variation-settings:'opsz' 144,'wght' 620,'SOFT' 100,'WONK' 0;font-weight:620;font-size:33px;letter-spacing:-.03em;direction:ltr;flex:0 0 auto}
     .brand .star{width:44px;height:44px;flex:0 0 auto}
     .brand small{font-family:'DM Sans';font-size:10px;font-weight:600;letter-spacing:.23em;text-transform:uppercase;color:var(--terra);display:block;line-height:1;margin-top:2px}
-    .links{display:flex;align-items:center;gap:28px;font-size:19px;font-weight:500;color:rgba(32,56,45,.72)}
-    .links a{position:relative;padding:8px 0}
+    .links{display:flex;align-items:center;gap:clamp(14px,2vw,28px);font-size:18px;font-weight:500;color:rgba(32,56,45,.72)}
+    .links a{position:relative;padding:8px 0;white-space:nowrap}
     .links a:after{content:"";position:absolute;right:0;left:0;bottom:2px;height:2px;border-radius:2px;background:var(--terra);transform:scaleX(0);transform-origin:right;transition:.25s}
     .links a:hover:after{transform:scaleX(1)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;border-radius:999px;padding:14px 26px;font-size:19px;font-weight:700;background:var(--forest);color:var(--cream);box-shadow:0 12px 24px rgba(33,61,50,.16);transition:transform .2s,box-shadow .2s,background .2s}
+    html[dir="ltr"] .links a:after{transform-origin:left}
+    .nav-actions{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+    .lang-switch{direction:ltr;display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(32,56,45,.07);border:1px solid rgba(32,56,45,.08)}
+    .lang-btn{appearance:none;border:0;background:transparent;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;line-height:1;padding:8px 11px;border-radius:999px;color:rgba(32,56,45,.66);transition:background .2s,color .2s}
+    .lang-btn:hover{color:var(--forest);background:rgba(255,252,247,.6)}
+    .lang-btn[aria-pressed="true"]{background:var(--forest);color:var(--cream);box-shadow:0 4px 10px rgba(33,61,50,.18)}
+    .lang-btn:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;border-radius:999px;padding:14px 26px;font-size:19px;font-weight:700;background:var(--forest);color:var(--cream);box-shadow:0 12px 24px rgba(33,61,50,.16);transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
     .btn:hover{transform:translateY(-2px);box-shadow:0 18px 30px rgba(33,61,50,.22)}
     .btn.light{background:var(--cream);color:var(--forest)}
     .btn.outline{background:transparent;color:var(--forest);border:1.5px solid rgba(32,56,45,.22);box-shadow:none}
     .btn.small{padding:10px 20px;font-size:17px}
+    .nav-actions .btn.small{font-size:16px;padding:10px 18px}
+    .btn:focus-visible,.social:focus-visible,.links a:focus-visible,.brand:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
     /* Hero */
     .hero{padding:74px 0 56px}
     .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:50px}
     .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:18px;font-weight:700;color:var(--terra);margin-bottom:20px}
     .eyebrow .star{width:35px;height:35px}
     h1{font-size:clamp(58px,7vw,100px);line-height:1.05;letter-spacing:-.035em;font-weight:800}
+    html[lang="en"] h1{font-size:clamp(46px,5vw,74px)}
+    html[lang="he"] h1{font-size:clamp(48px,6.2vw,86px);letter-spacing:0}
+    html[lang="he"] h2{letter-spacing:0}
     h1 em{font-style:normal;color:var(--terra)}
     .hero p.lead{font-size:clamp(21px,2vw,27px);line-height:1.65;color:var(--muted);max-width:590px;margin-top:26px}
     .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px}
     .hero-note{display:flex;align-items:center;gap:10px;font-size:16px;color:var(--muted);margin-top:24px}
-    .hero-note .dot{width:10px;height:10px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 6px rgba(199,110,75,.13)}
+    .hero-note .dot{width:10px;height:10px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 6px rgba(199,110,75,.13);flex:0 0 auto}
     .hero-art{position:relative;background:var(--forest);border-radius:46px;padding:30px;box-shadow:0 36px 80px rgba(33,61,50,.26);overflow:hidden;min-height:530px;display:flex;flex-direction:column;justify-content:space-between;color:var(--cream)}
     .hero-art:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:rgba(232,194,172,.15);top:-110px;left:-100px}
     .hero-art:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;border:1.5px solid rgba(248,242,232,.11);bottom:-210px;right:-150px}
-    .art-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+    .art-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
     .art-top span:first-child{font-size:18px;font-weight:700;color:var(--peach)}
     .art-tag{border:1.5px solid rgba(248,242,232,.2);border-radius:999px;padding:7px 16px;font-size:15px;color:rgba(248,242,232,.8)}
     .art-svg{position:relative;z-index:1;width:100%;max-width:520px;margin:8px auto 0}
-    .art-bottom{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1;font-size:16px;color:rgba(248,242,232,.68)}
+    .art-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1;font-size:16px;color:rgba(248,242,232,.68)}
     .art-bottom b{color:var(--cream);font-weight:700}
     /* Values strip */
     .strip{border-block:1px solid var(--line);padding:20px 0;overflow:hidden}
     .strip-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:19px;font-weight:700}
+    html[lang="en"] .strip-inner{font-size:17px;gap:16px}
     .strip-item{display:flex;align-items:center;gap:10px}
-    .strip-item .mini{width:28px;height:28px;border-radius:50%;background:var(--peach);display:grid;place-items:center;font-size:16px;color:var(--forest)}
+    .strip-item .mini{width:28px;height:28px;border-radius:50%;background:var(--peach);display:grid;place-items:center;font-size:16px;color:var(--forest);flex:0 0 auto}
     /* Sections */
     section{padding:86px 0}
+    section[id]{scroll-margin-top:60px}
     .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px}
     .kicker{font-size:18px;font-weight:700;color:var(--terra);margin-bottom:12px}
     h2{font-size:clamp(39px,4.6vw,64px);line-height:1.14;font-weight:800;letter-spacing:-.025em}
@@ -98,7 +130,7 @@
     .pick h3{font-size:34px;font-weight:800;line-height:1.2}
     .pick .latin{font-weight:700;color:var(--peach);font-size:19px;margin-bottom:5px}
     .pick p{color:rgba(248,242,232,.65);font-size:18px;line-height:1.6;margin-top:9px;flex:1}
-    .pick .pick-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding-top:18px;border-top:1px solid rgba(248,242,232,.12)}
+    .pick .pick-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px;padding-top:18px;border-top:1px solid rgba(248,242,232,.12)}
     .badge{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:8px 15px;font-size:15px;font-weight:700;background:rgba(248,242,232,.10);color:rgba(248,242,232,.8)}
     .badge.terra{background:var(--terra);color:var(--cream)}
     .pick a.small{font-size:17px;color:var(--peach);font-weight:700}
@@ -114,13 +146,13 @@
     .check-item input:checked{background:var(--forest);border-color:var(--forest)}
     .check-item input:checked:after{content:"✓";color:var(--cream);font-size:17px;line-height:1;font-family:'DM Sans';font-weight:700}
     .check-item:has(input:checked){background:rgba(170,184,156,.24);border-color:rgba(33,61,50,.12)}
-    .check-panel-foot{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:20px}
+    .check-panel-foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-top:20px}
     .progress{font-size:16px;color:var(--muted)}
     .check-note{font-size:16px;color:var(--muted);line-height:1.6;margin-top:14px}
     /* Buyer questions */
     .questions{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
     .q-card{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:25px;position:relative}
-    .q-num{font-family:'DM Sans';font-size:52px;font-weight:300;color:var(--terra);line-height:1}
+    .q-num{font-family:'DM Sans';direction:ltr;text-align:start;font-size:52px;font-weight:300;color:var(--terra);line-height:1}
     .q-card h3{font-size:27px;line-height:1.35;font-weight:800;margin-top:16px}
     .q-card p{font-size:18px;color:var(--muted);margin-top:8px}
     /* Disclosure */
@@ -145,7 +177,12 @@
     .reveal{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s ease}
     .reveal.in{opacity:1;transform:none}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
-    @media(max-width:980px){
+    @media(max-width:1120px){
+      .nav{gap:16px}
+      .links{gap:12px;font-size:16px}
+      .nav-actions .btn.small{font-size:15px;padding:9px 15px}
+    }
+    @media(max-width:1080px){
       .links{display:none}.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:34px}
       .hero-art{min-height:480px}.why-grid,.picks,.questions{grid-template-columns:1fr}
       .check-grid{grid-template-columns:1fr;gap:24px}.disclosure{grid-template-columns:1fr}
@@ -153,7 +190,9 @@
     }
     @media(max-width:600px){
       .wrap{width:min(100% - 28px,1180px)}.top{padding:10px 0}.brand{font-size:27px}.brand .star{width:38px;height:38px}
-      .nav>.btn{display:none}.hero{padding:38px 0 40px}.hero-art{padding:22px;border-radius:32px;min-height:430px}
+      .nav{flex-wrap:wrap;gap:10px 12px}.nav-actions .btn{display:none}.lang-btn{padding:7px 9px;font-size:12px}
+      .hero{padding:38px 0 40px}.hero-art{padding:22px;border-radius:32px;min-height:430px}
+      .art-bottom{font-size:15px;gap:8px}
       .hero-actions .btn{flex:1}.strip-inner{justify-content:flex-start;font-size:17px;gap:14px 20px}
       section{padding:60px 0}.picks-section{border-radius:34px;margin-inline:10px}.pick{padding:23px;min-height:0}
       .check-items{grid-template-columns:1fr}.check-panel{padding:20px}.disclosure{padding:28px;border-radius:30px;margin-bottom:52px}
@@ -168,17 +207,24 @@
 <body>
   <header class="top">
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Routineena - Home">
+      <a class="brand" href="#top" aria-label="Routineena — الرئيسية" data-aria-key="brand.home">
         <svg class="star" viewBox="0 0 512 512" aria-hidden="true"><path d="M408.9 375.4 A194 194 0 1 1 359.8 91.4" fill="none" stroke="#829A86" stroke-width="11" stroke-linecap="round"/><circle cx="447" cy="222.3" r="28" fill="#D26A4A"/><path d="M170 376 V160 C170 150 178 142 188 142 H252 C300 142 336 168 336 212 C336 256 300 284 252 284 H170" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/><path d="M246 284 L334 376" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round"/></svg>
         <span>Routineena<small>Care, in a rhythm</small></span>
       </a>
-      <nav class="links" aria-label="التنقل">
-        <a href="#why">لماذا نحن؟</a>
-        <a href="#picks">اختيارات الشهر</a>
-        <a href="#checklist">قائمة التعبئة</a>
-        <a href="#disclosure">الإفصاح</a>
+      <nav class="links" aria-label="التنقل" data-aria-key="nav.aria">
+        <a href="#why" data-i18n="nav.why">لماذا نحن؟</a>
+        <a href="#picks" data-i18n="nav.picks">اختيارات الشهر</a>
+        <a href="#checklist" data-i18n="nav.checklist">قائمة التعبئة</a>
+        <a href="#disclosure" data-i18n="nav.disclosure">الإفصاح</a>
       </nav>
-      <a class="btn small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener">تابعينا على فيسبوك</a>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language" dir="ltr">
+          <button type="button" class="lang-btn" data-lang="ar" lang="ar" aria-label="العربية" aria-pressed="true">AR</button>
+          <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="he" lang="he" aria-label="עברית" aria-pressed="false">HE</button>
+        </div>
+        <a class="btn small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="cta.follow">تابعينا على فيسبوك</a>
+      </div>
     </div>
   </header>
 
@@ -186,17 +232,17 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <div class="eyebrow"><svg class="star" viewBox="0 0 512 512" aria-hidden="true"><path d="M408.9 375.4 A194 194 0 1 1 359.8 91.4" fill="none" stroke="#829A86" stroke-width="11" stroke-linecap="round"/><circle cx="447" cy="222.3" r="28" fill="#D26A4A"/><path d="M170 376 V160 C170 150 178 142 188 142 H252 C300 142 336 168 336 212 C336 256 300 284 252 284 H170" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/><path d="M246 284 L334 376" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round"/></svg> عناية شهرية باختيار أذكى</div>
-          <h1>عناية تتكرر…<br><em>بذكاء.</em></h1>
-          <p class="lead">أساسيات شهرية للبيت والعيلة: فيتامينات، عناية شخصية، ومستلزمات يومية. نضيّق الخيارات عليك، نشرح ليش اخترناها، ونخبرك بصراحة إذا كان الرابط تابعاً.</p>
+          <div class="eyebrow"><svg class="star" viewBox="0 0 512 512" aria-hidden="true"><path d="M408.9 375.4 A194 194 0 1 1 359.8 91.4" fill="none" stroke="#829A86" stroke-width="11" stroke-linecap="round"/><circle cx="447" cy="222.3" r="28" fill="#D26A4A"/><path d="M170 376 V160 C170 150 178 142 188 142 H252 C300 142 336 168 336 212 C336 256 300 284 252 284 H170" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/><path d="M246 284 L334 376" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round"/></svg> <span data-i18n="hero.eyebrow">عناية شهرية باختيار أذكى</span></div>
+          <h1 data-i18n="hero.title">عناية تتكرر…<br><em>بذكاء.</em></h1>
+          <p class="lead" data-i18n="hero.lead">أساسيات شهرية للبيت والعيلة: فيتامينات، عناية شخصية، ومستلزمات يومية. نضيّق الخيارات عليك، نشرح ليش اخترناها، ونخبرك بصراحة إذا كان الرابط تابعاً.</p>
           <div class="hero-actions">
-            <a class="btn" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener">تابعينا على فيسبوك</a>
-            <a class="btn outline" href="#picks">اختيارات الشهر</a>
+            <a class="btn" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="cta.follow">تابعينا على فيسبوك</a>
+            <a class="btn outline" href="#picks" data-i18n="hero.ctaPicks">اختيارات الشهر</a>
           </div>
-          <div class="hero-note"><span class="dot"></span><span>الحسابات الجديدة قيد التجهيز — فيسبوك متاح الآن.</span></div>
+          <div class="hero-note"><span class="dot"></span><span data-i18n="hero.note">الحسابات الجديدة قيد التجهيز — فيسبوك متاح الآن.</span></div>
         </div>
-        <div class="hero-art" aria-label="رسم توضيحي لمنتجات Routineena الشهرية">
-          <div class="art-top"><span>شنطة الشهر</span><span class="art-tag">بدون مبالغة</span></div>
+        <div class="hero-art" aria-label="رسم توضيحي لمنتجات Routineena الشهرية" data-aria-key="hero.artAria">
+          <div class="art-top"><span data-i18n="art.top">شنطة الشهر</span><span class="art-tag" data-i18n="art.tag">بدون مبالغة</span></div>
           <svg class="art-svg" viewBox="0 0 700 420" aria-hidden="true">
             <circle cx="390" cy="185" r="168" fill="#EDC4A9" opacity=".86"/>
             <ellipse cx="346" cy="375" rx="286" ry="20" fill="#0D1E17" opacity=".3"/>
@@ -207,7 +253,7 @@
               <rect x="108" y="135" width="190" height="232" rx="37" fill="#E3B263"/>
               <rect x="132" y="206" width="143" height="116" rx="19" fill="#FFFCF7"/>
               <text x="203" y="272" text-anchor="middle" font-family="DM Sans" font-size="51" font-weight="700" fill="#193B31">D3</text>
-              <text x="203" y="302" text-anchor="middle" font-family="Tajawal" font-size="18" fill="#193B31">فيتامين يومي</text>
+              <text id="artLabel" x="203" y="302" text-anchor="middle" font-family="Tajawal" font-size="18" fill="#193B31">فيتامين يومي</text>
               <circle cx="143" cy="172" r="8" fill="#16382E"/>
             </g>
             <g>
@@ -225,41 +271,41 @@
               <path d="M533 329 q17 -9 34 0" fill="none" stroke="#A8B99A" stroke-width="4.5" stroke-linecap="round"/>
             </g>
           </svg>
-          <div class="art-bottom"><span>٣ اختيارات فقط</span><span dir="ltr"><b>Routineena</b> · @routineena</span></div>
+          <div class="art-bottom"><span data-i18n="art.count">٣ اختيارات فقط</span><span dir="ltr"><b>Routineena</b> · @routineena</span></div>
         </div>
       </div>
     </section>
 
     <div class="strip">
       <div class="wrap strip-inner">
-        <div class="strip-item"><span class="mini">✓</span> منتجات شهرية متجددة</div>
-        <div class="strip-item"><span class="mini">✓</span> اختيار قبل الشراء</div>
-        <div class="strip-item"><span class="mini">✓</span> إفصاح واضح عن العمولة</div>
-        <div class="strip-item"><span class="mini">✓</span> بدون وعود خارقة</div>
+        <div class="strip-item"><span class="mini">✓</span> <span data-i18n="strip.1">منتجات شهرية متجددة</span></div>
+        <div class="strip-item"><span class="mini">✓</span> <span data-i18n="strip.2">اختيار قبل الشراء</span></div>
+        <div class="strip-item"><span class="mini">✓</span> <span data-i18n="strip.3">إفصاح واضح عن العمولة</span></div>
+        <div class="strip-item"><span class="mini">✓</span> <span data-i18n="strip.4">بدون وعود خارقة</span></div>
       </div>
     </div>
 
     <section id="why">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><div class="kicker">ليش Routineena؟</div><h2>مش صفحة عروض…<br><em>صفحة قرار.</em></h2></div>
-          <p>في كل شهر بتعيدي تعبئة الرف: فيتامينات، عناية، ومستلزمات. مهمتنا نخليك تختاري أسرع وأذكى، بدون ما تغرقي بعشرات الروابط والخصومات.</p>
+          <div><div class="kicker" data-i18n="why.kicker">ليش Routineena؟</div><h2 data-i18n="why.title">مش صفحة عروض…<br><em>صفحة قرار.</em></h2></div>
+          <p data-i18n="why.lead">في كل شهر بتعيدي تعبئة الرف: فيتامينات، عناية، ومستلزمات. مهمتنا نخليك تختاري أسرع وأذكى، بدون ما تغرقي بعشرات الروابط والخصومات.</p>
         </div>
         <div class="why-grid">
           <article class="why-card reveal">
             <div class="why-icon">01</div>
-            <h3>شهرياً</h3>
-            <p>نركّز على المنتجات الاستهلاكية اللي ترجع كل شهر، مش الصفقة الموسمية اللي بتنسى.</p>
+            <h3 data-i18n="why.1.title">شهرياً</h3>
+            <p data-i18n="why.1.text">نركّز على المنتجات الاستهلاكية اللي ترجع كل شهر، مش الصفقة الموسمية اللي بتنسى.</p>
           </article>
           <article class="why-card reveal">
             <div class="why-icon">02</div>
-            <h3>بعناية</h3>
-            <p>نقارن المكوّنات، السمعة، والسعر قبل ما نقترح. وإذا ما اقتنعنا، ما بننشر الرابط.</p>
+            <h3 data-i18n="why.2.title">بعناية</h3>
+            <p data-i18n="why.2.text">نقارن المكوّنات، السمعة، والسعر قبل ما نقترح. وإذا ما اقتنعنا، ما بننشر الرابط.</p>
           </article>
           <article class="why-card reveal">
             <div class="why-icon">03</div>
-            <h3>بشفافية</h3>
-            <p>نخبرك إذا كنا نربح عمولة من الرابط، وليش اخترنا المنتج — وليش تجاهلنا غيره.</p>
+            <h3 data-i18n="why.3.title">بشفافية</h3>
+            <p data-i18n="why.3.text">نخبرك إذا كنا نربح عمولة من الرابط، وليش اخترنا المنتج — وليش تجاهلنا غيره.</p>
           </article>
         </div>
       </div>
@@ -268,8 +314,8 @@
     <section id="picks" class="picks-section">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><div class="kicker">اختيارات الشهر</div><h2>٣ أساسيات…<br>تستاهل التكرار.</h2></div>
-          <p>نبدأ بأشهر ثلاث احتياجات يومية قابلة للتكرار. الروابط التابعة بتتفعّل بعد الموافقة على برنامج العمولة — وما رح ننشر رابط قبل ما نتأكد إنه يشتغل صح.</p>
+          <div><div class="kicker" data-i18n="picks.kicker">اختيارات الشهر</div><h2 data-i18n="picks.title">٣ أساسيات…<br>تستاهل التكرار.</h2></div>
+          <p data-i18n="picks.lead">نبدأ بأشهر ثلاث احتياجات يومية قابلة للتكرار. الروابط التابعة بتتفعّل بعد الموافقة على برنامج العمولة — وما رح ننشر رابط قبل ما نتأكد إنه يشتغل صح.</p>
         </div>
         <div class="picks">
           <article class="pick reveal">
@@ -277,57 +323,57 @@
               <svg width="150" height="170" viewBox="0 0 150 170" aria-hidden="true"><rect x="57" y="10" width="38" height="25" rx="7" fill="#EDC4A9"/><rect x="49" y="28" width="54" height="22" rx="7" fill="#EDC4A9"/><rect x="29" y="45" width="94" height="118" rx="26" fill="#E3B263"/><rect x="45" y="75" width="62" height="61" rx="14" fill="#FFFCF7"/><text x="76" y="115" text-anchor="middle" font-family="DM Sans" font-size="31" font-weight="700" fill="#193B31">D3</text></svg>
             </div>
             <div class="latin en">Vitamin D3</div>
-            <h3>فيتامين D3</h3>
-            <p>أساس يومي شائع للعائلة. نبدأ فيه لأنه سعر دخول منخفض وعادة تكراره سهلة — بعد استشارة مختص إذا عندك حالة صحية.</p>
-            <div class="pick-foot"><span class="badge terra">اختيار الشهر</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener">التفاصيل قريباً ←</a></div>
+            <h3 data-i18n="pick1.title">فيتامين D3</h3>
+            <p data-i18n="pick1.text">أساس يومي شائع للعائلة. نبدأ فيه لأنه سعر دخول منخفض وعادة تكراره سهلة — بعد استشارة مختص إذا عندك حالة صحية.</p>
+            <div class="pick-foot"><span class="badge terra" data-i18n="badge.month">اختيار الشهر</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="pick.details">التفاصيل قريباً ←</a></div>
           </article>
           <article class="pick reveal">
             <div class="pick-visual">
               <svg width="165" height="170" viewBox="0 0 165 170" aria-hidden="true"><rect x="29" y="48" width="107" height="44" rx="15" fill="#D26A4A"/><rect x="33" y="82" width="99" height="82" rx="23" fill="#A8B99A"/><rect x="49" y="99" width="67" height="50" rx="13" fill="#FFFCF7"/><text x="82" y="132" text-anchor="middle" font-family="DM Sans" font-size="27" font-weight="700" fill="#193B31">Ω-3</text></svg>
             </div>
             <div class="latin en">Omega 3</div>
-            <h3>أوميغا 3</h3>
-            <p>خيار شهري مناسب لروتين العائلة. الأهم عندنا: مصدر واضح، شهادة نقاء، وسعر عادل للجرعة.</p>
-            <div class="pick-foot"><span class="badge">اختيار شهري</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener">التفاصيل قريباً ←</a></div>
+            <h3 data-i18n="pick2.title">أوميغا 3</h3>
+            <p data-i18n="pick2.text">خيار شهري مناسب لروتين العائلة. الأهم عندنا: مصدر واضح، شهادة نقاء، وسعر عادل للجرعة.</p>
+            <div class="pick-foot"><span class="badge" data-i18n="badge.monthly">اختيار شهري</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="pick.details">التفاصيل قريباً ←</a></div>
           </article>
           <article class="pick reveal">
             <div class="pick-visual">
               <svg width="150" height="170" viewBox="0 0 150 170" aria-hidden="true"><rect x="54" y="14" width="42" height="27" rx="7" fill="#EDC4A9"/><rect x="44" y="32" width="62" height="22" rx="7" fill="#EDC4A9"/><rect x="28" y="49" width="94" height="114" rx="26" fill="#D26A4A"/><rect x="45" y="77" width="60" height="63" rx="14" fill="#FFFCF7"/><text x="75" y="119" text-anchor="middle" font-family="DM Sans" font-size="31" font-weight="700" fill="#193B31">Mg</text></svg>
             </div>
             <div class="latin en">Magnesium</div>
-            <h3>مغنيسيوم</h3>
-            <p>مكمّل شائع ضمن روتين المساء. ننبّه: النوع والجرعة مش واحد للكل، والقرار الأفضل يكون مع مختص.</p>
-            <div class="pick-foot"><span class="badge">اختيار شهري</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener">التفاصيل قريباً ←</a></div>
+            <h3 data-i18n="pick3.title">مغنيسيوم</h3>
+            <p data-i18n="pick3.text">مكمّل شائع ضمن روتين المساء. ننبّه: النوع والجرعة مش واحد للكل، والقرار الأفضل يكون مع مختص.</p>
+            <div class="pick-foot"><span class="badge" data-i18n="badge.monthly">اختيار شهري</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="pick.details">التفاصيل قريباً ←</a></div>
           </article>
         </div>
-        <div class="pick-note"><span>✦</span><span><strong>تنبيه:</strong> المحتوى هنا معلومات عامة وليس تشخيصاً أو وصفة طبية. المنتجات التابعة تُضاف فقط بعد مراجعة المكوّنات والتأكد من توفر الشحن إلى منطقتك.</span></div>
+        <div class="pick-note"><span>✦</span><span data-i18n="picks.note"><strong>تنبيه:</strong> المحتوى هنا معلومات عامة وليس تشخيصاً أو وصفة طبية. المنتجات التابعة تُضاف فقط بعد مراجعة المكوّنات والتأكد من توفر الشحن إلى منطقتك.</span></div>
       </div>
     </section>
 
     <section id="checklist">
       <div class="wrap check-grid">
         <div class="check-intro reveal">
-          <div class="kicker">أداة مجانية</div>
-          <h2>قائمة إعادة<br><em>تعبئة الرف.</em></h2>
-          <p>علّمي على اللي ناقص عندك هالشهر. القائمة بتنحفظ على جهازك، وفي زر طباعة إذا حبيتِ تعلّقيها على الثلاجة.</p>
-          <a class="btn outline" href="#picks" style="margin-top:24px">شوفي اختياراتنا</a>
+          <div class="kicker" data-i18n="check.kicker">أداة مجانية</div>
+          <h2 data-i18n="check.title">قائمة إعادة<br><em>تعبئة الرف.</em></h2>
+          <p data-i18n="check.lead">علّمي على اللي ناقص عندك هالشهر. القائمة بتنحفظ على جهازك، وفي زر طباعة إذا حبيتِ تعلّقيها على الثلاجة.</p>
+          <a class="btn outline" href="#picks" style="margin-top:24px" data-i18n="check.cta">شوفي اختياراتنا</a>
         </div>
         <div class="check-panel reveal">
           <div class="check-items" id="checkItems">
-            <label class="check-item"><input type="checkbox" data-key="d3"><span>فيتامين D3</span></label>
-            <label class="check-item"><input type="checkbox" data-key="omega3"><span>أوميغا 3</span></label>
-            <label class="check-item"><input type="checkbox" data-key="magnesium"><span>مغنيسيوم</span></label>
-            <label class="check-item"><input type="checkbox" data-key="sunscreen"><span>واقي شمس</span></label>
-            <label class="check-item"><input type="checkbox" data-key="moisturizer"><span>مرطب يومي</span></label>
-            <label class="check-item"><input type="checkbox" data-key="shampoo"><span>شامبو لطيف</span></label>
-            <label class="check-item"><input type="checkbox" data-key="toothpaste"><span>معجون أسنان</span></label>
-            <label class="check-item"><input type="checkbox" data-key="tissues"><span>مناديل ورقية</span></label>
+            <label class="check-item"><input type="checkbox" data-key="d3"><span data-i18n="check.d3">فيتامين D3</span></label>
+            <label class="check-item"><input type="checkbox" data-key="omega3"><span data-i18n="check.omega3">أوميغا 3</span></label>
+            <label class="check-item"><input type="checkbox" data-key="magnesium"><span data-i18n="check.magnesium">مغنيسيوم</span></label>
+            <label class="check-item"><input type="checkbox" data-key="sunscreen"><span data-i18n="check.sunscreen">واقي شمس</span></label>
+            <label class="check-item"><input type="checkbox" data-key="moisturizer"><span data-i18n="check.moisturizer">مرطب يومي</span></label>
+            <label class="check-item"><input type="checkbox" data-key="shampoo"><span data-i18n="check.shampoo">شامبو لطيف</span></label>
+            <label class="check-item"><input type="checkbox" data-key="toothpaste"><span data-i18n="check.toothpaste">معجون أسنان</span></label>
+            <label class="check-item"><input type="checkbox" data-key="tissues"><span data-i18n="check.tissues">مناديل ورقية</span></label>
           </div>
           <div class="check-panel-foot">
             <span class="progress" id="progress">0 من 8 مختارة</span>
-            <button class="btn small outline" type="button" id="printBtn">طباعة القائمة</button>
+            <button class="btn small outline" type="button" id="printBtn" data-i18n="check.print">طباعة القائمة</button>
           </div>
-          <p class="check-note">ملاحظة: القائمة للتنظيم فقط، وليست وصفة طبية. اختاري حسب احتياجك واستشارة المختص عند اللزوم.</p>
+          <p class="check-note" data-i18n="check.note">ملاحظة: القائمة للتنظيم فقط، وليست وصفة طبية. اختاري حسب احتياجك واستشارة المختص عند اللزوم.</p>
         </div>
       </div>
     </section>
@@ -335,13 +381,13 @@
     <section id="questions" style="padding-top:0">
       <div class="wrap">
         <div class="section-head reveal">
-          <div><div class="kicker">قبل أي شراء</div><h2>٣ أسئلة…<br><em>تستاهل دقيقة.</em></h2></div>
-          <p>هالأسئلة بتوفّر عليك فلوس وندم أكثر من أي خصم.</p>
+          <div><div class="kicker" data-i18n="questions.kicker">قبل أي شراء</div><h2 data-i18n="questions.title">٣ أسئلة…<br><em>تستاهل دقيقة.</em></h2></div>
+          <p data-i18n="questions.lead">هالأسئلة بتوفّر عليك فلوس وندم أكثر من أي خصم.</p>
         </div>
         <div class="questions">
-          <article class="q-card reveal"><div class="q-num">01</div><h3>هل عندي نقص فعلاً؟</h3><p>الإعلان مش تشخيص. اسألي مختصاً قبل ما تبدأين أي مكمّل.</p></article>
-          <article class="q-card reveal"><div class="q-num">02</div><h3>هل الشركة شفافة؟</h3><p>ابحثي عن المكوّنات، شهادة تحليل طرف ثالث، وسياسة الإرجاع.</p></article>
-          <article class="q-card reveal"><div class="q-num">03</div><h3>هل السعر منطقي؟</h3><p>قارني الجرعة وتكلفة اليوم، مش حجم العلبة بس.</p></article>
+          <article class="q-card reveal"><div class="q-num">01</div><h3 data-i18n="q1.title">هل عندي نقص فعلاً؟</h3><p data-i18n="q1.text">الإعلان مش تشخيص. اسألي مختصاً قبل ما تبدأين أي مكمّل.</p></article>
+          <article class="q-card reveal"><div class="q-num">02</div><h3 data-i18n="q2.title">هل الشركة شفافة؟</h3><p data-i18n="q2.text">ابحثي عن المكوّنات، شهادة تحليل طرف ثالث، وسياسة الإرجاع.</p></article>
+          <article class="q-card reveal"><div class="q-num">03</div><h3 data-i18n="q3.title">هل السعر منطقي؟</h3><p data-i18n="q3.text">قارني الجرعة وتكلفة اليوم، مش حجم العلبة بس.</p></article>
         </div>
       </div>
     </section>
@@ -349,27 +395,27 @@
     <div class="wrap">
       <section id="disclosure" class="disclosure" style="padding:46px">
         <div>
-          <div class="kicker" style="color:var(--forest)">الإفصاح</div>
-          <h2>شفافية…<br>من أول يوم.</h2>
+          <div class="kicker" style="color:var(--forest)" data-i18n="disc.kicker">الإفصاح</div>
+          <h2 data-i18n="disc.title">شفافية…<br>من أول يوم.</h2>
         </div>
         <div class="disclosure-card">
-          <p><b>قد نربح عمولة</b> عند الشراء عبر الروابط التابعة على هذا الموقع أو حساباتنا.</p>
-          <p>العمولة <b>لا تغيّر رأينا</b> ولا السعر اللي تدفعينه. ما نوصي بمنتج إلا بعد مراجعة مكوناته وسمعته وسعره، وما ننشر وعوداً علاجية.</p>
-          <p>المحتوى معلومات عامة فقط، وليس بديلاً عن استشارة طبية أو تغذوية مختصة.</p>
+          <p data-i18n="disc.p1"><b>قد نربح عمولة</b> عند الشراء عبر الروابط التابعة على هذا الموقع أو حساباتنا.</p>
+          <p data-i18n="disc.p2">العمولة <b>لا تغيّر رأينا</b> ولا السعر اللي تدفعينه. ما نوصي بمنتج إلا بعد مراجعة مكوناته وسمعته وسعره، وما ننشر وعوداً علاجية.</p>
+          <p data-i18n="disc.p3">المحتوى معلومات عامة فقط، وليس بديلاً عن استشارة طبية أو تغذوية مختصة.</p>
         </div>
       </section>
     </div>
 
     <div class="wrap social-row">
       <div>
-        <div class="kicker">تابعينا</div>
-        <h2 style="font-size:clamp(32px,3.6vw,46px)">روتين صغير…<br>وخطوات أوضح.</h2>
+        <div class="kicker" data-i18n="follow.kicker">تابعينا</div>
+        <h2 style="font-size:clamp(32px,3.6vw,46px)" data-i18n="follow.title">روتين صغير…<br>وخطوات أوضح.</h2>
       </div>
-      <div class="social-links" aria-label="حسابات التواصل">
-        <a class="social" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener">فيسبوك</a>
-        <span class="social disabled" aria-disabled="true">إنستغرام <small>قريباً</small></span>
-        <span class="social disabled" aria-disabled="true">تيك توك <small>قريباً</small></span>
-        <span class="social disabled" aria-disabled="true">بينترست <small>قريباً</small></span>
+      <div class="social-links" aria-label="حسابات التواصل" data-aria-key="follow.aria">
+        <a class="social" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="social.fb">فيسبوك</a>
+        <span class="social disabled" aria-disabled="true"><span data-i18n="social.ig">إنستغرام</span> <small data-i18n="social.soon">قريباً</small></span>
+        <span class="social disabled" aria-disabled="true"><span data-i18n="social.tt">تيك توك</span> <small data-i18n="social.soon">قريباً</small></span>
+        <span class="social disabled" aria-disabled="true"><span data-i18n="social.pt">بينترست</span> <small data-i18n="social.soon">قريباً</small></span>
       </div>
     </div>
   </main>
@@ -377,28 +423,363 @@
   <footer>
     <div class="wrap foot">
       <div>© <span id="year"></span> Routineena — Care, in a rhythm.</div>
-      <div>هذا الموقع قد يحتوي روابط تابعة عند تفعيلها. <a href="#disclosure">اقرئي الإفصاح</a>.</div>
+      <div data-i18n="foot.note">هذا الموقع قد يحتوي روابط تابعة عند تفعيلها. <a href="#disclosure">اقرئي الإفصاح</a>.</div>
     </div>
   </footer>
 
   <script>
     (function(){
-      const storeKey='routineena-checklist-v1';
-      const boxes=[...document.querySelectorAll('#checkItems input[type=checkbox]')];
-      let saved={}; try{saved=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch(e){}
-      const update=()=>{
-        const n=boxes.filter(b=>b.checked).length;
-        document.getElementById('progress').textContent=n+' من '+boxes.length+' مختارة';
-        boxes.forEach(b=>saved[b.dataset.key]=b.checked);
-        try{localStorage.setItem(storeKey,JSON.stringify(saved))}catch(e){}
+      var storeKey='routineena-checklist-v1';
+      var langKey='routineena-lang-v1';
+      var I18N={
+        ar:{
+          'meta.title':'Routineena | عناية تتكرر… بذكاء',
+          'meta.description':'Routineena: أساسيات عناية شهرية باختيار واضح وبدون مبالغة. فيتامينات، عناية شخصية، ومستلزمات يومية — مع إفصاح كامل عن الروابط التابعة.',
+          'meta.ogDescription':'أساسيات شهرية للبيت والعيلة، باختيار واضح وبدون مبالغة.',
+          'brand.home':'Routineena — الرئيسية',
+          'nav.aria':'التنقل',
+          'nav.why':'لماذا نحن؟',
+          'nav.picks':'اختيارات الشهر',
+          'nav.checklist':'قائمة التعبئة',
+          'nav.disclosure':'الإفصاح',
+          'cta.follow':'تابعينا على فيسبوك',
+          'hero.eyebrow':'عناية شهرية باختيار أذكى',
+          'hero.title':'عناية تتكرر…<br><em>بذكاء.</em>',
+          'hero.lead':'أساسيات شهرية للبيت والعيلة: فيتامينات، عناية شخصية، ومستلزمات يومية. نضيّق الخيارات عليك، نشرح ليش اخترناها، ونخبرك بصراحة إذا كان الرابط تابعاً.',
+          'hero.ctaPicks':'اختيارات الشهر',
+          'hero.note':'الحسابات الجديدة قيد التجهيز — فيسبوك متاح الآن.',
+          'hero.artAria':'رسم توضيحي لمنتجات Routineena الشهرية',
+          'art.top':'شنطة الشهر',
+          'art.tag':'بدون مبالغة',
+          'art.label':'فيتامين يومي',
+          'art.count':'٣ اختيارات فقط',
+          'strip.1':'منتجات شهرية متجددة',
+          'strip.2':'اختيار قبل الشراء',
+          'strip.3':'إفصاح واضح عن العمولة',
+          'strip.4':'بدون وعود خارقة',
+          'why.kicker':'ليش Routineena؟',
+          'why.title':'مش صفحة عروض…<br><em>صفحة قرار.</em>',
+          'why.lead':'في كل شهر بتعيدي تعبئة الرف: فيتامينات، عناية، ومستلزمات. مهمتنا نخليك تختاري أسرع وأذكى، بدون ما تغرقي بعشرات الروابط والخصومات.',
+          'why.1.title':'شهرياً',
+          'why.1.text':'نركّز على المنتجات الاستهلاكية اللي ترجع كل شهر، مش الصفقة الموسمية اللي بتنسى.',
+          'why.2.title':'بعناية',
+          'why.2.text':'نقارن المكوّنات، السمعة، والسعر قبل ما نقترح. وإذا ما اقتنعنا، ما بننشر الرابط.',
+          'why.3.title':'بشفافية',
+          'why.3.text':'نخبرك إذا كنا نربح عمولة من الرابط، وليش اخترنا المنتج — وليش تجاهلنا غيره.',
+          'picks.kicker':'اختيارات الشهر',
+          'picks.title':'٣ أساسيات…<br>تستاهل التكرار.',
+          'picks.lead':'نبدأ بأشهر ثلاث احتياجات يومية قابلة للتكرار. الروابط التابعة بتتفعّل بعد الموافقة على برنامج العمولة — وما رح ننشر رابط قبل ما نتأكد إنه يشتغل صح.',
+          'pick1.title':'فيتامين D3',
+          'pick1.text':'أساس يومي شائع للعائلة. نبدأ فيه لأنه سعر دخول منخفض وعادة تكراره سهلة — بعد استشارة مختص إذا عندك حالة صحية.',
+          'pick2.title':'أوميغا 3',
+          'pick2.text':'خيار شهري مناسب لروتين العائلة. الأهم عندنا: مصدر واضح، شهادة نقاء، وسعر عادل للجرعة.',
+          'pick3.title':'مغنيسيوم',
+          'pick3.text':'مكمّل شائع ضمن روتين المساء. ننبّه: النوع والجرعة مش واحد للكل، والقرار الأفضل يكون مع مختص.',
+          'badge.month':'اختيار الشهر',
+          'badge.monthly':'اختيار شهري',
+          'pick.details':'التفاصيل قريباً ←',
+          'picks.note':'<strong>تنبيه:</strong> المحتوى هنا معلومات عامة وليس تشخيصاً أو وصفة طبية. المنتجات التابعة تُضاف فقط بعد مراجعة المكوّنات والتأكد من توفر الشحن إلى منطقتك.',
+          'check.kicker':'أداة مجانية',
+          'check.title':'قائمة إعادة<br><em>تعبئة الرف.</em>',
+          'check.lead':'علّمي على اللي ناقص عندك هالشهر. القائمة بتنحفظ على جهازك، وفي زر طباعة إذا حبيتِ تعلّقيها على الثلاجة.',
+          'check.cta':'شوفي اختياراتنا',
+          'check.d3':'فيتامين D3',
+          'check.omega3':'أوميغا 3',
+          'check.magnesium':'مغنيسيوم',
+          'check.sunscreen':'واقي شمس',
+          'check.moisturizer':'مرطب يومي',
+          'check.shampoo':'شامبو لطيف',
+          'check.toothpaste':'معجون أسنان',
+          'check.tissues':'مناديل ورقية',
+          'check.progress':'{n} من {total} مختارة',
+          'check.print':'طباعة القائمة',
+          'check.note':'ملاحظة: القائمة للتنظيم فقط، وليست وصفة طبية. اختاري حسب احتياجك واستشارة المختص عند اللزوم.',
+          'questions.kicker':'قبل أي شراء',
+          'questions.title':'٣ أسئلة…<br><em>تستاهل دقيقة.</em>',
+          'questions.lead':'هالأسئلة بتوفّر عليك فلوس وندم أكثر من أي خصم.',
+          'q1.title':'هل عندي نقص فعلاً؟',
+          'q1.text':'الإعلان مش تشخيص. اسألي مختصاً قبل ما تبدأين أي مكمّل.',
+          'q2.title':'هل الشركة شفافة؟',
+          'q2.text':'ابحثي عن المكوّنات، شهادة تحليل طرف ثالث، وسياسة الإرجاع.',
+          'q3.title':'هل السعر منطقي؟',
+          'q3.text':'قارني الجرعة وتكلفة اليوم، مش حجم العلبة بس.',
+          'disc.kicker':'الإفصاح',
+          'disc.title':'شفافية…<br>من أول يوم.',
+          'disc.p1':'<b>قد نربح عمولة</b> عند الشراء عبر الروابط التابعة على هذا الموقع أو حساباتنا.',
+          'disc.p2':'العمولة <b>لا تغيّر رأينا</b> ولا السعر اللي تدفعينه. ما نوصي بمنتج إلا بعد مراجعة مكوناته وسمعته وسعره، وما ننشر وعوداً علاجية.',
+          'disc.p3':'المحتوى معلومات عامة فقط، وليس بديلاً عن استشارة طبية أو تغذوية مختصة.',
+          'follow.kicker':'تابعينا',
+          'follow.title':'روتين صغير…<br>وخطوات أوضح.',
+          'follow.aria':'حسابات التواصل',
+          'social.fb':'فيسبوك',
+          'social.ig':'إنستغرام',
+          'social.tt':'تيك توك',
+          'social.pt':'بينترست',
+          'social.soon':'قريباً',
+          'foot.note':"هذا الموقع قد يحتوي روابط تابعة عند تفعيلها. <a href='#disclosure'>اقرئي الإفصاح</a>."
+        },
+        en:{
+          'meta.title':'Routineena | Care, in a rhythm.',
+          'meta.description':'Routineena: monthly care essentials with clear choices and no hype. Vitamins, personal care, and everyday basics — with full affiliate disclosure.',
+          'meta.ogDescription':'Monthly essentials for home and family, chosen clearly and without hype.',
+          'brand.home':'Routineena — Home',
+          'nav.aria':'Navigation',
+          'nav.why':'Why Routineena?',
+          'nav.picks':"This month's picks",
+          'nav.checklist':'Restock list',
+          'nav.disclosure':'Disclosure',
+          'cta.follow':'Follow us on Facebook',
+          'hero.eyebrow':'Monthly care, chosen smarter',
+          'hero.title':'Care, on repeat…<br><em>with reason.</em>',
+          'hero.lead':'Monthly essentials for home and family: vitamins, personal care, and everyday basics. We narrow the choices, explain why we picked them, and tell you plainly when a link is an affiliate link.',
+          'hero.ctaPicks':"This month's picks",
+          'hero.note':'New accounts are being set up — Facebook is live now.',
+          'hero.artAria':"Illustration of Routineena's monthly products",
+          'art.top':"This month's bag",
+          'art.tag':'No hype',
+          'art.label':'Daily vitamin',
+          'art.count':'Just three picks',
+          'strip.1':'Renewed monthly essentials',
+          'strip.2':'We check before we recommend',
+          'strip.3':'Clear commission disclosure',
+          'strip.4':'No miracle promises',
+          'why.kicker':'Why Routineena?',
+          'why.title':'Not a deals page…<br><em>a decision page.</em>',
+          'why.lead':'Every month you restock the shelf: vitamins, personal care, and household basics. Our job is to help you choose faster and smarter — without drowning in dozens of links and discounts.',
+          'why.1.title':'Monthly',
+          'why.1.text':'We focus on the everyday products you buy again every month — not the seasonal deal you forget by next week.',
+          'why.2.title':'With care',
+          'why.2.text':"We compare ingredients, reputation, and price before we suggest anything. If we're not convinced, we don't publish the link.",
+          'why.3.title':'With transparency',
+          'why.3.text':'We tell you when we earn a commission from a link, why we chose the product — and why we left others out.',
+          'picks.kicker':"This month's picks",
+          'picks.title':'Three basics…<br>worth repeating.',
+          'picks.lead':"We start with the three most common daily needs that are easy to repeat. Affiliate links go live only after we're approved for the commission program — and we won't publish a link until we've confirmed it works properly.",
+          'pick1.title':'Vitamin D3',
+          'pick1.text':'A common everyday staple for the family. We start here because the entry price is low and the habit is easy to repeat — after checking with a professional if you have a health condition.',
+          'pick2.title':'Omega 3',
+          'pick2.text':'A monthly option that suits a family routine. What matters most to us: a clear source, a purity certificate, and a fair price per serving.',
+          'pick3.title':'Magnesium',
+          'pick3.text':"A popular supplement for an evening routine. A note: the type and dose aren't one-size-fits-all, and the best decision is made with a professional.",
+          'badge.month':'Pick of the month',
+          'badge.monthly':'Monthly pick',
+          'pick.details':'Details soon →',
+          'picks.note':'<strong>Note:</strong> The content here is general information, not a diagnosis or a prescription. Affiliate products are added only after we review the ingredients and confirm shipping to your region.',
+          'check.kicker':'Free tool',
+          'check.title':'A restock list<br><em>for your shelf.</em>',
+          'check.lead':"Tick what you're running low on this month. The list is saved on your device, and there's a print button if you'd like to put it on the fridge.",
+          'check.cta':'See our picks',
+          'check.d3':'Vitamin D3',
+          'check.omega3':'Omega 3',
+          'check.magnesium':'Magnesium',
+          'check.sunscreen':'Sunscreen',
+          'check.moisturizer':'Daily moisturizer',
+          'check.shampoo':'Gentle shampoo',
+          'check.toothpaste':'Toothpaste',
+          'check.tissues':'Tissues',
+          'check.progress':'{n} of {total} selected',
+          'check.print':'Print the list',
+          'check.note':'Note: this list is for organizing only, not a prescription. Choose what fits your needs and ask a professional when needed.',
+          'questions.kicker':'Before you buy',
+          'questions.title':'Three questions…<br><em>worth a minute.</em>',
+          'questions.lead':'These questions will save you more money and regret than any discount.',
+          'q1.title':'Do I actually have a deficiency?',
+          'q1.text':'An ad is not a diagnosis. Ask a professional before you start any supplement.',
+          'q2.title':'Is the company transparent?',
+          'q2.text':'Look for ingredients, third-party testing, and a returns policy.',
+          'q3.title':'Does the price make sense?',
+          'q3.text':'Compare the serving and the cost per day, not just the box size.',
+          'disc.kicker':'Disclosure',
+          'disc.title':'Transparency…<br>from day one.',
+          'disc.p1':'<b>We may earn a commission</b> when you buy through affiliate links on this site or our accounts.',
+          'disc.p2':"Commission <b>doesn't change our opinion</b> or the price you pay. We only recommend a product after reviewing its ingredients, reputation, and price, and we don't make medical promises.",
+          'disc.p3':'This content is general information only and is not a substitute for medical or nutritional advice from a professional.',
+          'follow.kicker':'Follow us',
+          'follow.title':'A small routine…<br>clearer steps.',
+          'follow.aria':'Social accounts',
+          'social.fb':'Facebook',
+          'social.ig':'Instagram',
+          'social.tt':'TikTok',
+          'social.pt':'Pinterest',
+          'social.soon':'Soon',
+          'foot.note':"This site may contain affiliate links once activated. <a href='#disclosure'>Read the disclosure</a>."
+        },
+        he:{
+          'meta.title':'Routineena | טיפול שחוזר… בחכמה',
+          'meta.description':'Routineena: מוצרי טיפוח חודשיים בבחירה ברורה ובלי הגזמות. ויטמינים, טיפוח אישי ומוצרים יומיומיים — עם גילוי נאות מלא על קישורים שיווקיים.',
+          'meta.ogDescription':'מוצרים חודשיים לבית ולמשפחה, בבחירה ברורה ובלי הגזמות.',
+          'brand.home':'Routineena — דף הבית',
+          'nav.aria':'ניווט',
+          'nav.why':'למה Routineena?',
+          'nav.picks':'הבחירות של החודש',
+          'nav.checklist':'רשימת המלאי',
+          'nav.disclosure':'גילוי נאות',
+          'cta.follow':'עקבו אחרינו בפייסבוק',
+          'hero.eyebrow':'טיפול חודשי, בחירה חכמה',
+          'hero.title':'טיפול שחוזר…<br><em>מתוך מחשבה.</em>',
+          'hero.lead':'מוצרי חודש בסיסיים לבית ולמשפחה: ויטמינים, טיפוח אישי ומוצרים יומיומיים. אנחנו מצמצמים את הבחירות, מסבירים למה בחרנו בהם, ואומרים לכם בגילוי נאות אם הקישור הוא קישור שיווקי.',
+          'hero.ctaPicks':'הבחירות של החודש',
+          'hero.note':'החשבונות החדשים בהקמה — פייסבוק כבר פעיל.',
+          'hero.artAria':'איור של המוצרים החודשיים של Routineena',
+          'art.top':'שק החודש',
+          'art.tag':'בלי הגזמות',
+          'art.label':'ויטמין יומי',
+          'art.count':'שלוש בחירות בלבד',
+          'strip.1':'מוצרים חודשיים מתחדשים',
+          'strip.2':'בודקים לפני שממליצים',
+          'strip.3':'גילוי נאות על עמלות',
+          'strip.4':'בלי הבטחות קסם',
+          'why.kicker':'למה Routineena?',
+          'why.title':'לא דף מבצעים…<br><em>דף החלטות.</em>',
+          'why.lead':'בכל חודש אתם ממלאים מחדש את המדף: ויטמינים, טיפוח ומוצרי בית. התפקיד שלנו הוא לעזור לכם לבחור מהר וחכם — בלי לטבוע בעשרות קישורים והנחות.',
+          'why.1.title':'חודשי',
+          'why.1.text':'אנחנו מתמקדים במוצרים שנגמרים וחוזרים כל חודש — לא במבצע העונתי שנשכח בשבוע הבא.',
+          'why.2.title':'בקפדה',
+          'why.2.text':'אנחנו משווים רכיבים, מוניטין ומחיר לפני שאנחנו מציעים משהו. אם לא השתכנענו — לא מפרסמים את הקישור.',
+          'why.3.title':'בשקיפות',
+          'why.3.text':'אנחנו אומרים לכם אם אנחנו מרוויחים עמלה מקישור, למה בחרנו במוצר — ולמה דילגנו על אחרים.',
+          'picks.kicker':'הבחירות של החודש',
+          'picks.title':'שלושה בסיסים…<br>ששווה לחזור אליהם.',
+          'picks.lead':'אנחנו מתחילים בשלושה צרכים יומיומיים נפוצים שקל לחזור עליהם. קישורים שיווקיים יופעלו רק אחרי אישור לתוכנית העמלות — ולא נפרסם קישור לפני שנוודא שהוא עובד כמו שצריך.',
+          'pick1.title':'ויטמין D3',
+          'pick1.text':'בסיס יומיומי נפוץ למשפחה. אנחנו מתחילים בו כי מחיר הכניסה נמוך וקל לחזור על ההרגל — אחרי התייעצות עם איש מקצוע אם יש לכם מצב רפואי.',
+          'pick2.title':'אומגה 3',
+          'pick2.text':'אפשרות חודשית שמתאימה לשגרת המשפחה. מה שהכי חשוב לנו: מקור ברור, תעודת טוהר ומחיר הוגן למנה.',
+          'pick3.title':'מגנזיום',
+          'pick3.text':'תוסף נפוץ לשגרת הערב. שימו לב: הסוג והמינון אינם מתאימים לכולם באותה מידה, וההחלטה הטובה ביותר נעשית עם איש מקצוע.',
+          'badge.month':'הבחירה של החודש',
+          'badge.monthly':'בחירה חודשית',
+          'pick.details':'פרטים בקרוב ←',
+          'picks.note':'<strong>שימו לב:</strong> התוכן כאן הוא מידע כללי ואינו אבחון או מרשם. מוצרים שיווקיים מתווספים רק לאחר בדיקת הרכיבים ואישור שהמשלוח אפשרי לאזור שלכם.',
+          'check.kicker':'כלי חינמי',
+          'check.title':'רשימת מילוי<br><em>למדף שלכם.</em>',
+          'check.lead':'סמנו מה שנגמר לכם החודש. הרשימה נשמרת במכשיר שלכם, ויש כפתור הדפסה אם תרצו לתלות אותה על המקרר.',
+          'check.cta':'לבחירות שלנו',
+          'check.d3':'ויטמין D3',
+          'check.omega3':'אומגה 3',
+          'check.magnesium':'מגנזיום',
+          'check.sunscreen':'קרם הגנה',
+          'check.moisturizer':'קרם לחות יומי',
+          'check.shampoo':'שמפו עדין',
+          'check.toothpaste':'משחת שיניים',
+          'check.tissues':'טישו',
+          'check.progress':'{n} מתוך {total} נבחרו',
+          'check.print':'הדפסת הרשימה',
+          'check.note':'הערה: הרשימה היא לארגון בלבד ואינה מרשם. בחרו לפי הצורך ושאלו איש מקצוע בעת הצורך.',
+          'questions.kicker':'לפני כל קנייה',
+          'questions.title':'שלוש שאלות…<br><em>ששוות דקה.</em>',
+          'questions.lead':'השאלות האלה יחסכו לכם יותר כסף וחרטה מכל הנחה.',
+          'q1.title':'האם יש לי מחסור אמיתי?',
+          'q1.text':'פרסומת היא לא אבחון. התייעצו עם איש מקצוע לפני שמתחילים תוסף.',
+          'q2.title':'האם החברה שקופה?',
+          'q2.text':'חפשו רכיבים, בדיקת מעבדה חיצונית ומדיניות החזרה.',
+          'q3.title':'האם המחיר הגיוני?',
+          'q3.text':'השוו את המינון ואת העלות היומית — לא רק את גודל הקופסה.',
+          'disc.kicker':'גילוי נאות',
+          'disc.title':'שקיפות…<br>מהיום הראשון.',
+          'disc.p1':'<b>אנחנו עשויים להרוויח עמלה</b> عندما תקנו דרך קישורים שיווקיים באתר הזה או בחשבונות שלנו.',
+          'disc.p2':'העמלה <b>לא משנה את הדעה שלנו</b> ואת המחיר שתשלמו. אנחנו ממליצים על מוצר רק אחרי בדיקת הרכיבים, המוניטין והמחיר, ולא מפרסמים הבטחות רפואיות.',
+          'disc.p3':'התוכן הוא מידע כללי בלבד ואינו תחליף לייעוץ רפואי או תזונתי של איש מקצוע.',
+          'follow.kicker':'עקבו אחרינו',
+          'follow.title':'שגרה קטנה…<br>צעדים ברורים יותר.',
+          'follow.aria':'חשבונות ברשתות',
+          'social.fb':'פייסבוק',
+          'social.ig':'אינסטגרם',
+          'social.tt':'טיקטוק',
+          'social.pt':'פינטרסט',
+          'social.soon':'בקרוב',
+          'foot.note':"האתר הזה עשוי להכיל קישורים שיווקיים לאחר הפעלתם. <a href='#disclosure'>קראו את גילוי הנאות</a>."
+        }
       };
-      boxes.forEach(b=>{b.checked=!!saved[b.dataset.key];b.addEventListener('change',update)}); update();
-      document.getElementById('printBtn').addEventListener('click',()=>window.print());
+      var html=document.documentElement;
+      var langButtons=[...document.querySelectorAll('.lang-btn')];
+      var boxes=[...document.querySelectorAll('#checkItems input[type=checkbox]')];
+      var progressEl=document.getElementById('progress');
+      var currentLang='ar';
+      var saved={};
+      try{saved=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch(e){}
+
+      function saveChecklist(){
+        boxes.forEach(function(b){saved[b.dataset.key]=b.checked});
+        try{localStorage.setItem(storeKey,JSON.stringify(saved))}catch(e){}
+      }
+      function updateProgress(){
+        var n=boxes.filter(function(b){return b.checked}).length;
+        var t=I18N[currentLang]['check.progress'];
+        progressEl.textContent=t.replace('{n}',n).replace('{total}',boxes.length);
+      }
+      boxes.forEach(function(b){
+        b.checked=!!saved[b.dataset.key];
+        b.addEventListener('change',function(){saveChecklist();updateProgress()});
+      });
+      function setMeta(sel,val){
+        var el=document.querySelector(sel);
+        if(el){el.setAttribute('content',val)}
+      }
+      function applyLanguage(lang,persist){
+        if(!I18N[lang]){lang='ar'}
+        currentLang=lang;
+        var d=I18N[lang];
+        html.lang=lang;
+        html.dir=(lang==='en')?'ltr':'rtl';
+        document.title=d['meta.title'];
+        setMeta('meta[name="description"]',d['meta.description']);
+        setMeta('meta[property="og:title"]',d['meta.title']);
+        setMeta('meta[property="og:description"]',d['meta.ogDescription']);
+        setMeta('meta[property="og:locale"]',{ar:'ar_AR',en:'en_US',he:'he_IL'}[lang]);
+        document.querySelectorAll('[data-i18n]').forEach(function(el){
+          var v=d[el.dataset.i18n];
+          if(typeof v==='string'){el.innerHTML=v}
+        });
+        document.querySelectorAll('[data-aria-key]').forEach(function(el){
+          var v=d[el.dataset.ariaKey];
+          if(v){el.setAttribute('aria-label',v)}
+        });
+        var label=document.getElementById('artLabel');
+        if(label){
+          label.textContent=d['art.label'];
+          label.setAttribute('font-family',lang==='en'?'DM Sans':(lang==='he'?'Heebo':'Tajawal'));
+          label.setAttribute('font-size',lang==='en'?'17':'18');
+        }
+        langButtons.forEach(function(b){
+          b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false');
+        });
+        updateProgress();
+        if(persist){try{localStorage.setItem(langKey,lang)}catch(e){}}
+      }
+      function syncUrl(lang){
+        try{
+          var url=new URL(location.href);
+          url.searchParams.set('lang',lang);
+          history.replaceState(null,'',url.pathname+url.search+url.hash);
+        }catch(e){}
+      }
+      langButtons.forEach(function(b){
+        b.addEventListener('click',function(){
+          var l=b.dataset.lang;
+          applyLanguage(l,true);
+          syncUrl(l);
+        });
+      });
+      var initial='ar';
+      try{
+        var q=new URLSearchParams(location.search).get('lang');
+        var s=localStorage.getItem(langKey);
+        if(q&&I18N[q]){initial=q}
+        else if(s&&I18N[s]){initial=s}
+      }catch(e){}
+      applyLanguage(initial,true);
+
+      document.getElementById('printBtn').addEventListener('click',function(){window.print()});
       document.getElementById('year').textContent=new Date().getFullYear();
       if('IntersectionObserver' in window){
-        const io=new IntersectionObserver(entries=>entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.1});
-        document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-      }else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'))}
+        var io=new IntersectionObserver(function(entries){
+          entries.forEach(function(en){
+            if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}
+          });
+        },{threshold:.1});
+        document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+      }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
     })();
   </script>
 </body>

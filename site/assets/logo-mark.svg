@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Routineena symbol badge">
+<title>Routineena symbol badge</title>
+
+  <circle cx="256" cy="256" r="248" fill="#16382E"/>
+  <path d="M408.9 375.4 A194 194 0 1 1 359.8 91.4" fill="none" stroke="#FBF5EA" stroke-opacity=".24" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="447.0" cy="222.3" r="20" fill="#D26A4A"/>
+  <path d="M170 376 V160 C170 150 178 142 188 142 H252 C300 142 336 168 336 212 C336 256 300 284 252 284 H170" fill="none" stroke="#FBF5EA" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246 284 L334 376" fill="none" stroke="#FBF5EA" stroke-width="38" stroke-linecap="round"/>
+
+</svg>
