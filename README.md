@@ -3,7 +3,7 @@
 صفحة تعريفية عربية (RTL) جاهزة للنشر على GitHub Pages.
 
 - الملف الرئيسي: `site/index.html`
-- رابط مؤقت يعمل الآن: `https://raw.githack.com/SD9905/routineena/main/site/index.html`
+- رابط مؤقت يعمل الآن: `https://rawcdn.githack.com/SD9905/routineena/dd1916f7f8c8d8f01c5f791f6df0fd3360bdc7fb/site/index.html`
 - رابط GitHub Pages الرسمي بعد التفعيل: `https://sd9905.github.io/routineena/`
 - تحتوي الصفحة على: تعريف بالهوية، اختيارات الشهر، قائمة إعادة تعبئة محلية، إفصاح واضح، وروابط التواصل.
 - الروابط التابعة تُضاف لاحقاً في بطاقات «اختيارات الشهر» بعد الموافقة على برنامج iHerb عبر Impact.
