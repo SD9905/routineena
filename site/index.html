@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Routineena | عناية تتكرر… بذكاء</title>
-  <meta name="description" content="Routineena: أساسيات عناية شهرية باختيار واضح وبدون مبالغة. فيتامينات، عناية شخصية، ومستلزمات يومية — مع إفصاح كامل عن الروابط التابعة.">
+  <meta name="description" content="Routineena: أساسيات عناية شهرية باختيار واضح وبدون مبالغة. فيتامينات، عناية شخصية، ومنتجات مختارة من متاجر إسرائيلية — مع إفصاح كامل عن الروابط التابعة.">
   <meta property="og:title" content="Routineena | عناية تتكرر… بذكاء">
-  <meta property="og:description" content="أساسيات شهرية للبيت والعيلة، باختيار واضح وبدون مبالغة.">
+  <meta property="og:description" content="أساسيات شهرية للبيت والعيلة، ومنتجات مختارة من متاجر إسرائيلية بأسعار بالشيكل.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ar_AR">
   <meta property="og:image" content="https://raw.githubusercontent.com/SD9905/routineena/main/site/assets/og-cover.png">
@@ -136,6 +136,32 @@
     .pick a.small{font-size:17px;color:var(--peach);font-weight:700}
     .pick-note{margin-top:28px;font-size:17px;color:rgba(248,242,232,.57);display:flex;gap:10px;align-items:flex-start;line-height:1.6}
     .pick-note strong{color:var(--peach);font-weight:700}
+    /* Local Israeli shop picks */
+    .next-stop{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;padding-top:22px;border-top:1px solid rgba(248,242,232,.12);color:rgba(248,242,232,.7);font-size:17px;line-height:1.6}
+    .next-stop .btn{flex:0 0 auto}
+    .local-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .local-card{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:24px;display:flex;flex-direction:column;min-height:450px;box-shadow:0 14px 34px rgba(32,56,45,.05);transition:transform .25s,box-shadow .25s}
+    .local-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .local-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+    .store-pill{display:inline-flex;align-items:center;border-radius:999px;padding:6px 12px;background:var(--forest);color:var(--cream);font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;direction:ltr;white-space:nowrap}
+    .local-cat{font-size:14px;font-weight:700;color:var(--terra);text-align:end}
+    .local-art{height:132px;border-radius:22px;display:grid;place-items:center;margin-bottom:16px;overflow:hidden}
+    .local-art svg{width:180px;height:132px;display:block}
+    .local-card:nth-child(1) .local-art{background:linear-gradient(135deg,#FFF5DF,#F0DDB5)}
+    .local-card:nth-child(2) .local-art{background:linear-gradient(135deg,#F9E4D7,#EDC4A9)}
+    .local-card:nth-child(3) .local-art{background:linear-gradient(135deg,#EBF1E4,#DDE4D3)}
+    .local-card:nth-child(4) .local-art{background:linear-gradient(135deg,#F7E1D2,#EDC4A9)}
+    .local-card:nth-child(5) .local-art{background:linear-gradient(135deg,#E5EFE6,#CFDDD0)}
+    .local-card:nth-child(6) .local-art{background:linear-gradient(135deg,#FFF1D7,#F0DDB5)}
+    .local-card h3{font-size:25px;line-height:1.3;font-weight:800}
+    html[lang="en"] .local-card h3{font-size:23px}
+    .local-card p{font-size:16.5px;line-height:1.6;color:var(--muted);margin-top:8px;flex:1}
+    .local-meta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+    .local-price{font-family:'DM Sans',sans-serif;font-weight:700;font-size:26px;color:var(--forest);line-height:1.1}
+    .local-size{font-size:15px;font-weight:500;color:var(--muted)}
+    .local-link{margin-top:14px;width:100%}
+    .local-note{margin-top:26px;display:flex;gap:10px;align-items:flex-start;background:rgba(168,185,154,.20);border:1px solid rgba(32,56,45,.08);border-radius:22px;padding:18px 20px;font-size:15px;line-height:1.7;color:var(--muted)}
+    .local-note>span:first-child{color:var(--terra);font-weight:800;flex:0 0 auto}
     /* Checklist */
     .check-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:44px;align-items:start}
     .check-intro p{font-size:20px;color:var(--muted);margin-top:17px}
@@ -184,7 +210,7 @@
     }
     @media(max-width:1080px){
       .links{display:none}.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:34px}
-      .hero-art{min-height:480px}.why-grid,.picks,.questions{grid-template-columns:1fr}
+      .hero-art{min-height:480px}.why-grid,.picks,.questions{grid-template-columns:1fr}.local-grid{grid-template-columns:repeat(2,1fr)}
       .check-grid{grid-template-columns:1fr;gap:24px}.disclosure{grid-template-columns:1fr}
       .section-head{display:block}.section-head p{margin-top:14px}
     }
@@ -196,9 +222,10 @@
       .hero-actions .btn{flex:1}.strip-inner{justify-content:flex-start;font-size:17px;gap:14px 20px}
       section{padding:60px 0}.picks-section{border-radius:34px;margin-inline:10px}.pick{padding:23px;min-height:0}
       .check-items{grid-template-columns:1fr}.check-panel{padding:20px}.disclosure{padding:28px;border-radius:30px;margin-bottom:52px}
+      .next-stop{align-items:flex-start}.local-grid{grid-template-columns:1fr}.local-card{min-height:0;padding:20px}.local-note{padding:16px;font-size:14px}
     }
     @media print{
-      .top,.hero,.strip,#why,#picks,#questions,.disclosure,.social-row,footer,.check-intro .btn,.check-panel-foot .btn{display:none!important}
+      .top,.hero,.strip,#why,#picks,#israel,#questions,.disclosure,.social-row,footer,.check-intro .btn,.check-panel-foot .btn{display:none!important}
       .check-grid{display:block}.check-panel{box-shadow:none;border:0;padding:0}.check-item{break-inside:avoid}
       body{background:#fff}.check-item input{print-color-adjust:exact}
     }
@@ -347,6 +374,70 @@
           </article>
         </div>
         <div class="pick-note"><span>✦</span><span data-i18n="picks.note"><strong>تنبيه:</strong> المحتوى هنا معلومات عامة وليس تشخيصاً أو وصفة طبية. المنتجات التابعة تُضاف فقط بعد مراجعة المكوّنات والتأكد من توفر الشحن إلى منطقتك.</span></div>
+        <div class="next-stop reveal">
+          <span data-i18n="local.nextText">أضفنا أيضاً ستة منتجات من متاجر إسرائيلية، بأسعار بالشيكل.</span>
+          <a class="btn light small" href="#israel" data-i18n="local.nextCta">شوفي المنتجات المحلية</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="israel" class="local-section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><div class="kicker" data-i18n="local.kicker">متاجر إسرائيلية</div><h2 data-i18n="local.title">ستة منتجات…<br><em>باختيار هادئ.</em></h2></div>
+          <p data-i18n="local.lead">ستة منتجات أساسية من متاجر إسرائيلية: فيتامين D3، مغنيسيوم، شامبو لطيف وزيت للأطفال. الأسعار بالشيكل كما ظهرت وقت المراجعة، وروابط العمولة تُفعّل بعد الموافقة على برامج الشراكة.</p>
+        </div>
+        <div class="local-grid">
+          <article class="local-card reveal">
+            <div class="local-top"><span class="store-pill">NAVA</span><span class="local-cat" data-i18n="local1.cat">فيتامين D3</span></div>
+            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="70" y="8" width="40" height="24" rx="8" fill="#FFFCF7" opacity=".85"/><rect x="65" y="28" width="50" height="14" rx="6" fill="#16382E"/><rect x="53" y="42" width="74" height="72" rx="20" fill="#16382E"/><rect x="66" y="55" width="48" height="42" rx="11" fill="#FFFCF7"/><text x="90" y="84" text-anchor="middle" font-family="DM Sans" font-size="24" font-weight="700" fill="#193B31">D3</text></svg></div>
+            <h3 data-i18n="local1.title">فيتامين D3 سائل 1,000 IU</h3>
+            <p data-i18n="local1.desc">خيار الميزانية: 20 مل بسعر 25 ₪ من NAVA، متجر إسرائيلي متخصص في المكمّلات والأعشاب. سائل بسيط للاستخدام اليومي.</p>
+            <div class="local-meta"><span class="local-price" dir="ltr">₪25</span><span class="local-size" data-i18n="local1.size">20 مل</span></div>
+            <a class="btn small outline local-link" href="https://www.nhw.co.il/products/%D7%95%D7%99%D7%98%D7%9E%D7%99%D7%9F-d3-%D7%A0%D7%95%D7%96%D7%9C%D7%99-1-000-%D7%99%D7%97%D7%91-%D7%9C-20-%D7%9E-%D7%9C-vitamin-d3" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
+          </article>
+          <article class="local-card reveal">
+            <div class="local-top"><span class="store-pill">Alchymist</span><span class="local-cat" data-i18n="local2.cat">فيتامين D3</span></div>
+            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="83" y="1" width="14" height="23" rx="7" fill="#16382E"/><rect x="74" y="21" width="32" height="11" rx="5" fill="#16382E"/><rect x="58" y="31" width="64" height="80" rx="18" fill="#D26A4A"/><rect x="70" y="46" width="40" height="42" rx="10" fill="#FFFCF7"/><text x="90" y="75" text-anchor="middle" font-family="DM Sans" font-size="22" font-weight="700" fill="#193B31">D3</text></svg></div>
+            <h3 data-i18n="local2.title">فيتامين D3 نقط</h3>
+            <p data-i18n="local2.desc">قطرة واحدة = 1,000 IU، و20 مل تكفي نحو 400 استخدام. أساس زيت دوّار الشمس من Alchymist، صيدلية طبيعية إسرائيلية.</p>
+            <div class="local-meta"><span class="local-price" dir="ltr">₪29</span><span class="local-size" data-i18n="local2.size">20 مل</span></div>
+            <a class="btn small outline local-link" href="https://alchymist.co.il/product/vitamin-d3-drops-20ml-2/" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
+          </article>
+          <article class="local-card reveal">
+            <div class="local-top"><span class="store-pill">NAVA</span><span class="local-cat" data-i18n="local3.cat">مغنيسيوم</span></div>
+            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="62" y="14" width="56" height="20" rx="7" fill="#16382E"/><rect x="48" y="31" width="84" height="82" rx="22" fill="#A8B99A"/><rect x="63" y="49" width="54" height="42" rx="12" fill="#FFFCF7"/><text x="90" y="78" text-anchor="middle" font-family="DM Sans" font-size="24" font-weight="700" fill="#193B31">Mg</text></svg></div>
+            <h3 data-i18n="local3.title">مغنيسيوم بيسغليسينات</h3>
+            <p data-i18n="local3.desc">150 ملغ مغنيسيوم في الكبسولة، 180 كبسولة. تصنيع إسرائيلي بمعيار GMP وكشروت بداتز. خيار شائع لروتين المساء.</p>
+            <div class="local-meta"><span class="local-price" dir="ltr">₪131</span><span class="local-size" data-i18n="local3.size">180 كبسولة</span></div>
+            <a class="btn small outline local-link" href="https://www.nhw.co.il/products/%D7%9E%D7%92%D7%A0%D7%96%D7%99%D7%95%D7%9D-%D7%91%D7%99%D7%A1%D7%92%D7%9C%D7%99%D7%A6%D7%99%D7%A0%D7%90%D7%98-180-%D7%9B%D7%9E%D7%95%D7%A1%D7%95%D7%AA" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
+          </article>
+          <article class="local-card reveal">
+            <div class="local-top"><span class="store-pill">Alchymist</span><span class="local-cat" data-i18n="local4.cat">مغنيسيوم</span></div>
+            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="66" y="12" width="48" height="18" rx="7" fill="#16382E"/><rect x="52" y="29" width="76" height="86" rx="22" fill="#E3B263"/><rect x="66" y="48" width="48" height="42" rx="12" fill="#FFFCF7"/><text x="90" y="77" text-anchor="middle" font-family="DM Sans" font-size="24" font-weight="700" fill="#193B31">Mg</text></svg></div>
+            <h3 data-i18n="local4.title">مغنيسيوم بيسغليسينات</h3>
+            <p data-i18n="local4.desc">150 كبسولة نباتية من Alchymist، صيدلية طبيعية إسرائيلية تعمل منذ 2003. تركيبة بيسغليسينات مع القليل من الأوكسيد.</p>
+            <div class="local-meta"><span class="local-price" dir="ltr">₪150</span><span class="local-size" data-i18n="local4.size">150 كبسولة</span></div>
+            <a class="btn small outline local-link" href="https://alchymist.co.il/product/magnesium-bisglycinate-150-capsules-2/" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
+          </article>
+          <article class="local-card reveal">
+            <div class="local-top"><span class="store-pill">Lashantel</span><span class="local-cat" data-i18n="local5.cat">عناية بالشعر</span></div>
+            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="78" y="6" width="24" height="17" rx="5" fill="#16382E"/><rect x="87" y="21" width="6" height="18" fill="#16382E"/><rect x="66" y="32" width="48" height="18" rx="7" fill="#16382E"/><rect x="52" y="48" width="76" height="67" rx="20" fill="#16382E"/><rect x="67" y="64" width="46" height="34" rx="9" fill="#FFFCF7"/><text x="90" y="87" text-anchor="middle" font-family="DM Sans" font-size="15" font-weight="700" fill="#193B31">2in1</text></svg></div>
+            <h3 data-i18n="local5.title">شامبو وبلسم بدون أملاح Agiva 2-in-1</h3>
+            <p data-i18n="local5.desc">تركيبة بدون أملاح لطيفة للاستخدام اليومي ولجميع أنواع الشعر، تساعد على تقليل الجفاف. عبوة عائلية 800 مل من Lashantel.</p>
+            <div class="local-meta"><span class="local-price" dir="ltr">₪79</span><span class="local-size" data-i18n="local5.size">800 مل</span></div>
+            <a class="btn small outline local-link" href="https://www.lashantel.co.il/product/%d7%a9%d7%9e%d7%a4%d7%95-%d7%95%d7%9e%d7%a8%d7%9b%d7%9a-%d7%9c%d7%9c%d7%90-%d7%9e%d7%9c%d7%97%d7%99%d7%9d-agiva-2-in-1-shampoo-800ml-%d7%90%d7%92%d7%99%d7%91%d7%94/" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
+          </article>
+          <article class="local-card reveal">
+            <div class="local-top"><span class="store-pill">Mommycare</span><span class="local-cat" data-i18n="local6.cat">عناية الطفل</span></div>
+            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="75" y="8" width="30" height="22" rx="8" fill="#FFFCF7" opacity=".85"/><rect x="70" y="28" width="40" height="12" rx="5" fill="#16382E"/><rect x="55" y="39" width="70" height="77" rx="20" fill="#E3B263"/><rect x="66" y="54" width="48" height="46" rx="11" fill="#FFFCF7"/><path d="M90 91 c-8 -8 -14 -14 -14 -21 a7 7 0 0 1 14 -1.6 a7 7 0 0 1 14 1.6 c0 7 -6 13 -14 21Z" fill="#D26A4A"/></svg></div>
+            <h3 data-i18n="local6.title">زيت مساج للأطفال</h3>
+            <p data-i18n="local6.desc">مزيج نباتي من اللوز الحلو، دوّار الشمس، الكالندولا، اللافندر والبابونج. للتدليك الخارجي فقط وبحسب التعليمات.</p>
+            <div class="local-meta"><span class="local-price" dir="ltr">₪35.90</span><span class="local-size" data-i18n="local6.size">100 مل</span></div>
+            <a class="btn small outline local-link" href="https://www.mommycare.co.il/items/2848383" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
+          </article>
+        </div>
+        <div class="local-note"><span>✦</span><span data-i18n="local.note">الأسعار والتوفر كما ظهرت في 27/12/2026 وقد تتغير. الشحن داخل إسرائيل بحسب سياسة كل متجر؛ تحقّقي من الشحن إلى منطقتك قبل الطلب. الروابط الحالية مباشرة إلى صفحات المنتجات وليست روابط عمولة بعد. المعلومات عامة وليست نصيحة طبية.</span></div>
       </div>
     </section>
 
@@ -434,8 +525,8 @@
       var I18N={
         ar:{
           'meta.title':'Routineena | عناية تتكرر… بذكاء',
-          'meta.description':'Routineena: أساسيات عناية شهرية باختيار واضح وبدون مبالغة. فيتامينات، عناية شخصية، ومستلزمات يومية — مع إفصاح كامل عن الروابط التابعة.',
-          'meta.ogDescription':'أساسيات شهرية للبيت والعيلة، باختيار واضح وبدون مبالغة.',
+          'meta.description':'Routineena: أساسيات عناية شهرية باختيار واضح وبدون مبالغة. فيتامينات، عناية شخصية، ومنتجات مختارة من متاجر إسرائيلية — مع إفصاح كامل عن الروابط التابعة.',
+          'meta.ogDescription':'أساسيات شهرية للبيت والعيلة، ومنتجات مختارة من متاجر إسرائيلية بأسعار بالشيكل.',
           'brand.home':'Routineena — الرئيسية',
           'nav.aria':'التنقل',
           'nav.why':'لماذا نحن؟',
@@ -516,12 +607,43 @@
           'social.tt':'تيك توك',
           'social.pt':'بينترست',
           'social.soon':'قريباً',
+          'local.nextText':'أضفنا أيضاً ستة منتجات من متاجر إسرائيلية، بأسعار بالشيكل.',
+          'local.nextCta':'شوفي المنتجات المحلية',
+          'local.kicker':'متاجر إسرائيلية',
+          'local.title':'ستة منتجات…<br><em>باختيار هادئ.</em>',
+          'local.lead':'ستة منتجات أساسية من متاجر إسرائيلية: فيتامين D3، مغنيسيوم، شامبو لطيف وزيت للأطفال. الأسعار بالشيكل كما ظهرت وقت المراجعة، وروابط العمولة تُفعّل بعد الموافقة على برامج الشراكة.',
+          'local.view':'زيارة المنتج ↗',
+          'local.note':'الأسعار والتوفر كما ظهرت في 27/12/2026 وقد تتغير. الشحن داخل إسرائيل بحسب سياسة كل متجر؛ تحقّقي من الشحن إلى منطقتك قبل الطلب. الروابط الحالية مباشرة إلى صفحات المنتجات وليست روابط عمولة بعد. المعلومات عامة وليست نصيحة طبية.',
+          'local1.cat':'فيتامين D3',
+          'local1.title':'فيتامين D3 سائل 1,000 وحدة دولية',
+          'local1.desc':'خيار الميزانية: 20 مل بسعر 25 ₪ من NAVA، متجر إسرائيلي متخصص في المكمّلات والأعشاب. سائل بسيط للاستخدام اليومي.',
+          'local1.size':'20 مل',
+          'local2.cat':'فيتامين D3',
+          'local2.title':'فيتامين D3 نقط',
+          'local2.desc':'قطرة واحدة = 1,000 وحدة دولية، و20 مل تكفي نحو 400 استخدام. أساس زيت دوّار الشمس من Alchymist، صيدلية طبيعية إسرائيلية.',
+          'local2.size':'20 مل',
+          'local3.cat':'مغنيسيوم',
+          'local3.title':'مغنيسيوم بيسغليسينات',
+          'local3.desc':'150 ملغ مغنيسيوم في الكبسولة، 180 كبسولة. تصنيع إسرائيلي بمعيار GMP وكشروت بداتز. خيار شائع لروتين المساء.',
+          'local3.size':'180 كبسولة',
+          'local4.cat':'مغنيسيوم',
+          'local4.title':'مغنيسيوم بيسغليسينات',
+          'local4.desc':'150 كبسولة نباتية من Alchymist، صيدلية طبيعية إسرائيلية تعمل منذ 2003. تركيبة بيسغليسينات مع القليل من الأوكسيد.',
+          'local4.size':'150 كبسولة',
+          'local5.cat':'عناية بالشعر',
+          'local5.title':'شامبو وبلسم بدون أملاح Agiva 2-in-1',
+          'local5.desc':'تركيبة بدون أملاح لطيفة للاستخدام اليومي ولجميع أنواع الشعر، تساعد على تقليل الجفاف. عبوة عائلية 800 مل من Lashantel.',
+          'local5.size':'800 مل',
+          'local6.cat':'عناية الطفل',
+          'local6.title':'زيت مساج للأطفال',
+          'local6.desc':'مزيج نباتي من اللوز الحلو، دوّار الشمس، الكالندولا، اللافندر والبابونج. للتدليك الخارجي فقط وبحسب التعليمات.',
+          'local6.size':'100 مل',
           'foot.note':"هذا الموقع قد يحتوي روابط تابعة عند تفعيلها. <a href='#disclosure'>اقرئي الإفصاح</a>."
         },
         en:{
           'meta.title':'Routineena | Care, in a rhythm.',
-          'meta.description':'Routineena: monthly care essentials with clear choices and no hype. Vitamins, personal care, and everyday basics — with full affiliate disclosure.',
-          'meta.ogDescription':'Monthly essentials for home and family, chosen clearly and without hype.',
+          'meta.description':'Routineena: monthly care essentials with clear choices and no hype. Vitamins, personal care, and selected products from Israeli shops — with full affiliate disclosure.',
+          'meta.ogDescription':'Monthly essentials for home and family, plus selected products from Israeli shops priced in shekels.',
           'brand.home':'Routineena — Home',
           'nav.aria':'Navigation',
           'nav.why':'Why Routineena?',
@@ -602,12 +724,43 @@
           'social.tt':'TikTok',
           'social.pt':'Pinterest',
           'social.soon':'Soon',
+          'local.nextText':"We've also added six products from Israeli shops, priced in shekels.",
+          'local.nextCta':'See the Israeli shop picks',
+          'local.kicker':'Israeli shops',
+          'local.title':'Six products…<br><em>chosen calmly.</em>',
+          'local.lead':'Six everyday products from Israeli shops: vitamin D3, magnesium, a gentle shampoo, and a baby oil. Prices are in shekels as shown at review time; affiliate links go live after our partner applications are approved.',
+          'local.view':'View product ↗',
+          'local.note':'Prices and availability were checked on 27/12/2026 and may change. Shipping within Israel is set by each store; confirm delivery to your area before ordering. The current links go directly to product pages and are not affiliate links yet. This is general information, not medical advice.',
+          'local1.cat':'Vitamin D3',
+          'local1.title':'Liquid Vitamin D3, 1,000 IU',
+          'local1.desc':'The budget pick: 20 ml for ₪25 from NAVA, an Israeli supplement and herbal store. A simple liquid for a daily routine.',
+          'local1.size':'20 ml',
+          'local2.cat':'Vitamin D3',
+          'local2.title':'Vitamin D3 Drops',
+          'local2.desc':'One drop delivers 1,000 IU, and the 20 ml bottle gives about 400 servings. Sunflower-oil base from Alchymist, an Israeli natural pharmacy.',
+          'local2.size':'20 ml',
+          'local3.cat':'Magnesium',
+          'local3.title':'Magnesium Bisglycinate',
+          'local3.desc':'150 mg of magnesium per capsule, 180 capsules. Made in Israel to GMP and kosher Badatz. A popular choice for an evening routine.',
+          'local3.size':'180 capsules',
+          'local4.cat':'Magnesium',
+          'local4.title':'Magnesium Bisglycinate',
+          'local4.desc':'150 vegetable capsules from Alchymist, an Israeli natural pharmacy founded in 2003. A bisglycinate formula with a small amount of oxide.',
+          'local4.size':'150 capsules',
+          'local5.cat':'Hair care',
+          'local5.title':'Agiva 2-in-1 Salt-Free Shampoo & Conditioner',
+          'local5.desc':'A salt-free formula gentle enough for daily use and suitable for all hair types, helping reduce dryness. A family-size 800 ml bottle from Lashantel.',
+          'local5.size':'800 ml',
+          'local6.cat':'Baby care',
+          'local6.title':'Baby Massage Oil',
+          'local6.desc':'A plant-oil blend of sweet almond, sunflower, calendula, lavender, and chamomile. For external massage use only, following the label.',
+          'local6.size':'100 ml',
           'foot.note':"This site may contain affiliate links once activated. <a href='#disclosure'>Read the disclosure</a>."
         },
         he:{
           'meta.title':'Routineena | טיפול שחוזר… בחכמה',
-          'meta.description':'Routineena: מוצרי טיפוח חודשיים בבחירה ברורה ובלי הגזמות. ויטמינים, טיפוח אישי ומוצרים יומיומיים — עם גילוי נאות מלא על קישורים שיווקיים.',
-          'meta.ogDescription':'מוצרים חודשיים לבית ולמשפחה, בבחירה ברורה ובלי הגזמות.',
+          'meta.description':'Routineena: מוצרי טיפוח חודשיים בבחירה ברורה ובלי הגזמות. ויטמינים, טיפוח אישי ומוצרים נבחרים מחנויות ישראליות — עם גילוי נאות מלא על קישורים שיווקיים.',
+          'meta.ogDescription':'מוצרים חודשיים לבית ולמשפחה, ומוצרים נבחרים מחנויות ישראליות במחירי שקלים.',
           'brand.home':'Routineena — דף הבית',
           'nav.aria':'ניווט',
           'nav.why':'למה Routineena?',
@@ -688,6 +841,37 @@
           'social.tt':'טיקטוק',
           'social.pt':'פינטרסט',
           'social.soon':'בקרוב',
+          'local.nextText':'הוספנו גם שישה מוצרים מחנויות ישראליות, במחירי שקלים.',
+          'local.nextCta':'למוצרים מחנויות ישראליות',
+          'local.kicker':'חנויות ישראליות',
+          'local.title':'שישה מוצרים…<br><em>בבחירה רגועה.</em>',
+          'local.lead':'שישה מוצרים יומיומיים מחנויות ישראליות: ויטמין D3, מגנזיום, שמפו עדין ושמן לתינוקות. המחירים בשקלים כפי שהופיעו בעת הסקירה; קישורי השותפים יופעלו לאחר אישור הבקשות.',
+          'local.view':'לעמוד המוצר ↗',
+          'local.note':'המחירים והזמינות נבדקו ב-27/12/2026 ועשויים להשתנות. המשלוח בתוך ישראל לפי כל חנות; יש לבדוק אפשרות משלוח לאזור שלכם לפני ההזמנה. הקישורים הנוכחיים ישירים לעמודי המוצר ואינם קישורי שותפים עדיין. המידע כללי ואינו ייעוץ רפואי.',
+          'local1.cat':'ויטמין D3',
+          'local1.title':'ויטמין D3 נוזלי 1,000 יחב״ל',
+          'local1.desc':'בחירת התקציב: 20 מ״ל ב-25 ₪ מ-NAVA, חנות ישראלית לתוספים וצמחי מרפא. נוזל פשוט לשגרה יומית.',
+          'local1.size':'20 מ״ל',
+          'local2.cat':'ויטמין D3',
+          'local2.title':'טיפות ויטמין D3',
+          'local2.desc':'טיפה אחת = 1,000 יחב״ל, ובקבוק 20 מ״ל מספיק לכ-400 מנות. בסיס שמן חמניות מבית אלכימיסט, בית מרקחת טבעי ישראלי.',
+          'local2.size':'20 מ״ל',
+          'local3.cat':'מגנזיום',
+          'local3.title':'מגנזיום ביסגליצינאט',
+          'local3.desc':'150 מ״ג מגנזיום בכמוסה, 180 כמוסות. תוצרת ישראל בתקן GMP וכשר בד״ץ. בחירה נפוצה לשגרת ערב.',
+          'local3.size':'180 כמוסות',
+          'local4.cat':'מגנזיום',
+          'local4.title':'מגנזיום ביסגליצינאט',
+          'local4.desc':'150 כמוסות צמחיות מבית אלכימיסט, בית מרקחת טבעי שהוקם ב-2003. תערובת ביסגליצינאט עם מעט אוקסיד.',
+          'local4.size':'150 כמוסות',
+          'local5.cat':'טיפוח שיער',
+          'local5.title':'שמפו ומרכך ללא מלחים Agiva 2-in-1',
+          'local5.desc':'פורמולה ללא מלחים, עדינה לשימוש יומיומי ומתאימה לכל סוגי השיער, ועוזרת להפחית יובש. בקבוק משפחתי 800 מ״ל מלה שנטל.',
+          'local5.size':'800 מ״ל',
+          'local6.cat':'טיפוח תינוקות',
+          'local6.title':'שמן עיסוי תינוקות',
+          'local6.desc':'תערובת שמנים צמחיים של שקדים, חמניות, קלנדולה, לבנדר וקמומיל. לשימוש חיצוני בלבד ולפי ההוראות.',
+          'local6.size':'100 מ״ל',
           'foot.note':"האתר הזה עשוי להכיל קישורים שיווקיים לאחר הפעלתם. <a href='#disclosure'>קראו את גילוי הנאות</a>."
         }
       };
