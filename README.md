@@ -4,9 +4,9 @@
 
 - الملف الرئيسي: `site/index.html`
 - الأصول: `site/assets/logo-mark.svg` و`site/assets/og-cover.png`
-- رابط مؤقت يعمل الآن (العربية افتراضياً): `https://rawcdn.githack.com/SD9905/routineena/ad243bcbfd90eb03eacdb9896c485a159ebfad92/site/index.html`
-- النسخة الإنجليزية: `https://rawcdn.githack.com/SD9905/routineena/ad243bcbfd90eb03eacdb9896c485a159ebfad92/site/index.html?lang=en`
-- النسخة العبرية: `https://rawcdn.githack.com/SD9905/routineena/ad243bcbfd90eb03eacdb9896c485a159ebfad92/site/index.html?lang=he`
+- رابط مؤقت يعمل الآن (العربية افتراضياً): `https://rawcdn.githack.com/SD9905/routineena/d2b0b7ee0d3270b825e2fee9d4b1b6b3aa49e3d9/site/index.html`
+- النسخة الإنجليزية: `https://rawcdn.githack.com/SD9905/routineena/d2b0b7ee0d3270b825e2fee9d4b1b6b3aa49e3d9/site/index.html?lang=en`
+- النسخة العبرية: `https://rawcdn.githack.com/SD9905/routineena/d2b0b7ee0d3270b825e2fee9d4b1b6b3aa49e3d9/site/index.html?lang=he`
 - رابط GitHub Pages الرسمي بعد التفعيل: `https://sd9905.github.io/routineena/`
 - تحتوي الصفحة على: تعريف بالهوية، اختيارات الشهر، قائمة إعادة تعبئة محلية، إفصاح واضح، وروابط التواصل.
 - الروابط التابعة تُضاف لاحقاً في بطاقات «اختيارات الشهر» بعد الموافقة على برنامج iHerb عبر Impact.
@@ -20,6 +20,22 @@
 المبدّل `AR / EN / HE` موجود في رأس الصفحة، ويغيّر النصوص واتجاه الصفحة والخطوط والعنوان ووصف الصفحة وتسميات ARIA. اللغة المختارة تُحفظ في `localStorage`، ويمكن فتح لغة محددة مباشرة عبر `?lang=ar` أو `?lang=en` أو `?lang=he`.
 
 الخطوط: `Tajawal` للعربية، `DM Sans` و`Fraunces` للإنجليزية، `Heebo` للعبرية، عبر Google Fonts.
+
+## المنتجات الإسرائيلية
+
+أُضيف قسم **«متاجر إسرائيلية»** بستة منتجات من أربعة متاجر محلية بأسعار بالشيكل وروابط مباشرة إلى صفحات المنتجات:
+
+| المتجر | المنتجات المضافة | برنامج العمولة |
+|---|---|---|
+| NAVA / Carmelica | فيتامين D3 سائل، مغنيسيوم بيسغليسينات | حتى 25% عبر Affiracle |
+| Alchymist | فيتامين D3 نقط، مغنيسيوم بيسغليسينات | حتى 15% للصحة الطبيعية / 10% للعلامة عبر Affiracle |
+| Lashantel | شامبو Agiva 2-in-1 بدون أملاح 800 مل | حتى 5% عبر Affiracle |
+| Mommycare | زيت مساج للأطفال 100 مل | 10–15% ضمن حملات عبر Affiracle |
+
+- الأسعار والتوفر تم التحقق منها في 27‏/12‏/2026؛ راجع التاريخ عند كل تحديث.
+- **الروابط الحالية مباشرة وليست روابط عمولة**، ولم يُنشأ حساب Affiracle بعد. نص الصفحة يوضح ذلك.
+- بعد الموافقة على البرامج تُستبدل الروابط بروابط التتبع وتُحدَّث الملاحظة أسفل القسم. لا تنشري روابط عمولة قبل الموافقة.
+- التفاصيل الكاملة والأسعار والمنتجات وما استُبعد من متاجر: [docs/israeli-affiliates.md](docs/israeli-affiliates.md).
 
 ## ملاحظات
 
