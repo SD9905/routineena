@@ -4,9 +4,9 @@
 
 - الملف الرئيسي: `site/index.html`
 - الأصول: `site/assets/logo-mark.svg` و`site/assets/og-cover.png`
-- رابط مؤقت يعمل الآن (العربية افتراضياً): `https://rawcdn.githack.com/SD9905/routineena/d2b0b7ee0d3270b825e2fee9d4b1b6b3aa49e3d9/site/index.html`
-- النسخة الإنجليزية: `https://rawcdn.githack.com/SD9905/routineena/d2b0b7ee0d3270b825e2fee9d4b1b6b3aa49e3d9/site/index.html?lang=en`
-- النسخة العبرية: `https://rawcdn.githack.com/SD9905/routineena/d2b0b7ee0d3270b825e2fee9d4b1b6b3aa49e3d9/site/index.html?lang=he`
+- رابط مؤقت يعمل الآن (العربية افتراضياً): `https://rawcdn.githack.com/SD9905/routineena/972bd1a32a67e4d8e48f0c2c5bd5357f602fa915/site/index.html`
+- النسخة الإنجليزية: `https://rawcdn.githack.com/SD9905/routineena/972bd1a32a67e4d8e48f0c2c5bd5357f602fa915/site/index.html?lang=en`
+- النسخة العبرية: `https://rawcdn.githack.com/SD9905/routineena/972bd1a32a67e4d8e48f0c2c5bd5357f602fa915/site/index.html?lang=he`
 - رابط GitHub Pages الرسمي بعد التفعيل: `https://sd9905.github.io/routineena/`
 - تحتوي الصفحة على: تعريف بالهوية، اختيارات الشهر، قائمة إعادة تعبئة محلية، إفصاح واضح، وروابط التواصل.
 - الروابط التابعة تُضاف لاحقاً في بطاقات «اختيارات الشهر» بعد الموافقة على برنامج iHerb عبر Impact.
