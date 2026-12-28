@@ -87,17 +87,16 @@
     .trust-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
     .trust-chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,252,247,.72);border:1px solid var(--line);font-size:15px;font-weight:500;color:rgba(32,56,45,.78)}
     .trust-chip .dot{width:7px;height:7px;border-radius:50%;background:var(--terra);flex:0 0 auto}
-    .hero-art{position:relative;display:flex;flex-direction:column;background:var(--forest);border-radius:44px;padding:26px 26px 24px;min-height:560px;color:var(--cream);box-shadow:0 36px 80px rgba(33,61,50,.24);overflow:hidden}
-    .hero-art:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:rgba(232,194,172,.14);top:-130px;inset-inline-start:-110px}
-    .hero-art:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;border:1.5px solid rgba(248,242,232,.10);bottom:-230px;inset-inline-end:-150px}
-    .art-tag{position:absolute;z-index:2;top:26px;inset-inline-start:26px;border:1.5px solid rgba(248,242,232,.22);border-radius:999px;padding:7px 14px;font-size:14.5px;color:rgba(248,242,232,.85);background:rgba(22,56,46,.35);backdrop-filter:blur(6px)}
+    .hero-art{position:relative;display:block;aspect-ratio:4/5;background:var(--forest);border-radius:44px;color:var(--cream);box-shadow:0 36px 80px rgba(33,61,50,.24);overflow:hidden}
+    .hero-photo{position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;display:block}
+    .hero-art:after{content:"";position:absolute;z-index:1;inset-inline:0;bottom:0;height:24%;background:linear-gradient(to top,rgba(12,32,25,.92) 0%,rgba(12,32,25,.62) 38%,rgba(12,32,25,0) 100%);pointer-events:none}
+    .art-tag{position:absolute;z-index:2;top:24px;inset-inline-start:24px;border:1.5px solid rgba(248,242,232,.26);border-radius:999px;padding:7px 14px;font-size:14.5px;color:rgba(248,242,232,.96);background:rgba(22,56,46,.72);backdrop-filter:blur(8px)}
     .art-badge{position:absolute;z-index:2;top:20px;inset-inline-end:22px;width:80px;height:80px;border-radius:50%;background:var(--cream);color:var(--forest);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;transform:rotate(8deg);box-shadow:0 10px 24px rgba(0,0,0,.18)}
     .art-badge b{font-family:'Fraunces',serif;font-size:30px;font-weight:700;line-height:.9}
     .art-badge span{font-size:11px;font-weight:700;color:var(--terra);margin-top:4px}
-    .hero-svg{position:relative;z-index:1;display:block;width:100%;max-width:540px;height:auto;margin:46px auto 0}
-    .art-foot{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:12px}
-    .art-foot .slogan{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(22px,2.2vw,29px);font-weight:500;letter-spacing:-.01em;line-height:1.1;direction:ltr}
-    .art-foot .cap{font-size:14px;color:rgba(247,240,228,.66);text-align:end;white-space:nowrap}
+    .art-foot{position:absolute;z-index:2;inset-inline:26px;bottom:22px;display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
+    .art-foot .slogan{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(24px,2.3vw,32px);font-weight:500;letter-spacing:-.01em;line-height:1.1;direction:ltr;color:var(--cream);text-shadow:0 2px 14px rgba(0,0,0,.35)}
+    .art-foot .cap{font-size:14px;color:rgba(247,240,228,.86);text-align:end;white-space:nowrap;text-shadow:0 1px 8px rgba(0,0,0,.35)}
     /* Strip */
     .strip{border-block:1px solid var(--line);padding:18px 0}
     .strip-inner{display:flex;justify-content:space-between;gap:16px 22px;flex-wrap:wrap;font-size:18px;font-weight:700}
@@ -288,7 +287,7 @@
       .why-grid{grid-template-columns:1fr}
       .disclosure-grid{grid-template-columns:1fr;gap:18px}
       .faq-list{grid-template-columns:1fr}
-      .hero-art{border-radius:32px;padding:20px 18px 18px}
+      .hero-art{border-radius:30px}
       .art-tag{top:18px;inset-inline-start:18px;font-size:13px;padding:6px 11px}
       .art-badge{top:14px;inset-inline-end:16px;width:70px;height:70px}
       .art-badge b{font-size:26px}
@@ -351,56 +350,9 @@
           </div>
         </div>
         <div class="hero-art">
+          <img class="hero-photo" src="assets/hero/hero-woman-products.webp" alt="امرأة ببشرة وشعر مشرقيين تبتسم خلف طاولة تحيط بها منتجات Routineena" data-alt-i18n="hero.photoAlt" width="1080" height="1350" fetchpriority="high" decoding="async">
           <span class="art-tag" data-i18n="art.tag">تشكيلة مختارة</span>
           <div class="art-badge" aria-hidden="true"><b>13</b><span data-i18n="art.badge">منتجات</span></div>
-          <svg class="hero-svg" viewBox="0 0 560 500" role="img" data-aria-key="hero.artAria" aria-label="رسم توضيحي لرفّ Routineena: شامبو وماسك وزيت على رفّ داخل قوس">
-            
-    <path d="M96 470 V226 A184 184 0 0 1 464 226 V470 Z" fill="#F7F0E4"/>
-    <path d="M114 470 V228 A166 166 0 0 1 446 228 V470 Z" fill="#EFE7D6"/>
-    <circle cx="280" cy="164" r="86" fill="#DDE4D3" opacity=".85"/>
-    <g stroke="#16382E" stroke-width="2.2" stroke-linecap="round" fill="none" opacity=".55">
-      <path d="M404 366 C400 320 393 284 366 246"/>
-    </g>
-    <g fill="#A8B99A" opacity=".9">
-      <ellipse cx="396" cy="330" rx="7" ry="15" transform="rotate(28 396 330)"/>
-      <ellipse cx="388" cy="302" rx="7" ry="15" transform="rotate(-24 388 302)"/>
-      <ellipse cx="380" cy="278" rx="6" ry="13" transform="rotate(30 380 278)"/>
-      <ellipse cx="368" cy="256" rx="6" ry="12" transform="rotate(-20 368 256)"/>
-    </g>
-    <rect x="76" y="366" width="418" height="16" rx="8" fill="#D9B48A"/>
-    <rect x="92" y="382" width="386" height="7" rx="3.5" fill="#16382E" opacity=".22"/>
-    <rect x="160" y="86" width="40" height="16" rx="8" fill="#16382E"/>
-    <rect x="138" y="90" width="36" height="10" rx="5" fill="#16382E"/>
-    <rect x="178" y="102" width="10" height="14" fill="#244C3F"/>
-    <rect x="164" y="116" width="32" height="14" rx="6" fill="#E3B263"/>
-    <rect x="140" y="128" width="86" height="238" rx="24" fill="#16382E"/>
-    <rect x="150" y="140" width="8" height="204" rx="4" fill="#F7F0E4" opacity=".12"/>
-    <rect x="152" y="170" width="62" height="118" rx="11" fill="#F7F0E4"/>
-    <circle cx="183" cy="204" r="16" fill="#DDE4D3"/>
-    <path d="M183 192 C173 196 170 206 173 214 C181 211 185 202 183 192 Z" fill="#16382E"/>
-    <rect x="162" y="238" width="42" height="5" rx="2.5" fill="#16382E" opacity=".75"/>
-    <rect x="167" y="250" width="32" height="4" rx="2" fill="#16382E" opacity=".3"/>
-    <rect x="258" y="286" width="108" height="80" rx="22" fill="#D26A4A"/>
-    <rect x="250" y="250" width="124" height="42" rx="15" fill="#16382E"/>
-    <rect x="262" y="258" width="46" height="6" rx="3" fill="#F7F0E4" opacity=".12"/>
-    <rect x="274" y="306" width="76" height="48" rx="10" fill="#F7F0E4"/>
-    <circle cx="312" cy="326" r="11" fill="#EDC4A9"/>
-    <path d="M312 318 C306 321 305 327 306 332 C311 330 314 325 312 318 Z" fill="#16382E"/>
-    <rect x="294" y="342" width="36" height="4" rx="2" fill="#16382E" opacity=".6"/>
-    <rect x="396" y="252" width="40" height="30" rx="9" fill="#E3B263"/>
-    <rect x="406" y="280" width="20" height="14" fill="#C98A3E"/>
-    <rect x="386" y="292" width="60" height="74" rx="18" fill="#C98A3E"/>
-    <rect x="394" y="302" width="7" height="48" rx="3.5" fill="#FFFCF7" opacity=".25"/>
-    <rect x="394" y="316" width="44" height="36" rx="7" fill="#F7F0E4"/>
-    <path d="M416 322 C410 326 409 332 411 337 C416 335 418 329 416 322 Z" fill="#16382E"/>
-    <path d="M120.0 113.0 Q122.0 120.0 129.0 122.0 Q122.0 124.0 120.0 131.0 Q118.0 124.0 111.0 122.0 Q118.0 120.0 120.0 113.0 Z" fill="#E3B263" opacity="0.95"/>
-    <path d="M236.0 88.0 Q237.3 92.7 242.0 94.0 Q237.3 95.3 236.0 100.0 Q234.7 95.3 230.0 94.0 Q234.7 92.7 236.0 88.0 Z" fill="#D26A4A" opacity="0.9"/>
-    <path d="M332.0 203.0 Q333.5 208.5 339.0 210.0 Q333.5 211.5 332.0 217.0 Q330.5 211.5 325.0 210.0 Q330.5 208.5 332.0 203.0 Z" fill="#E3B263" opacity="0.9"/>
-    <path d="M456.0 154.0 Q457.3 158.7 462.0 160.0 Q457.3 161.3 456.0 166.0 Q454.7 161.3 450.0 160.0 Q454.7 158.7 456.0 154.0 Z" fill="#F7F0E4" opacity="0.8"/>
-    <circle cx="118" cy="306" r="4" fill="#D26A4A" opacity=".75"/>
-    <circle cx="470" cy="300" r="4" fill="#F7F0E4" opacity=".55"/>
-
-          </svg>
           <div class="art-foot">
             <span class="slogan">Care, in a rhythm.</span>
             <span class="cap" data-i18n="art.caption">13 منتجاً · 2 متاجر</span>
@@ -1018,7 +970,7 @@
           'hero.trust1':"13 منتجاً مختاراً",
           'hero.trust2':"من متجرين شريكين",
           'hero.trust3':"أسعار بالشيكل",
-          'hero.artAria':"رسم توضيحي لرفّ Routineena: شامبو وماسك وزيت على رفّ داخل قوس",
+          'hero.photoAlt':"امرأة ببشرة وشعر مشرقيين تبتسم خلف طاولة تحيط بها منتجات Routineena",
           'art.tag':"تشكيلة مختارة",
           'art.badge':"منتجات",
           'art.caption':"13 منتجاً · 2 متاجر",
@@ -1176,7 +1128,7 @@
           'hero.trust1':"13 hand-picked products",
           'hero.trust2':"from two partner stores",
           'hero.trust3':"prices in shekels",
-          'hero.artAria':"Illustration of the Routineena shelf: shampoo, mask and oil on a shelf inside an arch",
+          'hero.photoAlt':"A Levantine woman with warm olive skin and dark wavy hair, smiling behind a table surrounded by Routineena products",
           'art.tag':"The curated shelf",
           'art.badge':"picks",
           'art.caption':"13 products · 2 stores",
@@ -1334,7 +1286,7 @@
           'hero.trust1':"13 מוצרים נבחרים",
           'hero.trust2':"משני בתי עסק שותפים",
           'hero.trust3':"מחירים בשקלים",
-          'hero.artAria':"איור המדף של Routineena: שמפו, מסכה ושמן על מדף בתוך קשת",
+          'hero.photoAlt':"אישה ממזרח הים התיכון עם עור זית ושיער כהה, מחייכת מאחורי שולחן מוקף במוצרי Routineena",
           'art.tag':"מדף נבחר",
           'art.badge':"מוצרים",
           'art.caption':"13 מוצרים · 2 חנויות",
