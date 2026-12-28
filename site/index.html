@@ -169,6 +169,36 @@
     .promo-btn .arrow{font-size:15px}
     @media(min-width:1041px){.grid-products .product.center-last{grid-column:2}}
     @media(max-width:640px){.promo-tile{grid-column:auto;min-height:0;padding:26px 22px}}
+    /* Just in — featured new arrivals at the top of the page */
+    .new-section{background:var(--forest);color:var(--cream);position:relative;overflow:hidden}
+    .new-section:before{content:"";position:absolute;width:580px;height:580px;border-radius:50%;background:rgba(232,194,172,.10);top:-300px;inset-inline-end:-170px}
+    .new-section:after{content:"";position:absolute;width:540px;height:540px;border-radius:50%;border:1.5px solid rgba(248,242,232,.07);bottom:-300px;inset-inline-start:-190px}
+    .new-section .wrap{position:relative;z-index:1}
+    .new-section .kicker{color:var(--peach)}
+    .new-section h2 em{color:var(--peach)}
+    .new-section .section-head p{color:rgba(247,240,228,.72)}
+    .new-side{display:flex;flex-direction:column;align-items:flex-start;gap:16px;max-width:470px}
+    .new-side p{margin:0}
+    .new-all{background:var(--cream);color:var(--forest);box-shadow:none;padding:11px 22px;font-size:16px}
+    .new-all:hover{background:var(--peach);color:var(--forest)}
+    .new-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .fcard{background:var(--paper);color:var(--ink);border-radius:26px;padding:13px 13px 18px;display:flex;flex-direction:column;box-shadow:0 20px 44px rgba(0,0,0,.2)}
+    .fcard .product-media{aspect-ratio:4/3.1;margin-bottom:14px;border-radius:18px;padding:6px 10px}
+    .fcard .product-tags{top:9px;inset-inline:9px}
+    .fcard .product-tags .tag{font-size:10.5px;padding:4px 8px}
+    .fcard .product-brand{font-size:10.5px;letter-spacing:.16em;margin-bottom:6px}
+    .fcard-name{font-size:19px;line-height:1.3;font-weight:800;letter-spacing:-.01em;margin-bottom:7px}
+    .fcard .product-meta{font-size:12.5px;gap:5px 8px;margin-bottom:9px}
+    .fcard .product-size{font-size:12.5px}
+    .fcard-desc{font-size:14px;line-height:1.62;color:var(--muted);margin-bottom:14px;flex:1}
+    .fcard .product-foot{gap:8px}
+    .fcard .price{font-size:22px}
+    .fcard .buy{padding:9px 13px;font-size:13px;gap:5px}
+    .fcard .buy .arrow{font-size:12px}
+    .new-note{margin-top:18px;font-size:13.5px;line-height:1.6;color:rgba(240,232,216,.62);display:flex;gap:9px;align-items:flex-start}
+    .new-note .mini{color:var(--peach);font-size:16px;line-height:1.3;flex:0 0 auto}
+    @media(max-width:1040px){.new-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:640px){.new-grid{grid-template-columns:1fr}.new-side{max-width:none}}
     /* Routines */
     .routines-section{background:var(--forest);color:var(--cream);position:relative;overflow:hidden}
     .routines-section:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(232,194,172,.09);top:-240px;inset-inline-start:-160px}
@@ -285,6 +315,7 @@
         <span class="brand-text">Routineena<small>The store</small></span>
       </a>
       <nav class="links" data-aria-key="nav.aria" aria-label="التنقل الرئيسي">
+        <a href="#new" data-i18n="nav.new">الجديد</a>
         <a href="#store" data-i18n="nav.store">المتجر</a>
         <a href="#routines" data-i18n="nav.routines">الروتينات</a>
         <a href="#why" data-i18n="nav.why">معايير الاختيار</a>
@@ -385,6 +416,172 @@
         <span class="strip-item"><span class="mini" aria-hidden="true">✦</span><span data-i18n="strip.4">بلا وعود طبية</span></span>
       </div>
     </div>
+
+    <section id="new" class="new-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="new.kicker">وصل حديثاً · تشكيلة الشتاء</div>
+            <h2 data-i18n="new.title">أربعة اختيارات جديدة.<br><em>على الرفّ الآن.</em></h2>
+          </div>
+          <div class="new-side">
+            <p data-i18n="new.lead">طقم H.A للشعر، K18 للترميم، كريم Mommycare للبشرة الجافة والبرد، وزيت حمّام القطيفة. أضفناها للتوّ إلى المتجر.</p>
+            <button type="button" class="btn new-all" data-filter-link="new"><span data-i18n="new.cta">شاهديها في المتجر</span><span class="arrow" aria-hidden="true">↓</span></button>
+          </div>
+        </div>
+        <div class="new-grid" id="newGrid">
+          
+      <article class="fcard">
+        <div class="product-media tone-mint">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.hair">الشعر</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="136" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="104" y="98" width="40" height="15" rx="7.5" fill="#16382E"/>
+      <rect x="74" y="102" width="36" height="9" rx="4.5" fill="#16382E"/>
+      <rect x="122" y="112" width="10" height="16" fill="#244C3F"/>
+      <rect x="106" y="126" width="36" height="14" rx="6" fill="#E3B263"/>
+      <rect x="82" y="138" width="84" height="120" rx="22" fill="#16382E"/>
+      <rect x="92" y="150" width="7" height="94" rx="3.5" fill="#F7F0E4" opacity=".12"/>
+      <rect x="96" y="164" width="56" height="78" rx="10" fill="#F7F0E4"/>
+      <circle cx="124" cy="190" r="13" fill="#DDE4D3"/>
+      <path d="M124 181 C116 184 114 190 115 196 C121 194 125 188 124 181 Z" fill="#16382E"/>
+      <rect x="105" y="212" width="38" height="4.5" rx="2.25" fill="#16382E" opacity=".75"/>
+      <rect x="110" y="222" width="28" height="3.5" rx="1.75" fill="#16382E" opacity=".3"/>
+      <rect x="228" y="198" width="112" height="60" rx="18" fill="#D26A4A"/>
+      <rect x="222" y="174" width="124" height="34" rx="13" fill="#16382E"/>
+      <rect x="232" y="181" width="46" height="5" rx="2.5" fill="#F7F0E4" opacity=".12"/>
+      <rect x="240" y="213" width="88" height="34" rx="8" fill="#F7F0E4"/>
+      <circle cx="284" cy="228" r="10" fill="#EDC4A9"/>
+      <path d="M284 221 C278 223 277 228 278 232 C282 231 285 226 284 221 Z" fill="#16382E"/>
+      <path d="M50.0 108.0 Q51.8 114.2 58.0 116.0 Q51.8 117.8 50.0 124.0 Q48.2 117.8 42.0 116.0 Q48.2 114.2 50.0 108.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <path d="M352.0 86.0 Q353.3 90.7 358.0 92.0 Q353.3 93.3 352.0 98.0 Q350.7 93.3 346.0 92.0 Q350.7 90.7 352.0 86.0 Z" fill="#E3B263" opacity="0.95"/>
+      <circle cx="356" cy="232" r="4" fill="#16382E" opacity=".16"/>
+          </svg>
+        </div>
+        <span class="product-brand">H.A</span>
+        <h3 class="fcard-name" data-i18n="p.haset.name">H.A — طقم شامبو وماسك الكيراتين بدون أملاح</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.haset.size">500 مل + 500 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.haset.step">طقم خطوتين</span></div>
+        <p class="fcard-desc" data-i18n="p.haset.desc">شامبو بلا أملاح 500 مل + ماسك كيراتين 500 مل: خطوتا الغسل والتغذية في طقم واحد، للشعر الجاف أو المُملَّس. الطقم بـ₪109 مقابل ₪158 للقطعتين منفردتين وقت الفحص.</p>
+        <div class="product-foot">
+          <span class="price">₪109</span>
+          <a class="buy" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https%3A%2F%2Fwww.lashantel.co.il%2Fproduct%2F%25d7%25a9%25d7%259e%25d7%25a4%25d7%2595-%25d7%259e%25d7%25a1%25d7%259b%25d7%2594-%25d7%25a7%25d7%25a8%25d7%2598%25d7%2599%25d7%259f-%25d7%259c%25d7%259c%25d7%2590-%25d7%259e%25d7%259c%25d7%2597%25d7%2599%25d7%259d-h-a-hyaluronic-acid%2F" target="_blank" rel="sponsored noopener"><span data-i18n="cta.lashantel">تسوّقي من Lashantel</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="fcard">
+        <div class="product-media tone-mist">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.hair">الشعر</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="72" ry="10" fill="#16382E" opacity=".10"/>
+      <rect x="176" y="58" width="48" height="40" rx="10" fill="#0F2A22"/>
+      <rect x="183" y="66" width="8" height="24" rx="4" fill="#F7F0E4" opacity=".10"/>
+      <rect x="188" y="94" width="24" height="14" fill="#0F2A22"/>
+      <rect x="160" y="106" width="80" height="152" rx="18" fill="#16382E"/>
+      <rect x="170" y="118" width="8" height="118" rx="4" fill="#F7F0E4" opacity=".12"/>
+      <rect x="172" y="128" width="56" height="106" rx="9" fill="#F7F0E4"/>
+      <text x="200" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#16382E">K18</text>
+      <rect x="184" y="180" width="32" height="2.5" rx="1.25" fill="#16382E" opacity=".55"/>
+      <text x="200" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="5.4" font-weight="700" letter-spacing="0.8" fill="#16382E">MOLECULAR</text>
+      <text x="200" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="5.4" font-weight="700" letter-spacing="0.8" fill="#16382E">REPAIR MASK</text>
+      <text x="200" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.4" font-weight="600" letter-spacing="1.2" fill="#16382E" opacity=".6">50 ML</text>
+      <path d="M96.0 133.0 Q98.0 140.0 105.0 142.0 Q98.0 144.0 96.0 151.0 Q94.0 144.0 87.0 142.0 Q94.0 140.0 96.0 133.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <path d="M304.0 95.0 Q305.5 100.5 311.0 102.0 Q305.5 103.5 304.0 109.0 Q302.5 103.5 297.0 102.0 Q302.5 100.5 304.0 95.0 Z" fill="#E3B263" opacity="0.95"/>
+      <circle cx="306" cy="212" r="5" fill="#16382E" opacity=".12"/>
+          </svg>
+        </div>
+        <span class="product-brand">K18</span>
+        <h3 class="fcard-name" data-i18n="p.k18.name">K18 — ماسك الترميم الجزيئي</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.k18.size">50 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.k18.step">بدون شطف · 4 دقائق</span></div>
+        <p class="fcard-desc" data-i18n="p.k18.desc">ماسك K18 الشهير بدون شطف: على شعر نظيف ورطب، انتظري 4 دقائق ثم صفّفي كالمعتاد. عبوة 50 مل — الحجم الكبير.</p>
+        <div class="product-foot">
+          <span class="price">₪259</span>
+          <a class="buy" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https%3A%2F%2Fwww.lashantel.co.il%2Fproduct%2Fk18-%25d7%259e%25d7%25a1%25d7%259b%25d7%2594-%25d7%259c%25d7%25aa%25d7%2599%25d7%25a7%25d7%2595%25d7%259f-%25d7%2595%25d7%25a9%25d7%2599%25d7%25a7%25d7%2595%25d7%259d-%25d7%259e%25d7%2595%25d7%259c%25d7%25a7%25d7%2595%25d7%259c%25d7%25a8%25d7%2599-%25d7%25a9%25d7%259c-%25d7%2594%25d7%25a9%25d7%2599%25d7%25a2%25d7%25a8%2F" target="_blank" rel="sponsored noopener"><span data-i18n="cta.lashantel">تسوّقي من Lashantel</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="fcard">
+        <div class="product-media tone-frost">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.mom">الأم والطفل</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="72" ry="10" fill="#16382E" opacity=".10"/>
+      <rect x="174" y="228" width="52" height="28" rx="9" fill="#16382E"/>
+      <rect x="162" y="96" width="76" height="140" rx="20" fill="#F7F0E4"/>
+      <rect x="162" y="96" width="76" height="140" rx="20" fill="none" stroke="#16382E" stroke-opacity=".12" stroke-width="2"/>
+      <rect x="170" y="84" width="60" height="14" rx="6" fill="#BFD0D0"/>
+      <rect x="174" y="124" width="52" height="90" rx="10" fill="#D7E4E2"/>
+      <g stroke="#16382E" stroke-width="2.2" stroke-linecap="round" opacity=".7">
+        <path d="M200 140 V172"/>
+        <path d="M185 148 L215 164"/>
+        <path d="M215 148 L185 164"/>
+      </g>
+      <circle cx="200" cy="156" r="3.2" fill="#16382E"/>
+      <rect x="185" y="196" width="30" height="4" rx="2" fill="#16382E" opacity=".6"/>
+      <rect x="190" y="205" width="20" height="3.5" rx="1.75" fill="#16382E" opacity=".3"/>
+      <path d="M104.0 111.0 Q106.0 118.0 113.0 120.0 Q106.0 122.0 104.0 129.0 Q102.0 122.0 95.0 120.0 Q102.0 118.0 104.0 111.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <path d="M300.0 91.0 Q301.5 96.5 307.0 98.0 Q301.5 99.5 300.0 105.0 Q298.5 99.5 293.0 98.0 Q298.5 96.5 300.0 91.0 Z" fill="#E3B263" opacity="0.95"/>
+      <circle cx="306" cy="214" r="5" fill="#7FA3A0" opacity=".6"/>
+          </svg>
+        </div>
+        <span class="product-brand">MOMMYCARE</span>
+        <h3 class="fcard-name" data-i18n="p.drycream.name">Mommycare — كريم الأطفال للبشرة الجافة والبرد</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.drycream.size">50 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.drycream.step">لمسة الشتاء</span></div>
+        <p class="fcard-desc" data-i18n="p.drycream.desc">كريم للبشرة الجافة أو المعرّضة للبرد، بلا عطر وبلا زيوت معدنية حسب وصف المتجر. من عمر يوم واحد (0+) وعبوة 50 مل.</p>
+        <div class="product-foot">
+          <span class="price">₪29.90</span>
+          <a class="buy" href="https://track.affiracle.com/l/BQUhjSsDzNJAHgYChDaWAh?affiracle_url=https%3A%2F%2Fwww.mommycare.co.il%2Fitems%2F2848388" target="_blank" rel="sponsored noopener"><span data-i18n="cta.mommycare">تسوّقي من Mommycare</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="fcard">
+        <div class="product-media tone-honey">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.mom">الأم والطفل</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="84" ry="10" fill="#16382E" opacity=".10"/>
+      <rect x="178" y="66" width="44" height="34" rx="10" fill="#16382E"/>
+      <rect x="184" y="73" width="7" height="18" rx="3.5" fill="#F7F0E4" opacity=".12"/>
+      <rect x="188" y="98" width="24" height="16" fill="#C98A3E"/>
+      <rect x="154" y="112" width="92" height="146" rx="28" fill="#E3B263"/>
+      <rect x="164" y="126" width="8" height="116" rx="4" fill="#FFFCF7" opacity=".3"/>
+      <rect x="168" y="142" width="64" height="80" rx="10" fill="#F7F0E4"/>
+      <circle cx="207.7" cy="170.1" r="4.8" fill="#E3B263"/><circle cx="202.1" cy="175.7" r="4.8" fill="#E3B263"/><circle cx="194.3" cy="173.7" r="4.8" fill="#E3B263"/><circle cx="192.3" cy="165.9" r="4.8" fill="#E3B263"/><circle cx="197.9" cy="160.3" r="4.8" fill="#E3B263"/><circle cx="205.7" cy="162.3" r="4.8" fill="#E3B263"/><circle cx="200.0" cy="168.0" r="4" fill="#D26A4A"/>
+      <rect x="180" y="198" width="40" height="4.5" rx="2.25" fill="#16382E" opacity=".7"/>
+      <rect x="186" y="208" width="28" height="3.5" rx="1.75" fill="#16382E" opacity=".28"/>
+      <circle cx="292" cy="112" r="10" fill="none" stroke="#E3B263" stroke-width="2.4" opacity=".85"/>
+      <circle cx="316" cy="84" r="5" fill="none" stroke="#D26A4A" stroke-width="2.2" opacity=".8"/>
+      <circle cx="312" cy="150" r="3.5" fill="#A8B99A" opacity=".8"/>
+      <path d="M108.0 107.0 Q110.0 114.0 117.0 116.0 Q110.0 118.0 108.0 125.0 Q106.0 118.0 99.0 116.0 Q106.0 114.0 108.0 107.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <path d="M286.0 190.0 Q287.3 194.7 292.0 196.0 Q287.3 197.3 286.0 202.0 Q284.7 197.3 280.0 196.0 Q284.7 194.7 286.0 190.0 Z" fill="#E3B263" opacity="0.95"/>
+          </svg>
+        </div>
+        <span class="product-brand">MOMMYCARE</span>
+        <h3 class="fcard-name" data-i18n="p.bathoil.name">Mommycare — زيت حمّام الأطفال بالقطيفة</h3>
+        <div class="product-meta"><span data-i18n="p.bathoil.step">حمّام المساء</span></div>
+        <p class="fcard-desc" data-i18n="p.bathoil.desc">زيت حمّام بخلاصة القطيفة: 6 مل فقط في حوض الحمّام مع ملعقة القياس المرفقة، ثم شطف بالماء. من عمر يوم واحد حسب المتجر.</p>
+        <div class="product-foot">
+          <span class="price">₪79.90</span>
+          <a class="buy" href="https://track.affiracle.com/l/BQUhjSsDzNJAHgYChDaWAh?affiracle_url=https%3A%2F%2Fwww.mommycare.co.il%2Fitems%2F8914911" target="_blank" rel="sponsored noopener"><span data-i18n="cta.mommycare">تسوّقي من Mommycare</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+        </div>
+        <p class="new-note"><span class="mini" aria-hidden="true">✦</span><span data-i18n="new.note">الأسعار بالشيكل كما في 28.12.2026. الشراء يتم عبر المتجر الشريك؛ هذه روابط عمولة.</span></p>
+      </div>
+    </section>
 
     <section id="store">
       <div class="wrap">
@@ -865,10 +1062,10 @@
         </div>
       </article>
           <article class="promo-tile" id="promoNew">
-            <div class="kicker" data-i18n="promo.eyebrow">وصل حديثاً</div>
-            <h3 data-i18n="promo.title">جديد على الرف.<br><em>أربعة اختيارات شتوية.</em></h3>
-            <p data-i18n="promo.text">طقم H.A للشعر، K18 للترميم، كريم Mommycare للبشرة الجافة والبرد، وزيت حمّام القطيفة. كلها مضافة الآن إلى المتجر.</p>
-            <button type="button" class="btn promo-btn" data-filter-link="new"><span data-i18n="promo.cta">شاهدي الجديد · 4</span><span class="arrow" aria-hidden="true">↓</span></button>
+            <div class="kicker" data-i18n="promo.eyebrow">إيقاعان جاهزان</div>
+            <h3 data-i18n="promo.title">ابدئي من حيث ينقصك.<br><em>روتينان بأربع أو خمس خطوات.</em></h3>
+            <p data-i18n="promo.text">لا تعرفين من أين تبدأين؟ جمعنا المنتجات في إيقاعين: روتين شعر أسبوعي وإيقاع مساء للأم والطفل — وكل منتج يُشترى فرادى.</p>
+            <a class="btn promo-btn" href="#routines"><span data-i18n="promo.cta">إلى الروتينات</span><span class="arrow" aria-hidden="true">↓</span></a>
           </article>
         </div>
       </div>
@@ -1096,6 +1293,7 @@
           'meta.ogDescription':"رفّ صغير من 13 منتجاً للعناية بالشعر والأم والطفل، من Lashantel وMommycare، بأسعار بالشيكل.",
           'brand.home':"Routineena — المتجر، الرئيسية",
           'nav.aria':"التنقل الرئيسي",
+          'nav.new':"الجديد",
           'nav.store':"المتجر",
           'nav.routines':"الروتينات",
           'nav.why':"معايير الاختيار",
@@ -1126,10 +1324,15 @@
           'filter.mom':"الأم والطفل · 6",
           'filter.new':"جديد · 4",
           'tag.new':"جديد",
-          'promo.eyebrow':"وصل حديثاً",
-          'promo.title':"جديد على الرف.<br><em>أربعة اختيارات شتوية.</em>",
-          'promo.text':"طقم H.A للشعر، K18 للترميم، كريم Mommycare للبشرة الجافة والبرد، وزيت حمّام القطيفة. كلها مضافة الآن إلى المتجر.",
-          'promo.cta':"شاهدي الجديد · 4",
+          'promo.eyebrow':"إيقاعان جاهزان",
+          'promo.title':"ابدئي من حيث ينقصك.<br><em>روتينان بأربع أو خمس خطوات.</em>",
+          'promo.text':"لا تعرفين من أين تبدأين؟ جمعنا المنتجات في إيقاعين: روتين شعر أسبوعي وإيقاع مساء للأم والطفل — وكل منتج يُشترى فرادى.",
+          'promo.cta':"إلى الروتينات",
+          'new.kicker':"وصل حديثاً · تشكيلة الشتاء",
+          'new.title':"أربعة اختيارات جديدة.<br><em>على الرفّ الآن.</em>",
+          'new.lead':"طقم H.A للشعر، K18 للترميم، كريم Mommycare للبشرة الجافة والبرد، وزيت حمّام القطيفة. أضفناها للتوّ إلى المتجر.",
+          'new.cta':"شاهديها في المتجر",
+          'new.note':"الأسعار بالشيكل كما في 28.12.2026. الشراء يتم عبر المتجر الشريك؛ هذه روابط عمولة.",
           'store.meta':"الأسعار كما ظهرت لدى المتاجر الشريكة في 28.12.2026 — قد تتغير.",
           'sponsored':"رابط عمولة",
           'cat.hair':"الشعر",
@@ -1248,6 +1451,7 @@
           'meta.ogDescription':"A small shelf of thirteen hair, baby and mum picks from Lashantel and Mommycare, priced in shekels.",
           'brand.home':"Routineena — The store, home",
           'nav.aria':"Main navigation",
+          'nav.new':"New in",
           'nav.store':"The store",
           'nav.routines':"Routines",
           'nav.why':"How we pick",
@@ -1278,10 +1482,15 @@
           'filter.mom':"Baby & mum · 6",
           'filter.new':"New · 4",
           'tag.new':"New",
-          'promo.eyebrow':"Just in",
-          'promo.title':"New on the shelf.<br><em>Four winter picks.</em>",
-          'promo.text':"The H.A hair set, K18 for repair, Mommycare's cream for dry, cold-weather skin and the calendula bath oil. All four are now in the store.",
-          'promo.cta':"See what's new · 4",
+          'promo.eyebrow':"Two ready rhythms",
+          'promo.title':"Start where you are.<br><em>Two rhythms, four or five steps.</em>",
+          'promo.text':"Not sure where to start? We grouped the picks into two rhythms: a weekly hair routine and an evening rhythm for baby — every product is bought on its own.",
+          'promo.cta':"See the routines",
+          'new.kicker':"Just in · The Winter Edit",
+          'new.title':"Four new picks.<br><em>On the shelf now.</em>",
+          'new.lead':"The H.A hair set, K18 for repair, Mommycare's cream for dry, cold-weather skin and the calendula bath oil. All four just landed in the store.",
+          'new.cta':"See them in the store",
+          'new.note':"Prices in shekels as of 28 Dec 2026. Purchase happens at the partner store; these are affiliate links.",
           'store.meta':"Prices as shown at the partner stores on 28 Dec 2026 — they can change.",
           'sponsored':"Affiliate link",
           'cat.hair':"Hair",
@@ -1400,6 +1609,7 @@
           'meta.ogDescription':"מדף קטן של שלושה עשר מוצרים לשיער, לאמא ולתינוק מ-Lashantel ו-Mommycare, במחירים בשקלים.",
           'brand.home':"Routineena — החנות, לדף הבית",
           'nav.aria':"ניווט ראשי",
+          'nav.new':"מה חדש",
           'nav.store':"החנות",
           'nav.routines':"שגרות",
           'nav.why':"איך בוחרים",
@@ -1430,10 +1640,15 @@
           'filter.mom':"אמא ותינוק · 6",
           'filter.new':"חדש · 4",
           'tag.new':"חדש",
-          'promo.eyebrow':"הרגע הגיע",
-          'promo.title':"חדש על המדף.<br><em>ארבע בחירות חורפיות.</em>",
-          'promo.text':"סט H.A לשיער, K18 לשיקום, הקרם של Mommycare לעור יבש וקר, ושמן אמבט הקלנדולה. כולם כבר בחנות.",
-          'promo.cta':"לצפייה בחדשים · 4",
+          'promo.eyebrow':"שתי שגרות מוכנות",
+          'promo.title':"מתחילים מאיפה שחסר.<br><em>שתי שגרות, ארבעה או חמישה שלבים.</em>",
+          'promo.text':"לא בטוחים מאיפה להתחיל? חיברנו את המוצרים לשתי שגרות: שגרת שיער שבועית ושגרת ערב לאמא ולתינוק — כל מוצר נקנה בנפרד.",
+          'promo.cta':"לשגרות",
+          'new.kicker':"הרגע הגיע · עריכת החורף",
+          'new.title':"ארבע בחירות חדשות.<br><em>על המדף עכשיו.</em>",
+          'new.lead':"סט H.A לשיער, K18 לשיקום, הקרם של Mommycare לעור יבש וקר, ושמן אמבט הקלנדולה. כולם הרגע נחתו בחנות.",
+          'new.cta':"לצפייה בחנות",
+          'new.note':"המחירים בשקלים, נכון ל-28.12.2026. הקנייה מתבצעת בחנות השותפה; אלה קישורי שיווק.",
           'store.meta':"המחירים כפי שהוצגו בחנויות השותפות ב-28.12.2026 — הם עשויים להשתנות.",
           'sponsored':"קישור שיווקי",
           'cat.hair':"שיער",
@@ -1614,8 +1829,8 @@
           applyFilter(b.dataset.filter);
         });
       });
-      if(promo){
-        var promoBtn=promo.querySelector('[data-filter-link]');
+      if(document.querySelector('[data-filter-link]')){
+        var promoBtn=document.querySelector('[data-filter-link]');
         if(promoBtn){
           promoBtn.addEventListener('click',function(){
             filterButtons.forEach(function(x){
