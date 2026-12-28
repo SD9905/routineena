@@ -13,7 +13,7 @@
 
 **روابط المتجر في الكابشنات** تشير إلى commit الموقع الحالي `fb9cd0e`:
 
-- الأساس: `https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html`
+- الأساس: `https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html`
 - مع اللغات والمرساة: `?lang=ar|he|en` ثم `#store` أو `#p-haset` / `#p-k18` / `#p-drycream` / `#p-bathoil`.
 
 > RawCDN قد يعرض صفحة «One more step» قبل الموقع؛ هذا طبيعي. إن أردت رابطاً أنظف لاحقاً ففعّل GitHub Pages.
@@ -41,7 +41,7 @@
 | 04 | `marketing/winter-edit/04-baby-dry-cream.png` | 1080×1350 | Mommycare — كريم الجفاف والبرد |
 | 05 | `marketing/winter-edit/05-baby-bath-oil.png` | 1080×1350 | Mommycare — زيت حمّام القطيفة |
 
-- **المصدر:** `assets/source/build_winter_posts.py` يولّد ملفات HTML من رسومات SVG المشتركة مع المتجر، ثم تُحوَّل إلى PNG بـChrome headless. لإعادة التوليد لاحقاً راجع نهاية هذا الملف.
+- **المصدر:** `assets/source/build_winter_posts.py` يولّد ملفات HTML من رسومات SVG الأصلية (`body_svg`) في `build_store_page.py`، ثم تُحوَّل إلى PNG بـChrome headless. (بطاقات الموقع نفسها تستخدم صور المنتجات الرسمية؛ المنشورات تحتفظ بالطابع التوضيحي.) لإعادة التوليد لاحقاً راجع نهاية هذا الملف.
 
 ### نص بديل للصورة (Alt text — EN)
 
@@ -87,7 +87,7 @@
 
 إفصاح: قد نربح عمولة عند الشراء عبر روابط المتجر دون تكلفة إضافية عليك. #إعلان #Routineena
 
-المتجر: https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=ar#store
+المتجر: https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=ar#store
 ```
 
 ### העברית
@@ -106,7 +106,7 @@
 
 גילוי נאות: אנחנו עשויים לקבל עמלה מקנייה דרך קישורי החנות, בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-החנות: https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=he#store
+החנות: https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=he#store
 ```
 
 ### English
@@ -125,7 +125,7 @@ Prices are as of 28 Dec 2026 and can change; purchase, payment and shipping happ
 
 Disclosure: we may earn a commission when you buy through our store links, at no extra cost to you. #ad #Routineena
 
-The store: https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=en#store
+The store: https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=en#store
 ```
 
 ---
@@ -145,7 +145,7 @@ The store: https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28e
 
 إفصاح: قد نربح عمولة دون تكلفة إضافية عليك. #إعلان #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=ar#p-haset
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=ar#p-haset
 ```
 
 ### העברית
@@ -159,7 +159,7 @@ https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7
 
 גילוי נאות: אנחנו עשויים לקבל עמלה בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=he#p-haset
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=he#p-haset
 ```
 
 ### English
@@ -173,7 +173,7 @@ Via Lashantel. Link on the store page.
 
 Disclosure: we may earn a commission at no extra cost to you. #ad #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=en#p-haset
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=en#p-haset
 ```
 
 ---
@@ -192,7 +192,7 @@ K18 — ماسك بدون شطف على شعر نظيف ورطب: اتركيه 4
 
 إفصاح: قد نربح عمولة دون تكلفة إضافية عليك. #إعلان #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=ar#p-k18
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=ar#p-k18
 ```
 
 ### העברית
@@ -205,7 +205,7 @@ K18 — מסכה ללא שטיפה על שיער נקי ולח: להמתין 4 �
 
 גילוי נאות: אנחנו עשויים לקבל עמלה בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=he#p-k18
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=he#p-k18
 ```
 
 ### English
@@ -218,7 +218,7 @@ The winter step for hair that has seen colour or heat. Via Lashantel.
 
 Disclosure: we may earn a commission at no extra cost to you. #ad #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=en#p-k18
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=en#p-k18
 ```
 
 ---
@@ -238,7 +238,7 @@ https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7
 
 إفصاح: قد نربح عمولة دون تكلفة إضافية عليك. #إعلان #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=ar#p-drycream
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=ar#p-drycream
 ```
 
 ### העברית
@@ -252,7 +252,7 @@ https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7
 
 גילוי נאות: אנחנו עשויים לקבל עמלה בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=he#p-drycream
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=he#p-drycream
 ```
 
 ### English
@@ -266,7 +266,7 @@ Note: the store runs a subscription programme — check whether your order is on
 
 Disclosure: we may earn a commission at no extra cost to you. #ad #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=en#p-drycream
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=en#p-drycream
 ```
 
 ---
@@ -286,7 +286,7 @@ https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7
 
 إفصاح: قد نربح عمولة دون تكلفة إضافية عليك. #إعلان #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=ar#p-bathoil
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=ar#p-bathoil
 ```
 
 ### העברית
@@ -300,7 +300,7 @@ https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7
 
 גילוי נאות: אנחנו עשויים לקבל עמלה בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=he#p-bathoil
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=he#p-bathoil
 ```
 
 ### English
@@ -314,7 +314,7 @@ Note: the store runs a subscription programme — check the order type before pa
 
 Disclosure: we may earn a commission at no extra cost to you. #ad #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/fb9cd0e30576797be421d28ebdc59d392a7b52bb/site/index.html?lang=en#p-bathoil
+https://rawcdn.githack.com/SD9905/routineena/8882c36f2ff83f2f7bc8f034e7f0df949740760d/site/index.html?lang=en#p-bathoil
 ```
 
 ---
@@ -338,6 +338,6 @@ $py='C:\Users\Sosod\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\py
 # chrome --headless=new --disable-gpu --hide-scrollbars --window-size=1080,1350 --force-device-scale-factor=1 --virtual-time-budget=4500 --screenshot="OUT.png" "file:///.../src/01-winter-edit-roundup.html"
 ```
 
-- الرسومات تأتي من `body_svg()` في `assets/source/build_store_page.py` — أي تعديل على رسم المنتج ينعكس على الموقع والمنشورات معاً.
+- الرسومات التوضيحية للمنشورات تأتي من `body_svg()` في `assets/source/build_store_page.py`؛ أما صور بطاقات الموقع فتأتي من `site/assets/products/` عبر `build_product_images.py`.
 - الصور النهائية في `marketing/winter-edit/*.png`؛ الملفات المصدرية للصور في `marketing/winter-edit/src/*.html`.
 - **هذه المسودّات لم تُنشر.** عند الموافقة على النصوص يمكن نشرها من صفحة فيسبوك (يدوياً أو بجدولة)؛ أخبرني لأبدأ بذلك.
