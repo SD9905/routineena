@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+
+@font-face{font-family:'Fraunces';src:url('../../../site/assets/fonts/Fraunces.ttf');font-weight:100 900;font-style:normal}
+@font-face{font-family:'DM Sans';src:url('../../../site/assets/fonts/DMSans.ttf');font-weight:100 1000;font-style:normal}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:'DM Sans',sans-serif;background:#F7F0E4;color:#16382E}
+.post{position:relative;width:1080px;height:1350px;padding:54px 60px 44px;display:flex;flex-direction:column;overflow:hidden;background:
+  radial-gradient(circle at 88% 2%,rgba(232,194,172,.55),transparent 32%),
+  radial-gradient(circle at 0% 72%,rgba(170,184,156,.36),transparent 30%),#F7F0E4}
+.top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:16px;font-family:'Fraunces',serif;font-size:42px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.brand img{width:56px;height:56px;display:block}
+.tag{font-size:16px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#D26A4A;border:1.5px solid rgba(22,56,46,.16);border-radius:999px;padding:12px 24px;background:rgba(255,252,247,.55)}
+.headline{margin-top:48px;max-width:900px;position:relative;z-index:2}
+.kicker{font-size:18px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#D26A4A;margin-bottom:16px}
+h1{font-family:'Fraunces',serif;font-size:102px;line-height:.98;letter-spacing:-.035em;font-weight:600}
+h1 em{font-style:italic;font-weight:500;color:#D26A4A}
+.panel{position:relative;margin-top:34px;flex:1;background:#16382E;border-radius:60px;overflow:hidden;display:grid;grid-template-columns:300px 1fr;align-items:center;gap:14px;padding:40px 46px}
+.panel:before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;background:rgba(232,194,172,.12);top:-280px;left:-190px}
+.panel:after{content:"";position:absolute;width:720px;height:720px;border-radius:50%;border:2px solid rgba(247,240,228,.08);bottom:-360px;right:-230px}
+.panel-left{position:relative;z-index:2;color:#F7F0E4;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.price{font-family:'DM Sans',sans-serif;font-size:78px;font-weight:800;letter-spacing:-.03em;color:#E3B263;line-height:1;direction:ltr}
+.price-note{font-size:16px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:rgba(247,240,228,.62);margin-top:12px;line-height:1.5}
+.rule{width:64px;height:3px;border-radius:2px;background:#E3B263;margin:30px 0 26px;opacity:.85}
+.facts{display:flex;flex-direction:column;gap:16px}
+.fact{display:flex;align-items:flex-start;gap:12px;font-size:21px;font-weight:600;line-height:1.3;color:rgba(247,240,228,.92)}
+.fact i{width:9px;height:9px;border-radius:50%;background:#E3B263;flex:0 0 auto;margin-top:9px}
+.panel-right{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;height:100%}
+.arch{position:relative;width:100%;height:640px;border-radius:320px 320px 34px 34px;background:#F7F0E4;display:flex;align-items:flex-end;justify-content:center;padding:20px 18px 26px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.2)}
+.arch:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:rgba(221,228,211,.85);top:28px;left:50%;transform:translateX(-50%)}
+.arch svg{position:relative;z-index:1;width:112%;height:auto;display:block;flex:0 0 auto}
+.bottom{display:flex;justify-content:space-between;align-items:center;margin-top:30px;position:relative;z-index:2}
+.slogan{font-family:'Fraunces',serif;font-style:italic;font-size:42px;font-weight:500;letter-spacing:-.01em;color:#16382E}
+.fine{font-size:15px;letter-spacing:.13em;text-transform:uppercase;color:rgba(22,56,46,.55);font-weight:600}
+.tone-mint{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#D6E2D2,#F3ECDD)}
+.tone-mist{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#E8E2D2,#F7EFE2)}
+.tone-frost{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.6),transparent 55%),linear-gradient(150deg,#D9E6E5,#F4EEE4)}
+.tone-honey{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#F4E4C8,#F8F0E3)}
+
+</style>
+</head>
+<body>
+<main class="post">
+  <div class="top">
+    <div class="brand"><img src="../../../site/assets/logo-mark.svg" alt="">Routineena</div>
+    <div class="tag">The Winter Edit · 02</div>
+  </div>
+  <div class="headline">
+    <div class="kicker">HAIR CARE · NEW PICK</div>
+    <h1>Wash day,<br><em>in two steps.</em></h1>
+  </div>
+  <div class="panel">
+    <div class="panel-left">
+      <div class="price">₪109</div>
+      <div class="price-note">500 ml + 500 ml</div>
+      <div class="rule"></div>
+      <div class="facts">
+<div class="fact"><i></i><span>Salt-free shampoo</span></div>
+<div class="fact"><i></i><span>Keratin mask</span></div>
+<div class="fact"><i></i><span>Save ₪49 vs. buying separately</span></div>
+      </div>
+    </div>
+    <div class="panel-right">
+      <div class="arch tone-mint">
+        <svg viewBox="0 0 400 300" aria-hidden="true" style="width:130%">
+      <ellipse cx="200" cy="268" rx="136" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="104" y="98" width="40" height="15" rx="7.5" fill="#16382E"/>
+      <rect x="74" y="102" width="36" height="9" rx="4.5" fill="#16382E"/>
+      <rect x="122" y="112" width="10" height="16" fill="#244C3F"/>
+      <rect x="106" y="126" width="36" height="14" rx="6" fill="#E3B263"/>
+      <rect x="82" y="138" width="84" height="120" rx="22" fill="#16382E"/>
+      <rect x="92" y="150" width="7" height="94" rx="3.5" fill="#F7F0E4" opacity=".12"/>
+      <rect x="96" y="164" width="56" height="78" rx="10" fill="#F7F0E4"/>
+      <circle cx="124" cy="190" r="13" fill="#DDE4D3"/>
+      <path d="M124 181 C116 184 114 190 115 196 C121 194 125 188 124 181 Z" fill="#16382E"/>
+      <rect x="105" y="212" width="38" height="4.5" rx="2.25" fill="#16382E" opacity=".75"/>
+      <rect x="110" y="222" width="28" height="3.5" rx="1.75" fill="#16382E" opacity=".3"/>
+      <rect x="228" y="198" width="112" height="60" rx="18" fill="#D26A4A"/>
+      <rect x="222" y="174" width="124" height="34" rx="13" fill="#16382E"/>
+      <rect x="232" y="181" width="46" height="5" rx="2.5" fill="#F7F0E4" opacity=".12"/>
+      <rect x="240" y="213" width="88" height="34" rx="8" fill="#F7F0E4"/>
+      <circle cx="284" cy="228" r="10" fill="#EDC4A9"/>
+      <path d="M284 221 C278 223 277 228 278 232 C282 231 285 226 284 221 Z" fill="#16382E"/>
+      <path d="M50.0 108.0 Q51.8 114.2 58.0 116.0 Q51.8 117.8 50.0 124.0 Q48.2 117.8 42.0 116.0 Q48.2 114.2 50.0 108.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <path d="M352.0 86.0 Q353.3 90.7 358.0 92.0 Q353.3 93.3 352.0 98.0 Q350.7 93.3 346.0 92.0 Q350.7 90.7 352.0 86.0 Z" fill="#E3B263" opacity="0.95"/>
+      <circle cx="356" cy="232" r="4" fill="#16382E" opacity=".16"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="bottom">
+    <span class="slogan">Care, in a rhythm.</span>
+    <span class="fine">routineena · the store · lashantel</span>
+  </div>
+</main>
+</body>
+</html>
