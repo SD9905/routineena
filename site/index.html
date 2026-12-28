@@ -144,6 +144,8 @@
     .local-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
     .local-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
     .store-pill{display:inline-flex;align-items:center;border-radius:999px;padding:6px 12px;background:var(--forest);color:var(--cream);font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;direction:ltr;white-space:nowrap}
+    .local-badges{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .local-aff{display:inline-flex;align-items:center;border-radius:999px;padding:5px 10px;background:rgba(210,106,74,.12);color:var(--terra);font-size:12px;font-weight:800;white-space:nowrap}
     .local-cat{font-size:14px;font-weight:700;color:var(--terra);text-align:end}
     .local-art{height:132px;border-radius:22px;display:grid;place-items:center;margin-bottom:16px;overflow:hidden}
     .local-art svg{width:180px;height:132px;display:block}
@@ -385,7 +387,7 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div><div class="kicker" data-i18n="local.kicker">متاجر إسرائيلية</div><h2 data-i18n="local.title">ستة منتجات…<br><em>باختيار هادئ.</em></h2></div>
-          <p data-i18n="local.lead">ستة منتجات أساسية من متاجر إسرائيلية: فيتامين D3، مغنيسيوم، شامبو لطيف وزيت للأطفال. الأسعار بالشيكل كما ظهرت وقت المراجعة، وروابط العمولة تُفعّل بعد الموافقة على برامج الشراكة.</p>
+          <p data-i18n="local.lead">ستة منتجات أساسية من متاجر إسرائيلية: فيتامين D3، مغنيسيوم، شامبو لطيف وزيت للأطفال. الأسعار بالشيكل كما ظهرت وقت المراجعة. بعض الروابط روابط عمولة مفعّلة، وباقيها مباشر حتى الموافقة على برامج الشراكة.</p>
         </div>
         <div class="local-grid">
           <article class="local-card reveal">
@@ -421,12 +423,12 @@
             <a class="btn small outline local-link" href="https://alchymist.co.il/product/magnesium-bisglycinate-150-capsules-2/" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
           </article>
           <article class="local-card reveal">
-            <div class="local-top"><span class="store-pill">Lashantel</span><span class="local-cat" data-i18n="local5.cat">عناية بالشعر</span></div>
+            <div class="local-top"><span class="local-badges"><span class="store-pill">Lashantel</span><span class="local-aff" data-i18n="local.aff">رابط عمولة</span></span><span class="local-cat" data-i18n="local5.cat">عناية بالشعر</span></div>
             <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="78" y="6" width="24" height="17" rx="5" fill="#16382E"/><rect x="87" y="21" width="6" height="18" fill="#16382E"/><rect x="66" y="32" width="48" height="18" rx="7" fill="#16382E"/><rect x="52" y="48" width="76" height="67" rx="20" fill="#16382E"/><rect x="67" y="64" width="46" height="34" rx="9" fill="#FFFCF7"/><text x="90" y="87" text-anchor="middle" font-family="DM Sans" font-size="15" font-weight="700" fill="#193B31">2in1</text></svg></div>
             <h3 data-i18n="local5.title">شامبو وبلسم بدون أملاح Agiva 2-in-1</h3>
             <p data-i18n="local5.desc">تركيبة بدون أملاح لطيفة للاستخدام اليومي ولجميع أنواع الشعر، تساعد على تقليل الجفاف. عبوة عائلية 800 مل من Lashantel.</p>
             <div class="local-meta"><span class="local-price" dir="ltr">₪79</span><span class="local-size" data-i18n="local5.size">800 مل</span></div>
-            <a class="btn small outline local-link" href="https://www.lashantel.co.il/product/%d7%a9%d7%9e%d7%a4%d7%95-%d7%95%d7%9e%d7%a8%d7%9b%d7%9a-%d7%9c%d7%9c%d7%90-%d7%9e%d7%9c%d7%97%d7%99%d7%9d-agiva-2-in-1-shampoo-800ml-%d7%90%d7%92%d7%99%d7%91%d7%94/" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
+            <a class="btn small outline local-link" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https://www.lashantel.co.il/product/%d7%a9%d7%9e%d7%a4%d7%95-%d7%95%d7%9e%d7%a8%d7%9b%d7%9a-%d7%9c%d7%9c%d7%90-%d7%9e%d7%9c%d7%97%d7%99%d7%9d-agiva-2-in-1-shampoo-800ml-%d7%90%d7%92%d7%99%d7%91%d7%94/" target="_blank" rel="sponsored noopener" data-i18n="local.view">زيارة المنتج ↗</a>
           </article>
           <article class="local-card reveal">
             <div class="local-top"><span class="store-pill">Mommycare</span><span class="local-cat" data-i18n="local6.cat">عناية الطفل</span></div>
@@ -437,7 +439,7 @@
             <a class="btn small outline local-link" href="https://www.mommycare.co.il/items/2848383" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
           </article>
         </div>
-        <div class="local-note"><span>✦</span><span data-i18n="local.note">الأسعار والتوفر كما ظهرت في 27/12/2026 وقد تتغير. الشحن داخل إسرائيل بحسب سياسة كل متجر؛ تحقّقي من الشحن إلى منطقتك قبل الطلب. الروابط الحالية مباشرة إلى صفحات المنتجات وليست روابط عمولة بعد. المعلومات عامة وليست نصيحة طبية.</span></div>
+        <div class="local-note"><span>✦</span><span data-i18n="local.note">الأسعار والتوفر كما ظهرت في 27/12/2026 وقد تتغير. الشحن داخل إسرائيل بحسب سياسة كل متجر؛ تحقّقي من الشحن إلى منطقتك قبل الطلب. قد نربح عمولة من روابط الشركاء المعلّمة دون تكلفة إضافية عليك، وبعض الروابط لا تزال مباشرة. المعلومات عامة وليست نصيحة طبية.</span></div>
       </div>
     </section>
 
@@ -514,7 +516,7 @@
   <footer>
     <div class="wrap foot">
       <div>© <span id="year"></span> Routineena — Care, in a rhythm.</div>
-      <div data-i18n="foot.note">هذا الموقع قد يحتوي روابط تابعة عند تفعيلها. <a href="#disclosure">اقرئي الإفصاح</a>.</div>
+      <div data-i18n="foot.note">هذا الموقع قد يحتوي روابط تابعة. <a href="#disclosure">اقرئي الإفصاح</a>.</div>
     </div>
   </footer>
 
@@ -611,9 +613,10 @@
           'local.nextCta':'شوفي المنتجات المحلية',
           'local.kicker':'متاجر إسرائيلية',
           'local.title':'ستة منتجات…<br><em>باختيار هادئ.</em>',
-          'local.lead':'ستة منتجات أساسية من متاجر إسرائيلية: فيتامين D3، مغنيسيوم، شامبو لطيف وزيت للأطفال. الأسعار بالشيكل كما ظهرت وقت المراجعة، وروابط العمولة تُفعّل بعد الموافقة على برامج الشراكة.',
+          'local.lead':'ستة منتجات أساسية من متاجر إسرائيلية: فيتامين D3، مغنيسيوم، شامبو لطيف وزيت للأطفال. الأسعار بالشيكل كما ظهرت وقت المراجعة. بعض الروابط روابط عمولة مفعّلة، وباقيها مباشر حتى الموافقة على برامج الشراكة.',
           'local.view':'زيارة المنتج ↗',
-          'local.note':'الأسعار والتوفر كما ظهرت في 27/12/2026 وقد تتغير. الشحن داخل إسرائيل بحسب سياسة كل متجر؛ تحقّقي من الشحن إلى منطقتك قبل الطلب. الروابط الحالية مباشرة إلى صفحات المنتجات وليست روابط عمولة بعد. المعلومات عامة وليست نصيحة طبية.',
+          'local.aff':'رابط عمولة',
+          'local.note':'الأسعار والتوفر كما ظهرت في 27/12/2026 وقد تتغير. الشحن داخل إسرائيل بحسب سياسة كل متجر؛ تحقّقي من الشحن إلى منطقتك قبل الطلب. قد نربح عمولة من روابط الشركاء المعلّمة دون تكلفة إضافية عليك، وبعض الروابط لا تزال مباشرة. المعلومات عامة وليست نصيحة طبية.',
           'local1.cat':'فيتامين D3',
           'local1.title':'فيتامين D3 سائل 1,000 وحدة دولية',
           'local1.desc':'خيار الميزانية: 20 مل بسعر 25 ₪ من NAVA، متجر إسرائيلي متخصص في المكمّلات والأعشاب. سائل بسيط للاستخدام اليومي.',
@@ -638,7 +641,7 @@
           'local6.title':'زيت مساج للأطفال',
           'local6.desc':'مزيج نباتي من اللوز الحلو، دوّار الشمس، الكالندولا، اللافندر والبابونج. للتدليك الخارجي فقط وبحسب التعليمات.',
           'local6.size':'100 مل',
-          'foot.note':"هذا الموقع قد يحتوي روابط تابعة عند تفعيلها. <a href='#disclosure'>اقرئي الإفصاح</a>."
+          'foot.note':"هذا الموقع قد يحتوي روابط تابعة. <a href='#disclosure'>اقرئي الإفصاح</a>."
         },
         en:{
           'meta.title':'Routineena | Care, in a rhythm.',
@@ -728,9 +731,10 @@
           'local.nextCta':'See the Israeli shop picks',
           'local.kicker':'Israeli shops',
           'local.title':'Six products…<br><em>chosen calmly.</em>',
-          'local.lead':'Six everyday products from Israeli shops: vitamin D3, magnesium, a gentle shampoo, and a baby oil. Prices are in shekels as shown at review time; affiliate links go live after our partner applications are approved.',
+          'local.lead':'Six everyday products from Israeli shops: vitamin D3, magnesium, a gentle shampoo, and a baby oil. Prices are in shekels as shown at review time. Some links are active affiliate links; the rest remain direct until partner approvals come through.',
           'local.view':'View product ↗',
-          'local.note':'Prices and availability were checked on 27/12/2026 and may change. Shipping within Israel is set by each store; confirm delivery to your area before ordering. The current links go directly to product pages and are not affiliate links yet. This is general information, not medical advice.',
+          'local.aff':'Affiliate link',
+          'local.note':'Prices and availability were checked on 27/12/2026 and may change. Shipping within Israel is set by each store; confirm delivery to your area before ordering. We may earn a commission from marked partner links at no extra cost to you, and some links are still direct. This is general information, not medical advice.',
           'local1.cat':'Vitamin D3',
           'local1.title':'Liquid Vitamin D3, 1,000 IU',
           'local1.desc':'The budget pick: 20 ml for ₪25 from NAVA, an Israeli supplement and herbal store. A simple liquid for a daily routine.',
@@ -755,7 +759,7 @@
           'local6.title':'Baby Massage Oil',
           'local6.desc':'A plant-oil blend of sweet almond, sunflower, calendula, lavender, and chamomile. For external massage use only, following the label.',
           'local6.size':'100 ml',
-          'foot.note':"This site may contain affiliate links once activated. <a href='#disclosure'>Read the disclosure</a>."
+          'foot.note':"This site may contain affiliate links. <a href='#disclosure'>Read the disclosure</a>."
         },
         he:{
           'meta.title':'Routineena | טיפול שחוזר… בחכמה',
@@ -845,9 +849,10 @@
           'local.nextCta':'למוצרים מחנויות ישראליות',
           'local.kicker':'חנויות ישראליות',
           'local.title':'שישה מוצרים…<br><em>בבחירה רגועה.</em>',
-          'local.lead':'שישה מוצרים יומיומיים מחנויות ישראליות: ויטמין D3, מגנזיום, שמפו עדין ושמן לתינוקות. המחירים בשקלים כפי שהופיעו בעת הסקירה; קישורי השותפים יופעלו לאחר אישור הבקשות.',
+          'local.lead':'שישה מוצרים יומיומיים מחנויות ישראליות: ויטמין D3, מגנזיום, שמפו עדין ושמן לתינוקות. המחירים בשקלים כפי שהופיעו בעת הסקירה. חלק מהקישורים הם קישורי שותפים פעילים, והשאר ישירים עד לאישור הבקשות.',
           'local.view':'לעמוד המוצר ↗',
-          'local.note':'המחירים והזמינות נבדקו ב-27/12/2026 ועשויים להשתנות. המשלוח בתוך ישראל לפי כל חנות; יש לבדוק אפשרות משלוח לאזור שלכם לפני ההזמנה. הקישורים הנוכחיים ישירים לעמודי המוצר ואינם קישורי שותפים עדיין. המידע כללי ואינו ייעוץ רפואי.',
+          'local.aff':'קישור שותפים',
+          'local.note':'המחירים והזמינות נבדקו ב-27/12/2026 ועשויים להשתנות. המשלוח בתוך ישראל לפי כל חנות; יש לבדוק אפשרות משלוח לאזור שלכם לפני ההזמנה. אנחנו עשויים להרוויח עמלה מקישורי שותפים מסומנים ללא עלות נוספת עבורכם, וחלק מהקישורים עדיין ישירים. המידע כללי ואינו ייעוץ רפואי.',
           'local1.cat':'ויטמין D3',
           'local1.title':'ויטמין D3 נוזלי 1,000 יחב״ל',
           'local1.desc':'בחירת התקציב: 20 מ״ל ב-25 ₪ מ-NAVA, חנות ישראלית לתוספים וצמחי מרפא. נוזל פשוט לשגרה יומית.',
@@ -872,7 +877,7 @@
           'local6.title':'שמן עיסוי תינוקות',
           'local6.desc':'תערובת שמנים צמחיים של שקדים, חמניות, קלנדולה, לבנדר וקמומיל. לשימוש חיצוני בלבד ולפי ההוראות.',
           'local6.size':'100 מ״ל',
-          'foot.note':"האתר הזה עשוי להכיל קישורים שיווקיים לאחר הפעלתם. <a href='#disclosure'>קראו את גילוי הנאות</a>."
+          'foot.note':"האתר הזה עשוי להכיל קישורים שיווקיים. <a href='#disclosure'>קראו את גילוי הנאות</a>."
         }
       };
       var html=document.documentElement;
