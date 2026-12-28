@@ -4,9 +4,9 @@
 
 - الملف الرئيسي: `site/index.html`
 - الأصول: `site/assets/logo-mark.svg` و`site/assets/og-cover.png`
-- رابط مؤقت يعمل الآن (العربية افتراضياً): `https://rawcdn.githack.com/SD9905/routineena/1b22a6f378bea4c7694e0047f88ed4f75af7a4a6/site/index.html`
-- النسخة الإنجليزية: `https://rawcdn.githack.com/SD9905/routineena/1b22a6f378bea4c7694e0047f88ed4f75af7a4a6/site/index.html?lang=en`
-- النسخة العبرية: `https://rawcdn.githack.com/SD9905/routineena/1b22a6f378bea4c7694e0047f88ed4f75af7a4a6/site/index.html?lang=he`
+- رابط مؤقت يعمل الآن (العربية افتراضياً): `https://rawcdn.githack.com/SD9905/routineena/89a1fdcb20caa5aed127f5136236359e75862d7c/site/index.html`
+- النسخة الإنجليزية: `https://rawcdn.githack.com/SD9905/routineena/89a1fdcb20caa5aed127f5136236359e75862d7c/site/index.html?lang=en`
+- النسخة العبرية: `https://rawcdn.githack.com/SD9905/routineena/89a1fdcb20caa5aed127f5136236359e75862d7c/site/index.html?lang=he`
 - رابط GitHub Pages الرسمي بعد التفعيل: `https://sd9905.github.io/routineena/`
 
 ## ماذا تحتوي الصفحة؟
