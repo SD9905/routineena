@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Routineena | عناية تتكرر… بذكاء</title>
-  <meta name="description" content="Routineena: أساسيات عناية شهرية باختيار واضح وبدون مبالغة. فيتامينات، عناية شخصية، ومنتجات مختارة من متاجر إسرائيلية — مع إفصاح كامل عن الروابط التابعة.">
-  <meta property="og:title" content="Routineena | عناية تتكرر… بذكاء">
-  <meta property="og:description" content="أساسيات شهرية للبيت والعيلة، ومنتجات مختارة من متاجر إسرائيلية بأسعار بالشيكل.">
+  <title>Routineena | المتجر — رفّ صغير، عناية بإيقاع</title>
+  <meta name="description" content="متجر Routineena: 9 منتجات مختارة للعناية بالشعر والأم والطفل من متجرين إسرائيليين شريكين، بأسعار بالشيكل وروابط شراء مباشرة وإفصاح واضح.">
+  <meta property="og:title" content="Routineena | المتجر — رفّ صغير، عناية بإيقاع">
+  <meta property="og:description" content="رفّ صغير من 9 منتجات للعناية بالشعر والأم والطفل، من Lashantel وMommycare، بأسعار بالشيكل.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ar_AR">
   <meta property="og:image" content="https://raw.githubusercontent.com/SD9905/routineena/main/site/assets/og-cover.png">
@@ -32,7 +32,7 @@
       --font-body:'Tajawal',system-ui,sans-serif;--font-head:'Tajawal',system-ui,sans-serif;
       --ink:#193B31;--forest:#16382E;--forest-2:#244C3F;--cream:#F7F0E4;--paper:#FFFCF7;
       --sage:#A8B99A;--sage-soft:#DDE4D3;--peach:#EDC4A9;--terra:#D26A4A;--gold:#E3B263;
-      --muted:rgba(32,56,45,.67);--line:rgba(32,56,45,.11);--radius:34px;
+      --muted:rgba(32,56,45,.67);--line:rgba(32,56,45,.11);--radius:32px;
       --shadow:0 24px 60px rgba(32,56,45,.10);
     }
     html[lang="en"]{--font-body:'DM Sans',system-ui,sans-serif;--font-head:'Fraunces',Georgia,serif}
@@ -48,211 +48,237 @@
     button{font:inherit}
     .en{font-family:'DM Sans',sans-serif;direction:ltr;text-transform:uppercase;letter-spacing:.24em}
     .wrap{width:min(1180px,calc(100% - 40px));margin-inline:auto}
-    .star{display:inline-block;vertical-align:middle}
+    a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--terra);outline-offset:3px;border-radius:6px}
+    ::selection{background:var(--peach)}
+    [hidden]{display:none!important}
     /* Header */
-    .top{position:sticky;top:0;z-index:50;padding:14px 0;background:rgba(248,242,232,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(32,56,45,.07)}
-    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces',serif;font-variation-settings:'opsz' 144,'wght' 620,'SOFT' 100,'WONK' 0;font-weight:620;font-size:33px;letter-spacing:-.03em;direction:ltr;flex:0 0 auto}
-    .brand .star{width:44px;height:44px;flex:0 0 auto}
-    .brand small{font-family:'DM Sans';font-size:10px;font-weight:600;letter-spacing:.23em;text-transform:uppercase;color:var(--terra);display:block;line-height:1;margin-top:2px}
+    .top{position:sticky;top:0;z-index:60;padding:13px 0;background:rgba(248,242,232,.86);backdrop-filter:blur(18px);border-bottom:1px solid rgba(32,56,45,.07)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:11px;direction:ltr;flex:0 0 auto}
+    .brand-mark{width:44px;height:44px;display:block}
+    .brand-text{display:flex;flex-direction:column;font-family:'Fraunces',serif;font-variation-settings:'opsz' 144,'wght' 620,'SOFT' 100,'WONK' 0;font-weight:620;font-size:31px;letter-spacing:-.03em;line-height:1}
+    .brand-text small{font-family:'DM Sans',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--terra);margin-top:4px}
     .links{display:flex;align-items:center;gap:clamp(14px,2vw,28px);font-size:18px;font-weight:500;color:rgba(32,56,45,.72)}
     .links a{position:relative;padding:8px 0;white-space:nowrap}
-    .links a:after{content:"";position:absolute;right:0;left:0;bottom:2px;height:2px;border-radius:2px;background:var(--terra);transform:scaleX(0);transform-origin:right;transition:.25s}
+    .links a:after{content:"";position:absolute;inset-inline:0;bottom:2px;height:2px;border-radius:2px;background:var(--terra);transform:scaleX(0);transition:.25s}
     .links a:hover:after{transform:scaleX(1)}
-    html[dir="ltr"] .links a:after{transform-origin:left}
     .nav-actions{display:flex;align-items:center;gap:12px;flex:0 0 auto}
     .lang-switch{direction:ltr;display:inline-flex;align-items:center;gap:2px;padding:4px;border-radius:999px;background:rgba(32,56,45,.07);border:1px solid rgba(32,56,45,.08)}
     .lang-btn{appearance:none;border:0;background:transparent;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;line-height:1;padding:8px 11px;border-radius:999px;color:rgba(32,56,45,.66);transition:background .2s,color .2s}
     .lang-btn:hover{color:var(--forest);background:rgba(255,252,247,.6)}
     .lang-btn[aria-pressed="true"]{background:var(--forest);color:var(--cream);box-shadow:0 4px 10px rgba(33,61,50,.18)}
-    .lang-btn:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;border-radius:999px;padding:14px 26px;font-size:19px;font-weight:700;background:var(--forest);color:var(--cream);box-shadow:0 12px 24px rgba(33,61,50,.16);transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
-    .btn:hover{transform:translateY(-2px);box-shadow:0 18px 30px rgba(33,61,50,.22)}
-    .btn.light{background:var(--cream);color:var(--forest)}
-    .btn.outline{background:transparent;color:var(--forest);border:1.5px solid rgba(32,56,45,.22);box-shadow:none}
-    .btn.small{padding:10px 20px;font-size:17px}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 18px 30px rgba(33,61,50,.22);background:var(--forest-2)}
+    .btn.small{padding:10px 20px;font-size:16px}
+    .btn.outline{background:transparent;color:var(--forest);border:1.5px solid rgba(32,56,45,.24);box-shadow:none}
+    .btn.outline:hover{background:rgba(255,252,247,.7)}
     .nav-actions .btn.small{font-size:16px;padding:10px 18px}
-    .btn:focus-visible,.social:focus-visible,.links a:focus-visible,.brand:focus-visible{outline:2px solid var(--terra);outline-offset:3px}
     /* Hero */
-    .hero{padding:74px 0 56px}
-    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:50px}
-    .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:18px;font-weight:700;color:var(--terra);margin-bottom:20px}
-    .eyebrow .star{width:35px;height:35px}
-    h1{font-size:clamp(58px,7vw,100px);line-height:1.05;letter-spacing:-.035em;font-weight:800}
-    html[lang="en"] h1{font-size:clamp(46px,5vw,74px)}
-    html[lang="he"] h1{font-size:clamp(48px,6.2vw,86px);letter-spacing:0}
-    html[lang="he"] h2{letter-spacing:0}
+    .hero{padding:64px 0 46px}
+    .hero-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;gap:50px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:17px;font-weight:700;color:var(--terra);margin-bottom:18px}
+    .eyebrow .spark{font-size:18px;line-height:1}
+    h1{font-size:clamp(54px,6.4vw,92px);line-height:1.06;letter-spacing:-.035em;font-weight:800}
+    html[lang="en"] h1{font-size:clamp(46px,5.3vw,80px);letter-spacing:-.025em;line-height:1.08}
+    html[lang="he"] h1{font-size:clamp(46px,5.8vw,82px);letter-spacing:0}
     h1 em{font-style:normal;color:var(--terra)}
-    .hero p.lead{font-size:clamp(21px,2vw,27px);line-height:1.65;color:var(--muted);max-width:590px;margin-top:26px}
-    .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:34px}
-    .hero-note{display:flex;align-items:center;gap:10px;font-size:16px;color:var(--muted);margin-top:24px}
-    .hero-note .dot{width:10px;height:10px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 6px rgba(199,110,75,.13);flex:0 0 auto}
-    .hero-art{position:relative;background:var(--forest);border-radius:46px;padding:30px;box-shadow:0 36px 80px rgba(33,61,50,.26);overflow:hidden;min-height:530px;display:flex;flex-direction:column;justify-content:space-between;color:var(--cream)}
-    .hero-art:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:rgba(232,194,172,.15);top:-110px;left:-100px}
-    .hero-art:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;border:1.5px solid rgba(248,242,232,.11);bottom:-210px;right:-150px}
-    .art-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
-    .art-top span:first-child{font-size:18px;font-weight:700;color:var(--peach)}
-    .art-tag{border:1.5px solid rgba(248,242,232,.2);border-radius:999px;padding:7px 16px;font-size:15px;color:rgba(248,242,232,.8)}
-    .art-svg{position:relative;z-index:1;width:100%;max-width:520px;margin:8px auto 0}
-    .art-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1;font-size:16px;color:rgba(248,242,232,.68)}
-    .art-bottom b{color:var(--cream);font-weight:700}
-    /* Values strip */
-    .strip{border-block:1px solid var(--line);padding:20px 0;overflow:hidden}
-    .strip-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:19px;font-weight:700}
-    html[lang="en"] .strip-inner{font-size:17px;gap:16px}
+    .hero p.lead{font-size:clamp(20px,1.9vw,24px);line-height:1.68;color:var(--muted);max-width:600px;margin-top:22px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+    .trust-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+    .trust-chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,252,247,.72);border:1px solid var(--line);font-size:15px;font-weight:500;color:rgba(32,56,45,.78)}
+    .trust-chip .dot{width:7px;height:7px;border-radius:50%;background:var(--terra);flex:0 0 auto}
+    .hero-art{position:relative;display:flex;flex-direction:column;background:var(--forest);border-radius:44px;padding:26px 26px 24px;min-height:560px;color:var(--cream);box-shadow:0 36px 80px rgba(33,61,50,.24);overflow:hidden}
+    .hero-art:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:rgba(232,194,172,.14);top:-130px;inset-inline-start:-110px}
+    .hero-art:after{content:"";position:absolute;width:430px;height:430px;border-radius:50%;border:1.5px solid rgba(248,242,232,.10);bottom:-230px;inset-inline-end:-150px}
+    .art-tag{position:absolute;z-index:2;top:26px;inset-inline-start:26px;border:1.5px solid rgba(248,242,232,.22);border-radius:999px;padding:7px 14px;font-size:14.5px;color:rgba(248,242,232,.85);background:rgba(22,56,46,.35);backdrop-filter:blur(6px)}
+    .art-badge{position:absolute;z-index:2;top:20px;inset-inline-end:22px;width:80px;height:80px;border-radius:50%;background:var(--cream);color:var(--forest);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;transform:rotate(8deg);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+    .art-badge b{font-family:'Fraunces',serif;font-size:30px;font-weight:700;line-height:.9}
+    .art-badge span{font-size:11px;font-weight:700;color:var(--terra);margin-top:4px}
+    .hero-svg{position:relative;z-index:1;display:block;width:100%;max-width:540px;height:auto;margin:46px auto 0}
+    .art-foot{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:12px}
+    .art-foot .slogan{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(22px,2.2vw,29px);font-weight:500;letter-spacing:-.01em;line-height:1.1;direction:ltr}
+    .art-foot .cap{font-size:14px;color:rgba(247,240,228,.66);text-align:end;white-space:nowrap}
+    /* Strip */
+    .strip{border-block:1px solid var(--line);padding:18px 0}
+    .strip-inner{display:flex;justify-content:space-between;gap:16px 22px;flex-wrap:wrap;font-size:18px;font-weight:700}
     .strip-item{display:flex;align-items:center;gap:10px}
-    .strip-item .mini{width:28px;height:28px;border-radius:50%;background:var(--peach);display:grid;place-items:center;font-size:16px;color:var(--forest);flex:0 0 auto}
+    .strip-item .mini{width:28px;height:28px;border-radius:50%;background:var(--peach);display:grid;place-items:center;font-size:14px;color:var(--forest);flex:0 0 auto}
     /* Sections */
-    section{padding:86px 0}
-    section[id]{scroll-margin-top:60px}
-    .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px}
-    .kicker{font-size:18px;font-weight:700;color:var(--terra);margin-bottom:12px}
-    h2{font-size:clamp(39px,4.6vw,64px);line-height:1.14;font-weight:800;letter-spacing:-.025em}
+    section{padding:82px 0}
+    section[id]{scroll-margin-top:70px}
+    .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:26px 34px;margin-bottom:34px;flex-wrap:wrap}
+    .kicker{font-size:17px;font-weight:700;color:var(--terra);margin-bottom:10px}
+    h2{font-size:clamp(38px,4.3vw,60px);line-height:1.14;font-weight:800;letter-spacing:-.025em}
+    html[lang="en"] h2{letter-spacing:-.02em}
+    html[lang="he"] h2{letter-spacing:0}
     h2 em{font-style:normal;color:var(--terra)}
-    .section-head p{max-width:430px;color:var(--muted);font-size:20px;line-height:1.65}
-    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .why-card{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:30px;min-height:250px;box-shadow:0 14px 34px rgba(32,56,45,.05);transition:transform .25s,box-shadow .25s}
-    .why-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-    .why-icon{width:58px;height:58px;border-radius:50%;background:var(--sage-soft);display:grid;place-items:center;margin-bottom:28px;color:var(--forest);font-weight:800;font-size:21px}
-    .why-card:nth-child(2) .why-icon{background:var(--peach)}
-    .why-card:nth-child(3) .why-icon{background:#F0DDB5}
-    .why-card h3{font-size:29px;line-height:1.3;font-weight:800}
-    .why-card p{font-size:19px;color:var(--muted);margin-top:8px}
-    /* Picks */
-    .picks-section{background:var(--forest);color:var(--cream);border-radius:56px;margin-inline:16px;position:relative;overflow:hidden}
-    .picks-section:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(199,110,75,.14);top:-260px;left:-130px}
-    .picks-section .wrap{position:relative;z-index:1}
-    .picks-section .section-head p{color:rgba(248,242,232,.68)}
-    .picks-section .kicker{color:var(--peach)}
-    .picks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .pick{background:rgba(248,242,232,.07);border:1.5px solid rgba(248,242,232,.13);border-radius:32px;padding:26px;display:flex;flex-direction:column;min-height:410px}
-    .pick-visual{height:170px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
-    .pick h3{font-size:34px;font-weight:800;line-height:1.2}
-    .pick .latin{font-weight:700;color:var(--peach);font-size:19px;margin-bottom:5px}
-    .pick p{color:rgba(248,242,232,.65);font-size:18px;line-height:1.6;margin-top:9px;flex:1}
-    .pick .pick-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px;padding-top:18px;border-top:1px solid rgba(248,242,232,.12)}
-    .badge{display:inline-flex;align-items:center;gap:7px;border-radius:999px;padding:8px 15px;font-size:15px;font-weight:700;background:rgba(248,242,232,.10);color:rgba(248,242,232,.8)}
-    .badge.terra{background:var(--terra);color:var(--cream)}
-    .pick a.small{font-size:17px;color:var(--peach);font-weight:700}
-    .pick-note{margin-top:28px;font-size:17px;color:rgba(248,242,232,.57);display:flex;gap:10px;align-items:flex-start;line-height:1.6}
-    .pick-note strong{color:var(--peach);font-weight:700}
-    /* Local Israeli shop picks */
-    .next-stop{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px;padding-top:22px;border-top:1px solid rgba(248,242,232,.12);color:rgba(248,242,232,.7);font-size:17px;line-height:1.6}
-    .next-stop .btn{flex:0 0 auto}
-    .local-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-    .local-card{background:var(--paper);border:1px solid var(--line);border-radius:30px;padding:24px;display:flex;flex-direction:column;min-height:450px;box-shadow:0 14px 34px rgba(32,56,45,.05);transition:transform .25s,box-shadow .25s}
-    .local-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-    .local-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
-    .store-pill{display:inline-flex;align-items:center;border-radius:999px;padding:6px 12px;background:var(--forest);color:var(--cream);font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;direction:ltr;white-space:nowrap}
-    .local-badges{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
-    .local-aff{display:inline-flex;align-items:center;border-radius:999px;padding:5px 10px;background:rgba(210,106,74,.12);color:var(--terra);font-size:12px;font-weight:800;white-space:nowrap}
-    .local-cat{font-size:14px;font-weight:700;color:var(--terra);text-align:end}
-    .local-art{height:132px;border-radius:22px;display:grid;place-items:center;margin-bottom:16px;overflow:hidden}
-    .local-art svg{width:180px;height:132px;display:block}
-    .local-card:nth-child(1) .local-art{background:linear-gradient(135deg,#FFF5DF,#F0DDB5)}
-    .local-card:nth-child(2) .local-art{background:linear-gradient(135deg,#F9E4D7,#EDC4A9)}
-    .local-card:nth-child(3) .local-art{background:linear-gradient(135deg,#EBF1E4,#DDE4D3)}
-    .local-card:nth-child(4) .local-art{background:linear-gradient(135deg,#F7E1D2,#EDC4A9)}
-    .local-card:nth-child(5) .local-art{background:linear-gradient(135deg,#E5EFE6,#CFDDD0)}
-    .local-card:nth-child(6) .local-art{background:linear-gradient(135deg,#FFF1D7,#F0DDB5)}
-    .local-card h3{font-size:25px;line-height:1.3;font-weight:800}
-    html[lang="en"] .local-card h3{font-size:23px}
-    .local-card p{font-size:16.5px;line-height:1.6;color:var(--muted);margin-top:8px;flex:1}
-    .local-meta{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
-    .local-price{font-family:'DM Sans',sans-serif;font-weight:700;font-size:26px;color:var(--forest);line-height:1.1}
-    .local-size{font-size:15px;font-weight:500;color:var(--muted)}
-    .local-link{margin-top:14px;width:100%}
-    .local-note{margin-top:26px;display:flex;gap:10px;align-items:flex-start;background:rgba(168,185,154,.20);border:1px solid rgba(32,56,45,.08);border-radius:22px;padding:18px 20px;font-size:15px;line-height:1.7;color:var(--muted)}
-    .local-note>span:first-child{color:var(--terra);font-weight:800;flex:0 0 auto}
-    /* Checklist */
-    .check-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:44px;align-items:start}
-    .check-intro p{font-size:20px;color:var(--muted);margin-top:17px}
-    .check-panel{background:var(--paper);border-radius:34px;padding:28px;box-shadow:var(--shadow);border:1px solid rgba(32,56,45,.06)}
-    .check-items{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-    .check-item{display:flex;align-items:center;gap:12px;padding:13px 15px;border-radius:18px;border:1.5px solid rgba(32,56,45,.08);cursor:pointer;font-size:20px;font-weight:700;transition:background .2s,border-color .2s;user-select:none}
-    .check-item input{appearance:none;-webkit-appearance:none;width:24px;height:24px;border-radius:8px;border:2px solid rgba(32,56,45,.23);background:transparent;flex:0 0 auto;display:grid;place-items:center;transition:.18s;cursor:pointer}
-    .check-item input:checked{background:var(--forest);border-color:var(--forest)}
-    .check-item input:checked:after{content:"✓";color:var(--cream);font-size:17px;line-height:1;font-family:'DM Sans';font-weight:700}
-    .check-item:has(input:checked){background:rgba(170,184,156,.24);border-color:rgba(33,61,50,.12)}
-    .check-panel-foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-top:20px}
-    .progress{font-size:16px;color:var(--muted)}
-    .check-note{font-size:16px;color:var(--muted);line-height:1.6;margin-top:14px}
-    /* Buyer questions */
-    .questions{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .q-card{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:25px;position:relative}
-    .q-num{font-family:'DM Sans';direction:ltr;text-align:start;font-size:52px;font-weight:300;color:var(--terra);line-height:1}
-    .q-card h3{font-size:27px;line-height:1.35;font-weight:800;margin-top:16px}
-    .q-card p{font-size:18px;color:var(--muted);margin-top:8px}
+    .section-head p{max-width:480px;color:var(--muted);font-size:19px;line-height:1.66}
+    /* Store */
+    #store{padding-top:72px}
+    .filters{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px}
+    .filter{appearance:none;border:1px solid var(--line);background:rgba(255,252,247,.65);padding:10px 20px;border-radius:999px;font-size:16px;font-weight:600;color:rgba(32,56,45,.78);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+    .filter:hover{background:var(--paper);transform:translateY(-1px)}
+    .filter[aria-pressed="true"]{background:var(--forest);color:var(--cream);border-color:var(--forest)}
+    .store-meta{margin:0 0 22px;font-size:14.5px;color:var(--muted);display:flex;align-items:center;gap:8px}
+    .store-meta .pulse{width:7px;height:7px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 5px rgba(168,185,154,.25);flex:0 0 auto}
+    .grid-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+    .product{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:15px 15px 20px;display:flex;flex-direction:column;box-shadow:0 14px 34px rgba(32,56,45,.05);transition:transform .25s,box-shadow .25s;scroll-margin-top:84px}
+    .product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .product-media{position:relative;border-radius:20px;aspect-ratio:4/3.05;display:flex;align-items:center;justify-content:center;padding:8px 12px;margin-bottom:18px;overflow:hidden}
+    .product-media:before{content:"";position:absolute;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.38);top:-70px;inset-inline-end:-60px}
+    .product-media svg{position:relative;z-index:1;width:100%;height:100%;max-height:100%;display:block}
+    .product-tags{position:absolute;z-index:2;top:11px;inset-inline:11px;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
+    .tag{font-size:11.5px;font-weight:700;letter-spacing:.01em;padding:5px 10px;border-radius:999px;background:rgba(255,252,247,.88);backdrop-filter:blur(6px);color:var(--forest);display:inline-flex;align-items:center;gap:5px;border:1px solid rgba(32,56,45,.06);line-height:1.3}
+    .tag.aff{color:#8a4a31;background:rgba(255,246,238,.92)}
+    .tag.aff .dot{width:6px;height:6px;border-radius:50%;background:var(--terra);flex:0 0 auto}
+    .tone-sage{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#DDE4D3,#F1E9DA)}
+    .tone-peach{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#F4DCCB,#F7EFE2)}
+    .tone-gold{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#F0E2C6,#F7EFE2)}
+    .tone-moss{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#D9E1D0,#EFE7D8)}
+    .tone-amber{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#F3DDBE,#F7EFE2)}
+    .tone-rose{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#F6D9C7,#F7EFE2)}
+    .tone-sand{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#EFE4C8,#F7EFE2)}
+    .tone-leaf{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#DCE6D3,#F4EEE1)}
+    .tone-olive{background:radial-gradient(circle at 68% 22%,rgba(255,255,255,.55),transparent 55%),linear-gradient(150deg,#E7E9D2,#F6EEE0)}
+    .product-brand{font-family:'DM Sans',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);margin-bottom:7px;display:block}
+    .product-name{font-size:22px;line-height:1.28;font-weight:800;letter-spacing:-.01em;margin-bottom:9px}
+    .product-meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:13.5px;color:var(--muted);margin-bottom:11px}
+    .product-size{font-weight:600;color:rgba(32,56,45,.82);direction:ltr}
+    .product-meta .sep{width:3px;height:3px;border-radius:50%;background:var(--terra);opacity:.75}
+    .product-desc{font-size:16px;line-height:1.66;color:var(--muted);margin-bottom:18px;flex:1}
+    .product-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:auto}
+    .price{font-family:'DM Sans',sans-serif;font-weight:700;font-size:26px;letter-spacing:-.01em;direction:ltr;color:var(--forest)}
+    .buy{display:inline-flex;align-items:center;gap:7px;padding:11px 17px;border-radius:999px;background:var(--forest);color:var(--cream);font-size:15px;font-weight:700;transition:background .2s,transform .2s;white-space:nowrap}
+    .buy:hover{background:var(--forest-2);transform:translateY(-1px)}
+    .buy .arrow{font-size:14px;line-height:1}
+    /* Routines */
+    .routines-section{background:var(--forest);color:var(--cream);position:relative;overflow:hidden}
+    .routines-section:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(232,194,172,.09);top:-240px;inset-inline-start:-160px}
+    .routines-section:after{content:"";position:absolute;width:480px;height:480px;border-radius:50%;border:1.5px solid rgba(248,242,232,.07);bottom:-260px;inset-inline-end:-160px}
+    .routines-section .wrap{position:relative;z-index:1}
+    .routines-section .kicker{color:var(--peach)}
+    .routines-section h2 em{color:var(--peach)}
+    .routines-section .section-head p{color:rgba(247,240,228,.72)}
+    .routine-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .routine{background:rgba(247,240,228,.06);border:1px solid rgba(247,240,228,.15);border-radius:32px;padding:30px;display:flex;flex-direction:column}
+    .routine-num{font-family:'DM Sans',sans-serif;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--peach);margin-bottom:14px}
+    .routine h3{font-size:clamp(26px,2.4vw,34px);font-weight:800;line-height:1.2;margin-bottom:10px}
+    .routine>p{color:rgba(247,240,228,.7);font-size:16.5px;margin-bottom:18px}
+    .steps{list-style:none;margin-bottom:20px}
+    .step{display:flex;gap:14px;padding:13px 0;border-top:1px solid rgba(247,240,228,.12)}
+    .step:first-child{border-top:0;padding-top:2px}
+    .step-no{width:30px;height:30px;border-radius:50%;background:rgba(247,240,228,.12);color:var(--peach);font-family:'DM Sans',sans-serif;font-weight:700;font-size:13px;display:grid;place-items:center;flex:0 0 auto;margin-top:2px}
+    .step-body{flex:1;min-width:0}
+    .step-action{display:block;font-size:15px;color:rgba(247,240,228,.7);line-height:1.55}
+    .step-product{display:flex;justify-content:space-between;gap:10px;align-items:baseline;margin-top:5px;font-size:16.5px;font-weight:700}
+    .step-product a{color:var(--cream);text-decoration:underline;text-decoration-color:rgba(247,240,228,.28);text-underline-offset:3px}
+    .step-product a:hover{text-decoration-color:var(--peach)}
+    .step-price{font-family:'DM Sans',sans-serif;font-weight:600;font-size:15.5px;color:var(--peach);white-space:nowrap;direction:ltr}
+    .routine-total{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:16px;border-top:1px solid rgba(247,240,228,.16);font-size:15.5px;color:rgba(247,240,228,.82)}
+    .routine-total b{font-family:'DM Sans',sans-serif;font-size:24px;color:var(--cream);white-space:nowrap;direction:ltr}
+    .routines-note{margin-top:20px;font-size:14.5px;color:rgba(247,240,228,.58);display:flex;gap:10px;align-items:flex-start;line-height:1.65;max-width:880px}
+    .routines-note .mini{color:var(--peach);font-size:18px;line-height:1.2;flex:0 0 auto}
+    /* Why */
+    .why-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .why-card{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:26px;box-shadow:0 14px 34px rgba(32,56,45,.05);transition:transform .25s,box-shadow .25s}
+    .why-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .why-num{display:block;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--terra);margin-bottom:18px}
+    .why-card h3{font-size:22px;line-height:1.25;margin-bottom:9px;font-weight:800}
+    .why-card p{font-size:15.5px;line-height:1.66;color:var(--muted)}
     /* Disclosure */
-    .disclosure{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--peach);border-radius:42px;padding:46px;align-items:center;margin-bottom:78px}
-    .disclosure h2{font-size:clamp(38px,4.2vw,57px)}
-    .disclosure p{font-size:21px;line-height:1.7;color:rgba(32,56,45,.8)}
-    .disclosure p+p{margin-top:12px}
-    .disclosure b{font-weight:800}
-    .disclosure-card{background:rgba(255,252,246,.5);border:1px solid rgba(32,56,45,.09);border-radius:26px;padding:26px}
-    .disclosure-card strong{display:block;font-size:25px;font-weight:800;margin-bottom:8px}
-    /* Social + footer */
-    .social-row{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;padding:28px 0}
-    .social-links{display:flex;flex-wrap:wrap;gap:10px}
-    .social{display:flex;align-items:center;gap:8px;border-radius:999px;border:1.5px solid rgba(32,56,45,.16);padding:11px 18px;font-size:17px;font-weight:700;transition:.2s}
-    .social:hover{background:var(--forest);color:var(--cream);border-color:var(--forest)}
-    .social svg{width:20px;height:20px;fill:currentColor}
-    .social.disabled{opacity:.46;pointer-events:none;border-style:dashed}
-    .social small{font-size:13px;font-weight:500;opacity:.8}
-    footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:16px}
-    .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-    .foot a{text-decoration:underline;text-underline-offset:4px}
-    .reveal{opacity:0;transform:translateY(16px);transition:opacity .65s ease,transform .65s ease}
-    .reveal.in{opacity:1;transform:none}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
-    @media(max-width:1120px){
-      .nav{gap:16px}
-      .links{gap:12px;font-size:16px}
-      .nav-actions .btn.small{font-size:15px;padding:9px 15px}
+    .disclosure-card{background:var(--paper);border:1px solid var(--line);border-inline-start:5px solid var(--terra);border-radius:30px;padding:34px;box-shadow:0 14px 34px rgba(32,56,45,.05)}
+    .disclosure-card>p{font-size:19px;color:var(--muted);max-width:760px;margin-bottom:8px}
+    .disclosure-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:22px}
+    .disc-col h3{font-size:19px;font-weight:800;line-height:1.3;margin-bottom:7px}
+    .disc-col p{font-size:15px;line-height:1.66;color:var(--muted)}
+    .disc-note{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-size:14.5px;line-height:1.66;color:var(--muted);display:flex;gap:10px;align-items:flex-start}
+    .disc-note .mini{color:var(--terra);font-size:18px;line-height:1.2;flex:0 0 auto}
+    /* FAQ */
+    .faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;align-items:start}
+    .faq{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:0 22px}
+    .faq summary{cursor:pointer;list-style:none;padding:19px 0;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:14px;align-items:center;line-height:1.4}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary .plus{width:28px;height:28px;border-radius:50%;background:var(--sage-soft);display:grid;place-items:center;font-size:17px;font-weight:500;color:var(--forest);transition:transform .2s;flex:0 0 auto;line-height:1}
+    .faq[open] summary .plus{transform:rotate(45deg)}
+    .faq p{padding:0 0 20px;font-size:15.5px;line-height:1.68;color:var(--muted)}
+    /* Footer */
+    footer{background:var(--forest);color:rgba(247,240,228,.78);padding:36px 0}
+    .foot{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap;font-size:14.5px}
+    .foot .copy{direction:ltr;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+    .foot .brandline{font-family:'Fraunces',serif;font-style:italic;font-size:19px;color:var(--cream);direction:ltr}
+    .foot a{color:var(--peach);text-decoration:underline;text-underline-offset:3px}
+    /* Responsive */
+    @media(max-width:1040px){
+      .hero-grid{grid-template-columns:1fr;gap:34px}
+      .hero-art{order:-1;min-height:auto}
+      .hero-svg{margin-top:34px;max-width:480px}
+      .grid-products{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .why-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .disclosure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .links{gap:16px;font-size:16px}
     }
-    @media(max-width:1080px){
-      .links{display:none}.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:34px}
-      .hero-art{min-height:480px}.why-grid,.picks,.questions{grid-template-columns:1fr}.local-grid{grid-template-columns:repeat(2,1fr)}
-      .check-grid{grid-template-columns:1fr;gap:24px}.disclosure{grid-template-columns:1fr}
-      .section-head{display:block}.section-head p{margin-top:14px}
+    @media(max-width:900px){
+      .nav-actions .btn{display:none}
+      .routine-grid{grid-template-columns:1fr}
     }
-    @media(max-width:600px){
-      .wrap{width:min(100% - 28px,1180px)}.top{padding:10px 0}.brand{font-size:27px}.brand .star{width:38px;height:38px}
-      .nav{flex-wrap:wrap;gap:10px 12px}.nav-actions .btn{display:none}.lang-btn{padding:7px 9px;font-size:12px}
-      .hero{padding:38px 0 40px}.hero-art{padding:22px;border-radius:32px;min-height:430px}
-      .art-bottom{font-size:15px;gap:8px}
-      .hero-actions .btn{flex:1}.strip-inner{justify-content:flex-start;font-size:17px;gap:14px 20px}
-      section{padding:60px 0}.picks-section{border-radius:34px;margin-inline:10px}.pick{padding:23px;min-height:0}
-      .check-items{grid-template-columns:1fr}.check-panel{padding:20px}.disclosure{padding:28px;border-radius:30px;margin-bottom:52px}
-      .next-stop{align-items:flex-start}.local-grid{grid-template-columns:1fr}.local-card{min-height:0;padding:20px}.local-note{padding:16px;font-size:14px}
+    @media(max-width:760px){
+      .links{display:none}
+      .brand-text{font-size:27px}
+      .brand-mark{width:38px;height:38px}
+      .top{padding:11px 0}
+      .hero{padding:36px 0 36px}
+      .hero p.lead{font-size:19px}
+      section{padding:62px 0}
+      .section-head{margin-bottom:26px}
+      .section-head p{font-size:17.5px}
+      .disclosure-card{padding:24px}
     }
-    @media print{
-      .top,.hero,.strip,#why,#picks,#israel,#questions,.disclosure,.social-row,footer,.check-intro .btn,.check-panel-foot .btn{display:none!important}
-      .check-grid{display:block}.check-panel{box-shadow:none;border:0;padding:0}.check-item{break-inside:avoid}
-      body{background:#fff}.check-item input{print-color-adjust:exact}
+    @media(max-width:640px){
+      .wrap{width:min(1180px,calc(100% - 28px))}
+      .grid-products{grid-template-columns:1fr}
+      .why-grid{grid-template-columns:1fr}
+      .disclosure-grid{grid-template-columns:1fr;gap:18px}
+      .faq-list{grid-template-columns:1fr}
+      .hero-art{border-radius:32px;padding:20px 18px 18px}
+      .art-tag{top:18px;inset-inline-start:18px;font-size:13px;padding:6px 11px}
+      .art-badge{top:14px;inset-inline-end:16px;width:70px;height:70px}
+      .art-badge b{font-size:26px}
+      .art-badge span{font-size:10px}
+      .hero-svg{margin-top:40px}
+      .art-foot .cap{font-size:12.5px}
+      .strip-inner{font-size:16px;justify-content:flex-start;gap:12px 20px}
+      .product-name{font-size:21px}
+      .routine{padding:24px 20px}
+      h1{font-size:clamp(40px,11vw,58px)}
+      h2{font-size:clamp(32px,8.6vw,44px)}
+      .btn{padding:13px 22px;font-size:17.5px}
+    }
+    @media (prefers-reduced-motion: reduce){
+      html{scroll-behavior:auto}
+      *{transition:none!important;animation:none!important}
     }
   </style>
 </head>
 <body>
   <header class="top">
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Routineena — الرئيسية" data-aria-key="brand.home">
-        <svg class="star" viewBox="0 0 512 512" aria-hidden="true"><path d="M408.9 375.4 A194 194 0 1 1 359.8 91.4" fill="none" stroke="#829A86" stroke-width="11" stroke-linecap="round"/><circle cx="447" cy="222.3" r="28" fill="#D26A4A"/><path d="M170 376 V160 C170 150 178 142 188 142 H252 C300 142 336 168 336 212 C336 256 300 284 252 284 H170" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/><path d="M246 284 L334 376" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round"/></svg>
-        <span>Routineena<small>Care, in a rhythm</small></span>
+      <a class="brand" href="#top" data-aria-key="brand.home" aria-label="Routineena — المتجر، الرئيسية">
+        <img class="brand-mark" src="assets/logo-mark.svg" alt="" width="44" height="44">
+        <span class="brand-text">Routineena<small>The store</small></span>
       </a>
-      <nav class="links" aria-label="التنقل" data-aria-key="nav.aria">
-        <a href="#why" data-i18n="nav.why">لماذا نحن؟</a>
-        <a href="#picks" data-i18n="nav.picks">اختيارات الشهر</a>
-        <a href="#checklist" data-i18n="nav.checklist">قائمة التعبئة</a>
+      <nav class="links" data-aria-key="nav.aria" aria-label="التنقل الرئيسي">
+        <a href="#store" data-i18n="nav.store">المتجر</a>
+        <a href="#routines" data-i18n="nav.routines">الروتينات</a>
+        <a href="#why" data-i18n="nav.why">معايير الاختيار</a>
         <a href="#disclosure" data-i18n="nav.disclosure">الإفصاح</a>
       </nav>
       <div class="nav-actions">
-        <div class="lang-switch" role="group" aria-label="Language" dir="ltr">
+        <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn" data-lang="ar" lang="ar" aria-label="العربية" aria-pressed="true">AR</button>
           <button type="button" class="lang-btn" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
           <button type="button" class="lang-btn" data-lang="he" lang="he" aria-label="עברית" aria-pressed="false">HE</button>
         </div>
-        <a class="btn small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="cta.follow">تابعينا على فيسبوك</a>
+        <a class="btn small" href="#store" data-i18n="cta.shop">تسوّقي الآن</a>
       </div>
     </div>
   </header>
@@ -260,654 +286,1029 @@
   <main id="top">
     <section class="hero">
       <div class="wrap hero-grid">
-        <div>
-          <div class="eyebrow"><svg class="star" viewBox="0 0 512 512" aria-hidden="true"><path d="M408.9 375.4 A194 194 0 1 1 359.8 91.4" fill="none" stroke="#829A86" stroke-width="11" stroke-linecap="round"/><circle cx="447" cy="222.3" r="28" fill="#D26A4A"/><path d="M170 376 V160 C170 150 178 142 188 142 H252 C300 142 336 168 336 212 C336 256 300 284 252 284 H170" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/><path d="M246 284 L334 376" fill="none" stroke="#16382E" stroke-width="42" stroke-linecap="round"/></svg> <span data-i18n="hero.eyebrow">عناية شهرية باختيار أذكى</span></div>
-          <h1 data-i18n="hero.title">عناية تتكرر…<br><em>بذكاء.</em></h1>
-          <p class="lead" data-i18n="hero.lead">أساسيات شهرية للبيت والعيلة: فيتامينات، عناية شخصية، ومستلزمات يومية. نضيّق الخيارات عليك، نشرح ليش اخترناها، ونخبرك بصراحة إذا كان الرابط تابعاً.</p>
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="spark" aria-hidden="true">✦</span><span data-i18n="hero.eyebrow">متجر Routineena · تشكيلة مختارة</span></span>
+          <h1 data-i18n="hero.title">رفّ صغير.<br><em>عناية بإيقاع.</em></h1>
+          <p class="lead" data-i18n="hero.lead">تسعة منتجات للشعر والأم والطفل، اخترناها من متجرين إسرائيليين شريكين لتكون أساس روتينك الشهري: خيارات أقل، أسباب أوضح، وروابط شراء مباشرة.</p>
           <div class="hero-actions">
-            <a class="btn" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="cta.follow">تابعينا على فيسبوك</a>
-            <a class="btn outline" href="#picks" data-i18n="hero.ctaPicks">اختيارات الشهر</a>
+            <a class="btn" href="#store" data-i18n="cta.hero">تسوّقي التشكيلة</a>
+            <a class="btn outline" href="#routines" data-i18n="cta.routines">اكتشفي الروتينات</a>
           </div>
-          <div class="hero-note"><span class="dot"></span><span data-i18n="hero.note">الحسابات الجديدة قيد التجهيز — فيسبوك متاح الآن.</span></div>
+          <div class="trust-row">
+            <span class="trust-chip"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.trust1">9 منتجات مختارة</span></span>
+            <span class="trust-chip"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.trust2">من متجرين شريكين</span></span>
+            <span class="trust-chip"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.trust3">أسعار بالشيكل</span></span>
+          </div>
         </div>
-        <div class="hero-art" aria-label="رسم توضيحي لمنتجات Routineena الشهرية" data-aria-key="hero.artAria">
-          <div class="art-top"><span data-i18n="art.top">شنطة الشهر</span><span class="art-tag" data-i18n="art.tag">بدون مبالغة</span></div>
-          <svg class="art-svg" viewBox="0 0 700 420" aria-hidden="true">
-            <circle cx="390" cy="185" r="168" fill="#EDC4A9" opacity=".86"/>
-            <ellipse cx="346" cy="375" rx="286" ry="20" fill="#0D1E17" opacity=".3"/>
-            <rect x="76" y="354" width="540" height="12" rx="6" fill="#F7F0E4" opacity=".2"/>
-            <g>
-              <rect x="180" y="92" width="93" height="52" rx="13" fill="#E3B263"/>
-              <rect x="202" y="64" width="49" height="35" rx="9" fill="#F7F0E4" opacity=".88"/>
-              <rect x="108" y="135" width="190" height="232" rx="37" fill="#E3B263"/>
-              <rect x="132" y="206" width="143" height="116" rx="19" fill="#FFFCF7"/>
-              <text x="203" y="272" text-anchor="middle" font-family="DM Sans" font-size="51" font-weight="700" fill="#193B31">D3</text>
-              <text id="artLabel" x="203" y="302" text-anchor="middle" font-family="Tajawal" font-size="18" fill="#193B31">فيتامين يومي</text>
-              <circle cx="143" cy="172" r="8" fill="#16382E"/>
-            </g>
-            <g>
-              <rect x="335" y="232" width="170" height="57" rx="17" fill="#A8B99A"/>
-              <rect x="341" y="274" width="158" height="113" rx="26" fill="#FFFCF7"/>
-              <rect x="364" y="302" width="112" height="66" rx="15" fill="#EDC4A9"/>
-              <text x="420" y="345" text-anchor="middle" font-family="DM Sans" font-size="32" font-weight="700" fill="#193B31">Ω-3</text>
-              <path d="M386 356 q16 -9 32 0 q16 9 32 0" fill="none" stroke="#D26A4A" stroke-width="5" stroke-linecap="round"/>
-            </g>
-            <g>
-              <rect x="528" y="219" width="44" height="29" rx="8" fill="#F7F0E4" opacity=".88"/>
-              <rect x="503" y="242" width="94" height="137" rx="26" fill="#D26A4A"/>
-              <rect x="522" y="273" width="56" height="74" rx="14" fill="#FFFCF7"/>
-              <text x="550" y="317" text-anchor="middle" font-family="DM Sans" font-size="31" font-weight="700" fill="#193B31">Mg</text>
-              <path d="M533 329 q17 -9 34 0" fill="none" stroke="#A8B99A" stroke-width="4.5" stroke-linecap="round"/>
-            </g>
+        <div class="hero-art">
+          <span class="art-tag" data-i18n="art.tag">تشكيلة مختارة</span>
+          <div class="art-badge" aria-hidden="true"><b>9</b><span data-i18n="art.badge">منتجات</span></div>
+          <svg class="hero-svg" viewBox="0 0 560 500" role="img" data-aria-key="hero.artAria" aria-label="رسم توضيحي لرفّ Routineena: شامبو وماسك وزيت على رفّ داخل قوس">
+            
+    <path d="M96 470 V226 A184 184 0 0 1 464 226 V470 Z" fill="#F7F0E4"/>
+    <path d="M114 470 V228 A166 166 0 0 1 446 228 V470 Z" fill="#EFE7D6"/>
+    <circle cx="280" cy="164" r="86" fill="#DDE4D3" opacity=".85"/>
+    <g stroke="#16382E" stroke-width="2.2" stroke-linecap="round" fill="none" opacity=".55">
+      <path d="M404 366 C400 320 393 284 366 246"/>
+    </g>
+    <g fill="#A8B99A" opacity=".9">
+      <ellipse cx="396" cy="330" rx="7" ry="15" transform="rotate(28 396 330)"/>
+      <ellipse cx="388" cy="302" rx="7" ry="15" transform="rotate(-24 388 302)"/>
+      <ellipse cx="380" cy="278" rx="6" ry="13" transform="rotate(30 380 278)"/>
+      <ellipse cx="368" cy="256" rx="6" ry="12" transform="rotate(-20 368 256)"/>
+    </g>
+    <rect x="76" y="366" width="418" height="16" rx="8" fill="#D9B48A"/>
+    <rect x="92" y="382" width="386" height="7" rx="3.5" fill="#16382E" opacity=".22"/>
+    <rect x="160" y="86" width="40" height="16" rx="8" fill="#16382E"/>
+    <rect x="138" y="90" width="36" height="10" rx="5" fill="#16382E"/>
+    <rect x="178" y="102" width="10" height="14" fill="#244C3F"/>
+    <rect x="164" y="116" width="32" height="14" rx="6" fill="#E3B263"/>
+    <rect x="140" y="128" width="86" height="238" rx="24" fill="#16382E"/>
+    <rect x="150" y="140" width="8" height="204" rx="4" fill="#F7F0E4" opacity=".12"/>
+    <rect x="152" y="170" width="62" height="118" rx="11" fill="#F7F0E4"/>
+    <circle cx="183" cy="204" r="16" fill="#DDE4D3"/>
+    <path d="M183 192 C173 196 170 206 173 214 C181 211 185 202 183 192 Z" fill="#16382E"/>
+    <rect x="162" y="238" width="42" height="5" rx="2.5" fill="#16382E" opacity=".75"/>
+    <rect x="167" y="250" width="32" height="4" rx="2" fill="#16382E" opacity=".3"/>
+    <rect x="258" y="286" width="108" height="80" rx="22" fill="#D26A4A"/>
+    <rect x="250" y="250" width="124" height="42" rx="15" fill="#16382E"/>
+    <rect x="262" y="258" width="46" height="6" rx="3" fill="#F7F0E4" opacity=".12"/>
+    <rect x="274" y="306" width="76" height="48" rx="10" fill="#F7F0E4"/>
+    <circle cx="312" cy="326" r="11" fill="#EDC4A9"/>
+    <path d="M312 318 C306 321 305 327 306 332 C311 330 314 325 312 318 Z" fill="#16382E"/>
+    <rect x="294" y="342" width="36" height="4" rx="2" fill="#16382E" opacity=".6"/>
+    <rect x="396" y="252" width="40" height="30" rx="9" fill="#E3B263"/>
+    <rect x="406" y="280" width="20" height="14" fill="#C98A3E"/>
+    <rect x="386" y="292" width="60" height="74" rx="18" fill="#C98A3E"/>
+    <rect x="394" y="302" width="7" height="48" rx="3.5" fill="#FFFCF7" opacity=".25"/>
+    <rect x="394" y="316" width="44" height="36" rx="7" fill="#F7F0E4"/>
+    <path d="M416 322 C410 326 409 332 411 337 C416 335 418 329 416 322 Z" fill="#16382E"/>
+    <path d="M120.0 113.0 Q122.0 120.0 129.0 122.0 Q122.0 124.0 120.0 131.0 Q118.0 124.0 111.0 122.0 Q118.0 120.0 120.0 113.0 Z" fill="#E3B263" opacity="0.95"/>
+    <path d="M236.0 88.0 Q237.3 92.7 242.0 94.0 Q237.3 95.3 236.0 100.0 Q234.7 95.3 230.0 94.0 Q234.7 92.7 236.0 88.0 Z" fill="#D26A4A" opacity="0.9"/>
+    <path d="M332.0 203.0 Q333.5 208.5 339.0 210.0 Q333.5 211.5 332.0 217.0 Q330.5 211.5 325.0 210.0 Q330.5 208.5 332.0 203.0 Z" fill="#E3B263" opacity="0.9"/>
+    <path d="M456.0 154.0 Q457.3 158.7 462.0 160.0 Q457.3 161.3 456.0 166.0 Q454.7 161.3 450.0 160.0 Q454.7 158.7 456.0 154.0 Z" fill="#F7F0E4" opacity="0.8"/>
+    <circle cx="118" cy="306" r="4" fill="#D26A4A" opacity=".75"/>
+    <circle cx="470" cy="300" r="4" fill="#F7F0E4" opacity=".55"/>
+
           </svg>
-          <div class="art-bottom"><span data-i18n="art.count">٣ اختيارات فقط</span><span dir="ltr"><b>Routineena</b> · @routineena</span></div>
+          <div class="art-foot">
+            <span class="slogan">Care, in a rhythm.</span>
+            <span class="cap" data-i18n="art.caption">9 منتجات · 2 متاجر</span>
+          </div>
         </div>
       </div>
     </section>
 
     <div class="strip">
       <div class="wrap strip-inner">
-        <div class="strip-item"><span class="mini">✓</span> <span data-i18n="strip.1">منتجات شهرية متجددة</span></div>
-        <div class="strip-item"><span class="mini">✓</span> <span data-i18n="strip.2">اختيار قبل الشراء</span></div>
-        <div class="strip-item"><span class="mini">✓</span> <span data-i18n="strip.3">إفصاح واضح عن العمولة</span></div>
-        <div class="strip-item"><span class="mini">✓</span> <span data-i18n="strip.4">بدون وعود خارقة</span></div>
+        <span class="strip-item"><span class="mini" aria-hidden="true">✦</span><span data-i18n="strip.1">منتجات تتكرر في الروتين</span></span>
+        <span class="strip-item"><span class="mini" aria-hidden="true">✦</span><span data-i18n="strip.2">سبب واضح لكل اختيار</span></span>
+        <span class="strip-item"><span class="mini" aria-hidden="true">✦</span><span data-i18n="strip.3">إفصاح كامل عن العمولة</span></span>
+        <span class="strip-item"><span class="mini" aria-hidden="true">✦</span><span data-i18n="strip.4">بلا وعود طبية</span></span>
       </div>
     </div>
+
+    <section id="store">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="store.kicker">المتجر</div>
+            <h2 data-i18n="store.title">التشكيلة.<br><em>تسعة، لا أكثر.</em></h2>
+          </div>
+          <p data-i18n="store.lead">لكل منتج هنا سبب: يتكرر استخدامه في الروتين، سعره واضح، والتوفّر مؤكَّد من المتجر الشريك وقت المراجعة. اختاري بالفئة أو خذي روتيناً كاملاً.</p>
+        </div>
+        <div class="filters" role="group" data-aria-key="filter.aria" aria-label="تصفية المنتجات حسب الفئة">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true" data-i18n="filter.all">الكل · 9</button>
+          <button type="button" class="filter" data-filter="hair" aria-pressed="false" data-i18n="filter.hair">العناية بالشعر · 5</button>
+          <button type="button" class="filter" data-filter="mom" aria-pressed="false" data-i18n="filter.mom">الأم والطفل · 4</button>
+        </div>
+        <p class="store-meta"><span class="pulse" aria-hidden="true"></span><span data-i18n="store.meta">الأسعار كما ظهرت لدى المتاجر الشريكة في 28.12.2026 — قد تتغير.</span></p>
+        <div class="grid-products" id="grid">
+          
+      <article class="product" id="p-hyloren" data-cat="hair">
+        <div class="product-media tone-sage">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.hair">الشعر</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="86" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="176" y="58" width="48" height="18" rx="9" fill="#16382E"/>
+      <rect x="148" y="62" width="42" height="11" rx="5.5" fill="#16382E"/>
+      <rect x="196" y="76" width="12" height="20" fill="#244C3F"/>
+      <rect x="178" y="94" width="44" height="16" rx="7" fill="#E3B263"/>
+      <rect x="148" y="108" width="104" height="152" rx="26" fill="#16382E"/>
+      <rect x="160" y="122" width="9" height="116" rx="4.5" fill="#F7F0E4" opacity=".12"/>
+      <rect x="162" y="146" width="76" height="92" rx="12" fill="#F7F0E4"/>
+      <circle cx="200" cy="175" r="16" fill="#DDE4D3"/>
+      <path d="M200 164 C190 168 187 178 190 186 C198 183 202 174 200 164 Z" fill="#16382E"/>
+      <rect x="176" y="200" width="48" height="5" rx="2.5" fill="#16382E" opacity=".78"/>
+      <rect x="182" y="212" width="36" height="4" rx="2" fill="#16382E" opacity=".32"/>
+      <rect x="188" y="222" width="24" height="4" rx="2" fill="#16382E" opacity=".22"/>
+      <path d="M92.0 101.0 Q94.0 108.0 101.0 110.0 Q94.0 112.0 92.0 119.0 Q90.0 112.0 83.0 110.0 Q90.0 108.0 92.0 101.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <path d="M308.0 80.0 Q309.3 84.7 314.0 86.0 Q309.3 87.3 308.0 92.0 Q306.7 87.3 302.0 86.0 Q306.7 84.7 308.0 80.0 Z" fill="#E3B263" opacity="0.95"/>
+      <circle cx="310" cy="198" r="4" fill="#16382E" opacity=".16"/>
+          </svg>
+        </div>
+        <span class="product-brand">MON PLATIN</span>
+        <h3 class="product-name" data-i18n="p.hyloren.name">Hyloren — شامبو حمض الهيالورونيك</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.hyloren.size">500 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.hyloren.step">وقت الغسل</span></div>
+        <p class="product-desc" data-i18n="p.hyloren.desc">شامبو بلا أملاح من Mon Platin، مصمم للشعر المُملّس والجاف. بداية نظيفة للروتين قبل الماسك والزيوت.</p>
+        <div class="product-foot">
+          <span class="price">₪99</span>
+          <a class="buy" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https%3A%2F%2Fwww.lashantel.co.il%2Fproduct%2F%25d7%25a9%25d7%259e%25d7%25a4%25d7%2595-%25d7%2597%25d7%2595%25d7%259e%25d7%25a6%25d7%2594-%25d7%2594%25d7%2599%25d7%2590%25d7%259c%25d7%2595%25d7%25a8%25d7%2595%25d7%25a0%25d7%2599%25d7%25aa-%25d7%2594%25d7%2599%25d7%259c%25d7%2595%25d7%25a8%25d7%259f-hyloren-%25d7%259c%25d7%25a9%25d7%2599%25d7%25a2%25d7%25a8-%25d7%259e%2F" target="_blank" rel="sponsored noopener"><span data-i18n="cta.lashantel">تسوّقي من Lashantel</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product" id="p-allinone" data-cat="hair">
+        <div class="product-media tone-peach">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.hair">الشعر</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="92" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="126" y="150" width="148" height="104" rx="26" fill="#D26A4A"/>
+      <rect x="138" y="160" width="11" height="80" rx="5.5" fill="#F7F0E4" opacity=".16"/>
+      <rect x="118" y="104" width="164" height="56" rx="20" fill="#16382E"/>
+      <rect x="132" y="114" width="58" height="8" rx="4" fill="#F7F0E4" opacity=".12"/>
+      <rect x="150" y="176" width="100" height="64" rx="12" fill="#F7F0E4"/>
+      <circle cx="200" cy="198" r="14" fill="#EDC4A9"/>
+      <path d="M200 189 C192 192 190 199 191 205 C197 203 201 197 200 189 Z" fill="#16382E"/>
+      <rect x="170" y="220" width="60" height="4.5" rx="2.25" fill="#16382E" opacity=".75"/>
+      <rect x="180" y="230" width="40" height="4" rx="2" fill="#16382E" opacity=".28"/>
+      <path d="M302.0 114.0 Q303.8 120.2 310.0 122.0 Q303.8 123.8 302.0 130.0 Q300.2 123.8 294.0 122.0 Q300.2 120.2 302.0 114.0 Z" fill="#E3B263" opacity="0.9"/>
+      <path d="M96.0 184.0 Q97.3 188.7 102.0 190.0 Q97.3 191.3 96.0 196.0 Q94.7 191.3 90.0 190.0 Q94.7 188.7 96.0 184.0 Z" fill="#16382E" opacity="0.25"/>
+          </svg>
+        </div>
+        <span class="product-brand">ROSMARINE</span>
+        <h3 class="product-name" data-i18n="p.allinone.name">Rosmarine — ماسك All-in-One بدون شطف</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.allinone.size">250 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.allinone.step">بعد الغسل</span></div>
+        <p class="product-desc" data-i18n="p.allinone.desc">ماسك مغذٍّ بدون شطف: يفكّ التشابك، يتعامل مع الأطراف المتقصفة، ويُستخدم قبل الحرارة. خطوة صغيرة تصنع فرق الملمس.</p>
+        <div class="product-foot">
+          <span class="price">₪79</span>
+          <a class="buy" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https%3A%2F%2Fwww.lashantel.co.il%2Fproduct%2F%25d7%259e%25d7%25a1%25d7%259b%25d7%2594-%25d7%259c%25d7%259c%25d7%2590-%25d7%25a9%25d7%2598%25d7%2599%25d7%25a4%25d7%2594-all-in-one-%25d7%2594%25d7%259b%25d7%259c-%25d7%2591%25d7%2590%25d7%2597%25d7%2593-rosmarine%2F" target="_blank" rel="sponsored noopener"><span data-i18n="cta.lashantel">تسوّقي من Lashantel</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product" id="p-ampoule" data-cat="hair">
+        <div class="product-media tone-gold">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.hair">الشعر</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="70" ry="10" fill="#16382E" opacity=".10"/>
+      <rect x="178" y="76" width="44" height="30" rx="9" fill="#16382E"/>
+      <rect x="184" y="82" width="7" height="18" rx="3.5" fill="#F7F0E4" opacity=".14"/>
+      <rect x="190" y="106" width="20" height="16" fill="#EAD7BB"/>
+      <rect x="174" y="120" width="52" height="136" rx="20" fill="#F3E5D0"/>
+      <rect x="174" y="120" width="52" height="136" rx="20" fill="none" stroke="#16382E" stroke-opacity=".28" stroke-width="2"/>
+      <path d="M180 190 h40 v42 a16 16 0 0 1 -16 16 h-8 a16 16 0 0 1 -16 -16 z" fill="#D26A4A"/>
+      <rect x="183" y="132" width="7" height="92" rx="3.5" fill="#FFFCF7" opacity=".72"/>
+      <rect x="187" y="144" width="26" height="26" rx="6" fill="#F7F0E4" opacity=".92"/>
+      <path d="M200 151 C194 154 193 160 194 165 C199 163 201 158 200 151 Z" fill="#16382E"/>
+      <path d="M122.0 131.0 Q124.0 138.0 131.0 140.0 Q124.0 142.0 122.0 149.0 Q120.0 142.0 113.0 140.0 Q120.0 138.0 122.0 131.0 Z" fill="#E3B263" opacity="0.92"/>
+      <path d="M292.0 85.0 Q293.5 90.5 299.0 92.0 Q293.5 93.5 292.0 99.0 Q290.5 93.5 285.0 92.0 Q290.5 90.5 292.0 85.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <circle cx="296" cy="210" r="5" fill="#16382E" opacity=".12"/>
+          </svg>
+        </div>
+        <span class="product-brand">ROSMARINE</span>
+        <h3 class="product-name" data-i18n="p.ampoule.name">Rosmarine — أمبولات كيراتين (1×)</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.ampoule.size">10 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.ampoule.step">دفعة أسبوعية</span></div>
+        <p class="product-desc" data-i18n="p.ampoule.desc">أمبولة واحدة غنية بالكيراتين للشعر الجاف أو التالف: خطوة تركيز صغيرة تُضاف مرة في الأسبوع. الطريقة على صفحة المنتج.</p>
+        <div class="product-foot">
+          <span class="price">₪25</span>
+          <a class="buy" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https%3A%2F%2Fwww.lashantel.co.il%2Fproduct%2F%25d7%2590%25d7%259e%25d7%25a4%25d7%2595%25d7%259c%25d7%2594-%25d7%25a7%25d7%25a8%25d7%2598%25d7%2599%25d7%259f-%25d7%259c%25d7%25a9%25d7%2599%25d7%25a7%25d7%2595%25d7%259d-%25d7%2594%25d7%25a9%25d7%2599%25d7%25a2%25d7%25a8-10-%25d7%259e%25d7%259c-%25d7%25a8%25d7%2595%25d7%2596%25d7%259e%25d7%25a8%25d7%2599%25d7%259f-ros%2F" target="_blank" rel="sponsored noopener"><span data-i18n="cta.lashantel">تسوّقي من Lashantel</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product" id="p-olaplex" data-cat="hair">
+        <div class="product-media tone-moss">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.hair">الشعر</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="84" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="176" y="64" width="48" height="46" rx="11" fill="#0F2A22"/>
+      <rect x="183" y="72" width="8" height="30" rx="4" fill="#F7F0E4" opacity=".10"/>
+      <rect x="188" y="108" width="24" height="12" fill="#0F2A22"/>
+      <rect x="150" y="118" width="100" height="142" rx="24" fill="#16382E"/>
+      <rect x="164" y="134" width="72" height="94" rx="12" fill="#F7F0E4"/>
+      <circle cx="200" cy="161" r="16" fill="#DDE4D3"/>
+      <path d="M200 150 C208 155 209 165 206 172 C199 169 197 161 200 150 Z" fill="#16382E"/>
+      <text x="200" y="215" text-anchor="middle" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#16382E">N°3</text>
+      <path d="M94.0 141.0 Q96.0 148.0 103.0 150.0 Q96.0 152.0 94.0 159.0 Q92.0 152.0 85.0 150.0 Q92.0 148.0 94.0 141.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <path d="M306.0 207.0 Q307.5 212.5 313.0 214.0 Q307.5 215.5 306.0 221.0 Q304.5 215.5 299.0 214.0 Q304.5 212.5 306.0 207.0 Z" fill="#E3B263" opacity="0.95"/>
+          </svg>
+        </div>
+        <span class="product-brand">OLAPLEX</span>
+        <h3 class="product-name" data-i18n="p.olaplex.name">Olaplex — N°3 Hair Perfector</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.olaplex.size">100 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.olaplex.step">قبل الغسل · أسبوعياً</span></div>
+        <p class="product-desc" data-i18n="p.olaplex.desc">علاج Olaplex المنزلي: يُوضع على شعر مبلل قبل الشامبو، مرة في الأسبوع حسب التعليمات. خطوة إضافية للشعر الذي مرّ بالصبغة أو الحرارة.</p>
+        <div class="product-foot">
+          <span class="price">₪129</span>
+          <a class="buy" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https%3A%2F%2Fwww.lashantel.co.il%2Fproduct%2Folaplex-n3-%25d7%2598%25d7%2599%25d7%25a4%25d7%2595%25d7%259c-%25d7%2590%25d7%2595%25d7%259c%25d7%25a4%25d7%259c%25d7%25a7%25d7%25a1%2F" target="_blank" rel="sponsored noopener"><span data-i18n="cta.lashantel">تسوّقي من Lashantel</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product" id="p-moroccanoil" data-cat="hair">
+        <div class="product-media tone-amber">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.hair">الشعر</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="88" ry="11" fill="#16382E" opacity=".10"/>
+      <g opacity=".45" transform="translate(13 88) scale(.66)">
+        <rect x="176" y="64" width="48" height="34" rx="10" fill="#E3B263"/>
+        <rect x="188" y="96" width="24" height="16" fill="#C98A3E"/>
+        <rect x="162" y="110" width="76" height="148" rx="20" fill="#C98A3E"/>
+      </g>
+      <rect x="176" y="62" width="48" height="36" rx="10" fill="#E3B263"/>
+      <rect x="183" y="70" width="8" height="20" rx="4" fill="#FFFCF7" opacity=".35"/>
+      <rect x="188" y="98" width="24" height="16" fill="#C98A3E"/>
+      <rect x="162" y="112" width="76" height="146" rx="22" fill="#C98A3E"/>
+      <rect x="172" y="126" width="8" height="102" rx="4" fill="#FFFCF7" opacity=".24"/>
+      <rect x="172" y="148" width="56" height="78" rx="9" fill="#F7F0E4"/>
+      <path d="M200 162 C190 168 187 178 191 186 C199 183 203 172 200 162 Z" fill="#16382E"/>
+      <rect x="184" y="198" width="32" height="4" rx="2" fill="#16382E" opacity=".7"/>
+      <rect x="188" y="208" width="24" height="4" rx="2" fill="#16382E" opacity=".28"/>
+      <path d="M310.0 80.0 Q311.8 86.2 318.0 88.0 Q311.8 89.8 310.0 96.0 Q308.2 89.8 302.0 88.0 Q308.2 86.2 310.0 80.0 Z" fill="#E3B263" opacity="0.95"/>
+      <path d="M92.0 115.0 Q93.5 120.5 99.0 122.0 Q93.5 123.5 92.0 129.0 Q90.5 123.5 85.0 122.0 Q90.5 120.5 92.0 115.0 Z" fill="#D26A4A" opacity="0.8"/>
+          </svg>
+        </div>
+        <span class="product-brand">MOROCCANOIL</span>
+        <h3 class="product-name" data-i18n="p.moroccanoil.name">Moroccanoil — Mini</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.moroccanoil.size">10 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.moroccanoil.step">لمسة أخيرة</span></div>
+        <p class="product-desc" data-i18n="p.moroccanoil.desc">زيت الشعر المعروف بحجم مصغّر: قطرة على الأطراف، أو رفيق للسفر. أصغر منتج على الرف وأسهل طريقة للتجربة.</p>
+        <div class="product-foot">
+          <span class="price">₪29</span>
+          <a class="buy" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https%3A%2F%2Fwww.lashantel.co.il%2Fproduct%2F%25d7%25a9%25d7%259e%25d7%259f-%25d7%259e%25d7%25a8%25d7%2595%25d7%25a7%25d7%2590%25d7%2599-%25d7%259e%25d7%2599%25d7%25a0%25d7%2599-10ml-moroccanoil%2F" target="_blank" rel="sponsored noopener"><span data-i18n="cta.lashantel">تسوّقي من Lashantel</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product" id="p-massage" data-cat="mom">
+        <div class="product-media tone-rose">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.mom">الأم والطفل</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="90" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="182" y="62" width="44" height="16" rx="8" fill="#16382E"/>
+      <rect x="150" y="66" width="42" height="10" rx="5" fill="#16382E"/>
+      <rect x="196" y="76" width="12" height="20" fill="#244C3F"/>
+      <rect x="178" y="94" width="44" height="16" rx="7" fill="#E3B263"/>
+      <rect x="148" y="108" width="108" height="150" rx="34" fill="#E9BFA3"/>
+      <rect x="160" y="122" width="9" height="114" rx="4.5" fill="#FFFCF7" opacity=".35"/>
+      <circle cx="200" cy="178" r="30" fill="#F7F0E4"/>
+      <path d="M200 160 C190 174 186 180 186 188 A14 14 0 0 0 214 188 C214 180 210 174 200 160 Z" fill="#16382E"/>
+      <rect x="186" y="220" width="28" height="4" rx="2" fill="#16382E" opacity=".3"/>
+      <path d="M94.0 107.0 Q96.0 114.0 103.0 116.0 Q96.0 118.0 94.0 125.0 Q92.0 118.0 85.0 116.0 Q92.0 114.0 94.0 107.0 Z" fill="#E3B263" opacity="0.9"/>
+      <path d="M306.0 89.0 Q307.5 94.5 313.0 96.0 Q307.5 97.5 306.0 103.0 Q304.5 97.5 299.0 96.0 Q304.5 94.5 306.0 89.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <circle cx="304" cy="204" r="5" fill="#A8B99A" opacity=".9"/>
+          </svg>
+        </div>
+        <span class="product-brand">MOMMYCARE</span>
+        <h3 class="product-name" data-i18n="p.massage.name">Mommycare — زيت تدليك الأطفال</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.massage.size">100 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.massage.step">بعد الحمّام</span></div>
+        <p class="product-desc" data-i18n="p.massage.desc">زيت تدليك للأطفال من Mommycare: لمسة هادئة بعد الحمّام، ضمن إيقاع المساء. للاستخدام الخارجي ووفق التعليمات.</p>
+        <div class="product-foot">
+          <span class="price">₪35.90</span>
+          <a class="buy" href="https://track.affiracle.com/l/BQUhjSsDzNJAHgYChDaWAh?affiracle_url=https%3A%2F%2Fwww.mommycare.co.il%2Fitems%2F2848383" target="_blank" rel="sponsored noopener"><span data-i18n="cta.mommycare">تسوّقي من Mommycare</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product" id="p-diaper" data-cat="mom">
+        <div class="product-media tone-sand">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.mom">الأم والطفل</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="92" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="128" y="150" width="144" height="102" rx="26" fill="#F7F0E4"/>
+      <rect x="128" y="150" width="144" height="102" rx="26" fill="none" stroke="#16382E" stroke-opacity=".12" stroke-width="2"/>
+      <rect x="120" y="106" width="160" height="54" rx="20" fill="#E3B263"/>
+      <rect x="134" y="116" width="58" height="8" rx="4" fill="#FFFCF7" opacity=".35"/>
+      <rect x="156" y="170" width="88" height="66" rx="12" fill="#DDE4D3"/>
+      <circle cx="208.2" cy="202.2" r="5.2" fill="#E3B263"/><circle cx="202.2" cy="208.2" r="5.2" fill="#E3B263"/><circle cx="194.0" cy="206.0" r="5.2" fill="#E3B263"/><circle cx="191.8" cy="197.8" r="5.2" fill="#E3B263"/><circle cx="197.8" cy="191.8" r="5.2" fill="#E3B263"/><circle cx="206.0" cy="194.0" r="5.2" fill="#E3B263"/><circle cx="200.0" cy="200.0" r="4.5" fill="#D26A4A"/>
+      <rect x="176" y="224" width="48" height="4" rx="2" fill="#16382E" opacity=".55"/>
+      <path d="M302.0 120.0 Q303.8 126.2 310.0 128.0 Q303.8 129.8 302.0 136.0 Q300.2 129.8 294.0 128.0 Q300.2 126.2 302.0 120.0 Z" fill="#16382E" opacity="0.22"/>
+      <path d="M94.0 145.0 Q95.5 150.5 101.0 152.0 Q95.5 153.5 94.0 159.0 Q92.5 153.5 87.0 152.0 Q92.5 150.5 94.0 145.0 Z" fill="#E3B263" opacity="0.95"/>
+          </svg>
+        </div>
+        <span class="product-brand">MOMMYCARE</span>
+        <h3 class="product-name" data-i18n="p.diaper.name">Mommycare — كريم الحفّاض بالقطيفة</h3>
+        <div class="product-meta"><span data-i18n="p.diaper.step">عند كل تغيير</span></div>
+        <p class="product-desc" data-i18n="p.diaper.desc">كريم الحفّاض الكلاسيكي بخلاصة القطيفة: جزء من كل تغيير، وبسيط في الاستخدام.</p>
+        <div class="product-foot">
+          <span class="price">₪25.90</span>
+          <a class="buy" href="https://track.affiracle.com/l/BQUhjSsDzNJAHgYChDaWAh?affiracle_url=https%3A%2F%2Fwww.mommycare.co.il%2Fitems%2F2848359" target="_blank" rel="sponsored noopener"><span data-i18n="cta.mommycare">تسوّقي من Mommycare</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product" id="p-soap" data-cat="mom">
+        <div class="product-media tone-leaf">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.mom">الأم والطفل</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="90" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="182" y="58" width="44" height="16" rx="8" fill="#16382E"/>
+      <rect x="152" y="62" width="40" height="10" rx="5" fill="#16382E"/>
+      <rect x="196" y="72" width="12" height="22" fill="#244C3F"/>
+      <rect x="176" y="92" width="48" height="16" rx="7" fill="#16382E"/>
+      <rect x="146" y="106" width="112" height="152" rx="32" fill="#A8B99A"/>
+      <rect x="158" y="120" width="9" height="116" rx="4.5" fill="#FFFCF7" opacity=".3"/>
+      <rect x="166" y="144" width="72" height="88" rx="12" fill="#F7F0E4"/>
+      <circle cx="207.7" cy="174.1" r="4.8" fill="#E3B263"/><circle cx="202.1" cy="179.7" r="4.8" fill="#E3B263"/><circle cx="194.3" cy="177.7" r="4.8" fill="#E3B263"/><circle cx="192.3" cy="169.9" r="4.8" fill="#E3B263"/><circle cx="197.9" cy="164.3" r="4.8" fill="#E3B263"/><circle cx="205.7" cy="166.3" r="4.8" fill="#E3B263"/><circle cx="200.0" cy="172.0" r="4" fill="#D26A4A"/>
+      <rect x="172" y="200" width="60" height="5" rx="2.5" fill="#16382E" opacity=".75"/>
+      <rect x="180" y="212" width="44" height="4" rx="2" fill="#16382E" opacity=".3"/>
+      <rect x="187" y="222" width="30" height="4" rx="2" fill="#16382E" opacity=".2"/>
+      <path d="M94.0 99.0 Q96.0 106.0 103.0 108.0 Q96.0 110.0 94.0 117.0 Q92.0 110.0 85.0 108.0 Q92.0 106.0 94.0 99.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <circle cx="306" cy="196" r="5" fill="#E3B263" opacity=".95"/>
+      <path d="M300.0 78.0 Q301.3 82.7 306.0 84.0 Q301.3 85.3 300.0 90.0 Q298.7 85.3 294.0 84.0 Q298.7 82.7 300.0 78.0 Z" fill="#16382E" opacity="0.2"/>
+          </svg>
+        </div>
+        <span class="product-brand">MOMMYCARE</span>
+        <h3 class="product-name" data-i18n="p.soap.name">Mommycare — صابون الأطفال بالقطيفة</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.soap.size">400 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.soap.step">وقت الحمّام</span></div>
+        <p class="product-desc" data-i18n="p.soap.desc">صابون سائل بخلاصة القطيفة، ينظّف بلطف حسب وصف المتجر. خطوة الحمّام اليومية في إيقاع المساء.</p>
+        <div class="product-foot">
+          <span class="price">₪34.90</span>
+          <a class="buy" href="https://track.affiracle.com/l/BQUhjSsDzNJAHgYChDaWAh?affiracle_url=https%3A%2F%2Fwww.mommycare.co.il%2Fitems%2F2848361" target="_blank" rel="sponsored noopener"><span data-i18n="cta.mommycare">تسوّقي من Mommycare</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <article class="product" id="p-jojoba" data-cat="mom">
+        <div class="product-media tone-olive">
+          <div class="product-tags">
+            <span class="tag" data-i18n="cat.mom">الأم والطفل</span>
+            <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
+          </div>
+          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
+            
+      <ellipse cx="200" cy="268" rx="80" ry="11" fill="#16382E" opacity=".10"/>
+      <rect x="170" y="76" width="60" height="14" rx="6" fill="#D4B267"/>
+      <rect x="160" y="86" width="80" height="142" rx="22" fill="#E3B263"/>
+      <rect x="170" y="100" width="8" height="100" rx="4" fill="#FFFCF7" opacity=".28"/>
+      <rect x="172" y="134" width="56" height="76" rx="10" fill="#F7F0E4"/>
+      <circle cx="200" cy="160" r="15" fill="#DDE4D3"/>
+      <path d="M200 150 C192 153 190 160 191 166 C197 164 201 158 200 150 Z" fill="#16382E"/>
+      <rect x="184" y="186" width="32" height="4" rx="2" fill="#16382E" opacity=".65"/>
+      <rect x="188" y="196" width="24" height="4" rx="2" fill="#16382E" opacity=".28"/>
+      <rect x="172" y="222" width="56" height="30" rx="9" fill="#16382E"/>
+      <path d="M100.0 107.0 Q102.0 114.0 109.0 116.0 Q102.0 118.0 100.0 125.0 Q98.0 118.0 91.0 116.0 Q98.0 114.0 100.0 107.0 Z" fill="#D26A4A" opacity="0.85"/>
+      <path d="M300.0 85.0 Q301.5 90.5 307.0 92.0 Q301.5 93.5 300.0 99.0 Q298.5 93.5 293.0 92.0 Q298.5 90.5 300.0 85.0 Z" fill="#E3B263" opacity="0.95"/>
+      <circle cx="304" cy="206" r="5" fill="#A8B99A" opacity=".9"/>
+          </svg>
+        </div>
+        <span class="product-brand">MOMMYCARE</span>
+        <h3 class="product-name" data-i18n="p.jojoba.name">Mommycare — جلّ الجوجوبا المهدّئ</h3>
+        <div class="product-meta"><span class="product-size" data-i18n="p.jojoba.size">70 مل</span><span class="sep" aria-hidden="true"></span><span data-i18n="p.jojoba.step">عند الحاجة</span></div>
+        <p class="product-desc" data-i18n="p.jojoba.desc">جلّ خفيف بزيت الجوجوبا والصبار: لمسة منعشة لبشرة تحتاج بعض الهدوء بعد لدغة أو تعرّض خفيف للشمس. من عمر 6 أشهر حسب المتجر، وليس للوجه.</p>
+        <div class="product-foot">
+          <span class="price">₪39.90</span>
+          <a class="buy" href="https://track.affiracle.com/l/BQUhjSsDzNJAHgYChDaWAh?affiracle_url=https%3A%2F%2Fwww.mommycare.co.il%2Fitems%2F2848375" target="_blank" rel="sponsored noopener"><span data-i18n="cta.mommycare">تسوّقي من Mommycare</span><span class="arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="routines" class="routines-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="routines.kicker">إيقاعات جاهزة</div>
+            <h2 data-i18n="routines.title">روتينان.<br><em>ابدئي من حيث ينقصك.</em></h2>
+          </div>
+          <p data-i18n="routines.lead">لم نصنع عبوات مجمّعة — كل منتج يُشترى فرادى. لكن ترتيب الخطوات يجعل البداية أسهل: اختاري الإيقاع الأقرب ليومك.</p>
+        </div>
+        <div class="routine-grid">
+          
+      <article class="routine">
+        <span class="routine-num" data-i18n="routines.hair.tag">إيقاع 01 · الشعر</span>
+        <h3 data-i18n="routines.hair.title">إيقاع الشعر الأسبوعي</h3>
+        <p data-i18n="routines.hair.desc">ترتيب بسيط حول الحمّام: علاج قبل الغسل، شامبو، ماسك بدون شطف، أمبولة، ولمسة زيت.</p>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-no" aria-hidden="true">01</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.hair.s1">على شعر مبلل، اتركيه 10 دقائق ثم اغسليه.</span>
+              <div class="step-product"><a href="#p-olaplex" data-i18n="p.olaplex.name">Olaplex — N°3 Hair Perfector</a><span class="step-price">₪129</span></div>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no" aria-hidden="true">02</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.hair.s2">اغسلي بالشامبو واشطفي جيداً.</span>
+              <div class="step-product"><a href="#p-hyloren" data-i18n="p.hyloren.name">Hyloren — شامبو حمض الهيالورونيك</a><span class="step-price">₪99</span></div>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no" aria-hidden="true">03</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.hair.s3">على شعر مبلل: ماسك بدون شطف، مشّطي بالأصابع.</span>
+              <div class="step-product"><a href="#p-allinone" data-i18n="p.allinone.name">Rosmarine — ماسك All-in-One بدون شطف</a><span class="step-price">₪79</span></div>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no" aria-hidden="true">04</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.hair.s4">أضيفي الأمبولة كدفعة تركيز أسبوعية.</span>
+              <div class="step-product"><a href="#p-ampoule" data-i18n="p.ampoule.name">Rosmarine — أمبولات كيراتين (1×)</a><span class="step-price">₪25</span></div>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no" aria-hidden="true">05</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.hair.s5">قطرة على الأطراف كلمسة أخيرة.</span>
+              <div class="step-product"><a href="#p-moroccanoil" data-i18n="p.moroccanoil.name">Moroccanoil — Mini</a><span class="step-price">₪29</span></div>
+            </div>
+          </li>
+        </ol>
+        <div class="routine-total"><span data-i18n="routines.hair.totalLabel">المجموع إن اشتريتِ الخطوات الخمس</span><b>₪361</b></div>
+      </article>
+
+      <article class="routine">
+        <span class="routine-num" data-i18n="routines.baby.tag">إيقاع 02 · المساء</span>
+        <h3 data-i18n="routines.baby.title">إيقاع المساء</h3>
+        <p data-i18n="routines.baby.desc">من الحمّام إلى التدليك والنوم: أربع خطوات صغيرة تعيد ترتيب المساء.</p>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-no" aria-hidden="true">01</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.baby.s1">حمّام لطيف بصابون القطيفة.</span>
+              <div class="step-product"><a href="#p-soap" data-i18n="p.soap.name">Mommycare — صابون الأطفال بالقطيفة</a><span class="step-price">₪34.90</span></div>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no" aria-hidden="true">02</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.baby.s2">بعد التنشيف: تدليك هادئ بزيت الأطفال.</span>
+              <div class="step-product"><a href="#p-massage" data-i18n="p.massage.name">Mommycare — زيت تدليك الأطفال</a><span class="step-price">₪35.90</span></div>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no" aria-hidden="true">03</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.baby.s3">كريم الحفّاض عند كل تغيير.</span>
+              <div class="step-product"><a href="#p-diaper" data-i18n="p.diaper.name">Mommycare — كريم الحفّاض بالقطيفة</a><span class="step-price">₪25.90</span></div>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-no" aria-hidden="true">04</span>
+            <div class="step-body">
+              <span class="step-action" data-i18n="routines.baby.s4">عند الحاجة فقط: لمسة جلّ جوجوبا مهدّئة (من 6 أشهر، ليس للوجه).</span>
+              <div class="step-product"><a href="#p-jojoba" data-i18n="p.jojoba.name">Mommycare — جلّ الجوجوبا المهدّئ</a><span class="step-price">₪39.90</span></div>
+            </div>
+          </li>
+        </ol>
+        <div class="routine-total"><span data-i18n="routines.baby.totalLabel">المجموع إن اشتريتِ الخطوات الأربع</span><b>₪136.60</b></div>
+      </article>
+        </div>
+        <p class="routines-note"><span class="mini" aria-hidden="true">✦</span><span data-i18n="routines.note">الإيقاعات اقتراح استخدام وليست عروضاً أو عبوات مجمّعة. الأسعار الفردية في البطاقات؛ الشراء يتم من المتجر الشريك.</span></p>
+      </div>
+    </section>
 
     <section id="why">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="kicker" data-i18n="why.kicker">ليش Routineena؟</div><h2 data-i18n="why.title">مش صفحة عروض…<br><em>صفحة قرار.</em></h2></div>
-          <p data-i18n="why.lead">في كل شهر بتعيدي تعبئة الرف: فيتامينات، عناية، ومستلزمات. مهمتنا نخليك تختاري أسرع وأذكى، بدون ما تغرقي بعشرات الروابط والخصومات.</p>
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="why.kicker">معايير الاختيار</div>
+            <h2 data-i18n="why.title">لماذا هذه التسعة؟</h2>
+          </div>
+          <p data-i18n="why.lead">الرفّ الصغير ليس شعاراً — إنه طريقة لتفادي الغرق. هذه القواعد التي استخدمناها لاختيار كل منتج.</p>
         </div>
         <div class="why-grid">
-          <article class="why-card reveal">
-            <div class="why-icon">01</div>
-            <h3 data-i18n="why.1.title">شهرياً</h3>
-            <p data-i18n="why.1.text">نركّز على المنتجات الاستهلاكية اللي ترجع كل شهر، مش الصفقة الموسمية اللي بتنسى.</p>
-          </article>
-          <article class="why-card reveal">
-            <div class="why-icon">02</div>
-            <h3 data-i18n="why.2.title">بعناية</h3>
-            <p data-i18n="why.2.text">نقارن المكوّنات، السمعة، والسعر قبل ما نقترح. وإذا ما اقتنعنا، ما بننشر الرابط.</p>
-          </article>
-          <article class="why-card reveal">
-            <div class="why-icon">03</div>
-            <h3 data-i18n="why.3.title">بشفافية</h3>
-            <p data-i18n="why.3.text">نخبرك إذا كنا نربح عمولة من الرابط، وليش اخترنا المنتج — وليش تجاهلنا غيره.</p>
-          </article>
+          
+      <article class="why-card">
+        <span class="why-num">01</span>
+        <h3 data-i18n="why.1.title">يتكرر فعلاً</h3>
+        <p data-i18n="why.1.text">منتجات تُستهلك وتعود كل شهر: شامبو، ماسك، زيت، صابون. لا هدايا موسمية تنساها.</p>
+      </article>
+
+      <article class="why-card">
+        <span class="why-num">02</span>
+        <h3 data-i18n="why.2.title">سلّم أسعار واسع</h3>
+        <p data-i18n="why.2.text">من ₪25 إلى ₪129: يمكنك التجربة بمبلغ صغير، أو الاستثمار في خطوة أكبر.</p>
+      </article>
+
+      <article class="why-card">
+        <span class="why-num">03</span>
+        <h3 data-i18n="why.3.title">متجران شريكان</h3>
+        <p data-i18n="why.3.text">Lashantel للعناية بالشعر، وMommycare للأم والطفل. الروابط تقود مباشرة إلى صفحة المنتج الرسمية.</p>
+      </article>
+
+      <article class="why-card">
+        <span class="why-num">04</span>
+        <h3 data-i18n="why.4.title">بلا وعود طبية</h3>
+        <p data-i18n="why.4.text">نصف المنتج بلغة المتجر: ما هو، ومتى يُستخدم. لا نخلق تشخيصات أو نتائج مضمونة.</p>
+      </article>
         </div>
       </div>
     </section>
 
-    <section id="picks" class="picks-section">
+    <section id="disclosure" style="padding-top:0">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="kicker" data-i18n="picks.kicker">اختيارات الشهر</div><h2 data-i18n="picks.title">٣ أساسيات…<br>تستاهل التكرار.</h2></div>
-          <p data-i18n="picks.lead">نبدأ بأشهر ثلاث احتياجات يومية قابلة للتكرار. الروابط التابعة بتتفعّل بعد الموافقة على برنامج العمولة — وما رح ننشر رابط قبل ما نتأكد إنه يشتغل صح.</p>
-        </div>
-        <div class="picks">
-          <article class="pick reveal">
-            <div class="pick-visual">
-              <svg width="150" height="170" viewBox="0 0 150 170" aria-hidden="true"><rect x="57" y="10" width="38" height="25" rx="7" fill="#EDC4A9"/><rect x="49" y="28" width="54" height="22" rx="7" fill="#EDC4A9"/><rect x="29" y="45" width="94" height="118" rx="26" fill="#E3B263"/><rect x="45" y="75" width="62" height="61" rx="14" fill="#FFFCF7"/><text x="76" y="115" text-anchor="middle" font-family="DM Sans" font-size="31" font-weight="700" fill="#193B31">D3</text></svg>
-            </div>
-            <div class="latin en">Vitamin D3</div>
-            <h3 data-i18n="pick1.title">فيتامين D3</h3>
-            <p data-i18n="pick1.text">أساس يومي شائع للعائلة. نبدأ فيه لأنه سعر دخول منخفض وعادة تكراره سهلة — بعد استشارة مختص إذا عندك حالة صحية.</p>
-            <div class="pick-foot"><span class="badge terra" data-i18n="badge.month">اختيار الشهر</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="pick.details">التفاصيل قريباً ←</a></div>
-          </article>
-          <article class="pick reveal">
-            <div class="pick-visual">
-              <svg width="165" height="170" viewBox="0 0 165 170" aria-hidden="true"><rect x="29" y="48" width="107" height="44" rx="15" fill="#D26A4A"/><rect x="33" y="82" width="99" height="82" rx="23" fill="#A8B99A"/><rect x="49" y="99" width="67" height="50" rx="13" fill="#FFFCF7"/><text x="82" y="132" text-anchor="middle" font-family="DM Sans" font-size="27" font-weight="700" fill="#193B31">Ω-3</text></svg>
-            </div>
-            <div class="latin en">Omega 3</div>
-            <h3 data-i18n="pick2.title">أوميغا 3</h3>
-            <p data-i18n="pick2.text">خيار شهري مناسب لروتين العائلة. الأهم عندنا: مصدر واضح، شهادة نقاء، وسعر عادل للجرعة.</p>
-            <div class="pick-foot"><span class="badge" data-i18n="badge.monthly">اختيار شهري</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="pick.details">التفاصيل قريباً ←</a></div>
-          </article>
-          <article class="pick reveal">
-            <div class="pick-visual">
-              <svg width="150" height="170" viewBox="0 0 150 170" aria-hidden="true"><rect x="54" y="14" width="42" height="27" rx="7" fill="#EDC4A9"/><rect x="44" y="32" width="62" height="22" rx="7" fill="#EDC4A9"/><rect x="28" y="49" width="94" height="114" rx="26" fill="#D26A4A"/><rect x="45" y="77" width="60" height="63" rx="14" fill="#FFFCF7"/><text x="75" y="119" text-anchor="middle" font-family="DM Sans" font-size="31" font-weight="700" fill="#193B31">Mg</text></svg>
-            </div>
-            <div class="latin en">Magnesium</div>
-            <h3 data-i18n="pick3.title">مغنيسيوم</h3>
-            <p data-i18n="pick3.text">مكمّل شائع ضمن روتين المساء. ننبّه: النوع والجرعة مش واحد للكل، والقرار الأفضل يكون مع مختص.</p>
-            <div class="pick-foot"><span class="badge" data-i18n="badge.monthly">اختيار شهري</span><a class="small" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="pick.details">التفاصيل قريباً ←</a></div>
-          </article>
-        </div>
-        <div class="pick-note"><span>✦</span><span data-i18n="picks.note"><strong>تنبيه:</strong> المحتوى هنا معلومات عامة وليس تشخيصاً أو وصفة طبية. المنتجات التابعة تُضاف فقط بعد مراجعة المكوّنات والتأكد من توفر الشحن إلى منطقتك.</span></div>
-        <div class="next-stop reveal">
-          <span data-i18n="local.nextText">أضفنا أيضاً ستة منتجات من متاجر إسرائيلية، بأسعار بالشيكل.</span>
-          <a class="btn light small" href="#israel" data-i18n="local.nextCta">شوفي المنتجات المحلية</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="israel" class="local-section">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="kicker" data-i18n="local.kicker">متاجر إسرائيلية</div><h2 data-i18n="local.title">ستة منتجات…<br><em>باختيار هادئ.</em></h2></div>
-          <p data-i18n="local.lead">ستة منتجات أساسية من متاجر إسرائيلية: فيتامين D3، مغنيسيوم، شامبو لطيف وزيت للأطفال. الأسعار بالشيكل كما ظهرت وقت المراجعة. بعض الروابط روابط عمولة مفعّلة، وباقيها مباشر حتى الموافقة على برامج الشراكة.</p>
-        </div>
-        <div class="local-grid">
-          <article class="local-card reveal">
-            <div class="local-top"><span class="store-pill">NAVA</span><span class="local-cat" data-i18n="local1.cat">فيتامين D3</span></div>
-            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="70" y="8" width="40" height="24" rx="8" fill="#FFFCF7" opacity=".85"/><rect x="65" y="28" width="50" height="14" rx="6" fill="#16382E"/><rect x="53" y="42" width="74" height="72" rx="20" fill="#16382E"/><rect x="66" y="55" width="48" height="42" rx="11" fill="#FFFCF7"/><text x="90" y="84" text-anchor="middle" font-family="DM Sans" font-size="24" font-weight="700" fill="#193B31">D3</text></svg></div>
-            <h3 data-i18n="local1.title">فيتامين D3 سائل 1,000 وحدة دولية</h3>
-            <p data-i18n="local1.desc">خيار الميزانية: 20 مل بسعر 25 ₪ من NAVA، متجر إسرائيلي متخصص في المكمّلات والأعشاب. سائل بسيط للاستخدام اليومي.</p>
-            <div class="local-meta"><span class="local-price" dir="ltr">₪25</span><span class="local-size" data-i18n="local1.size">20 مل</span></div>
-            <a class="btn small outline local-link" href="https://www.nhw.co.il/products/%D7%95%D7%99%D7%98%D7%9E%D7%99%D7%9F-d3-%D7%A0%D7%95%D7%96%D7%9C%D7%99-1-000-%D7%99%D7%97%D7%91-%D7%9C-20-%D7%9E-%D7%9C-vitamin-d3" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
-          </article>
-          <article class="local-card reveal">
-            <div class="local-top"><span class="store-pill">Alchymist</span><span class="local-cat" data-i18n="local2.cat">فيتامين D3</span></div>
-            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="83" y="1" width="14" height="23" rx="7" fill="#16382E"/><rect x="74" y="21" width="32" height="11" rx="5" fill="#16382E"/><rect x="58" y="31" width="64" height="80" rx="18" fill="#D26A4A"/><rect x="70" y="46" width="40" height="42" rx="10" fill="#FFFCF7"/><text x="90" y="75" text-anchor="middle" font-family="DM Sans" font-size="22" font-weight="700" fill="#193B31">D3</text></svg></div>
-            <h3 data-i18n="local2.title">فيتامين D3 نقط</h3>
-            <p data-i18n="local2.desc">قطرة واحدة = 1,000 وحدة دولية، و20 مل تكفي نحو 400 استخدام. أساس زيت دوّار الشمس من Alchymist، صيدلية طبيعية إسرائيلية.</p>
-            <div class="local-meta"><span class="local-price" dir="ltr">₪29</span><span class="local-size" data-i18n="local2.size">20 مل</span></div>
-            <a class="btn small outline local-link" href="https://alchymist.co.il/product/vitamin-d3-drops-20ml-2/" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
-          </article>
-          <article class="local-card reveal">
-            <div class="local-top"><span class="store-pill">NAVA</span><span class="local-cat" data-i18n="local3.cat">مغنيسيوم</span></div>
-            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="62" y="14" width="56" height="20" rx="7" fill="#16382E"/><rect x="48" y="31" width="84" height="82" rx="22" fill="#A8B99A"/><rect x="63" y="49" width="54" height="42" rx="12" fill="#FFFCF7"/><text x="90" y="78" text-anchor="middle" font-family="DM Sans" font-size="24" font-weight="700" fill="#193B31">Mg</text></svg></div>
-            <h3 data-i18n="local3.title">مغنيسيوم بيسغليسينات</h3>
-            <p data-i18n="local3.desc">150 ملغ مغنيسيوم في الكبسولة، 180 كبسولة. تصنيع إسرائيلي بمعيار GMP وكشروت بداتز. خيار شائع لروتين المساء.</p>
-            <div class="local-meta"><span class="local-price" dir="ltr">₪131</span><span class="local-size" data-i18n="local3.size">180 كبسولة</span></div>
-            <a class="btn small outline local-link" href="https://www.nhw.co.il/products/%D7%9E%D7%92%D7%A0%D7%96%D7%99%D7%95%D7%9D-%D7%91%D7%99%D7%A1%D7%92%D7%9C%D7%99%D7%A6%D7%99%D7%A0%D7%90%D7%98-180-%D7%9B%D7%9E%D7%95%D7%A1%D7%95%D7%AA" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
-          </article>
-          <article class="local-card reveal">
-            <div class="local-top"><span class="store-pill">Alchymist</span><span class="local-cat" data-i18n="local4.cat">مغنيسيوم</span></div>
-            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="66" y="12" width="48" height="18" rx="7" fill="#16382E"/><rect x="52" y="29" width="76" height="86" rx="22" fill="#E3B263"/><rect x="66" y="48" width="48" height="42" rx="12" fill="#FFFCF7"/><text x="90" y="77" text-anchor="middle" font-family="DM Sans" font-size="24" font-weight="700" fill="#193B31">Mg</text></svg></div>
-            <h3 data-i18n="local4.title">مغنيسيوم بيسغليسينات</h3>
-            <p data-i18n="local4.desc">150 كبسولة نباتية من Alchymist، صيدلية طبيعية إسرائيلية تعمل منذ 2003. تركيبة بيسغليسينات مع القليل من الأوكسيد.</p>
-            <div class="local-meta"><span class="local-price" dir="ltr">₪150</span><span class="local-size" data-i18n="local4.size">150 كبسولة</span></div>
-            <a class="btn small outline local-link" href="https://alchymist.co.il/product/magnesium-bisglycinate-150-capsules-2/" target="_blank" rel="noopener" data-i18n="local.view">زيارة المنتج ↗</a>
-          </article>
-          <article class="local-card reveal">
-            <div class="local-top"><span class="local-badges"><span class="store-pill">Lashantel</span><span class="local-aff" data-i18n="local.aff">رابط عمولة</span></span><span class="local-cat" data-i18n="local5.cat">عناية بالشعر</span></div>
-            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="78" y="6" width="24" height="17" rx="5" fill="#16382E"/><rect x="87" y="21" width="6" height="18" fill="#16382E"/><rect x="66" y="32" width="48" height="18" rx="7" fill="#16382E"/><rect x="52" y="48" width="76" height="67" rx="20" fill="#16382E"/><rect x="67" y="64" width="46" height="34" rx="9" fill="#FFFCF7"/><text x="90" y="87" text-anchor="middle" font-family="DM Sans" font-size="15" font-weight="700" fill="#193B31">2in1</text></svg></div>
-            <h3 data-i18n="local5.title">شامبو وبلسم بدون أملاح Agiva 2-in-1</h3>
-            <p data-i18n="local5.desc">تركيبة بدون أملاح لطيفة للاستخدام اليومي ولجميع أنواع الشعر، تساعد على تقليل الجفاف. عبوة عائلية 800 مل من Lashantel.</p>
-            <div class="local-meta"><span class="local-price" dir="ltr">₪79</span><span class="local-size" data-i18n="local5.size">800 مل</span></div>
-            <a class="btn small outline local-link" href="https://track.affiracle.com/l/J8upLV66A98sqKpKCF7nf2?affiracle_url=https://www.lashantel.co.il/product/%d7%a9%d7%9e%d7%a4%d7%95-%d7%95%d7%9e%d7%a8%d7%9b%d7%9a-%d7%9c%d7%9c%d7%90-%d7%9e%d7%9c%d7%97%d7%99%d7%9d-agiva-2-in-1-shampoo-800ml-%d7%90%d7%92%d7%99%d7%91%d7%94/" target="_blank" rel="sponsored noopener" data-i18n="local.view">زيارة المنتج ↗</a>
-          </article>
-          <article class="local-card reveal">
-            <div class="local-top"><span class="local-badges"><span class="store-pill">Mommycare</span><span class="local-aff" data-i18n="local.aff">رابط عمولة</span></span><span class="local-cat" data-i18n="local6.cat">عناية الطفل</span></div>
-            <div class="local-art"><svg viewBox="0 0 180 132" aria-hidden="true"><ellipse cx="90" cy="121" rx="58" ry="7" fill="#16382E" opacity=".12"/><rect x="75" y="8" width="30" height="22" rx="8" fill="#FFFCF7" opacity=".85"/><rect x="70" y="28" width="40" height="12" rx="5" fill="#16382E"/><rect x="55" y="39" width="70" height="77" rx="20" fill="#E3B263"/><rect x="66" y="54" width="48" height="46" rx="11" fill="#FFFCF7"/><path d="M90 91 c-8 -8 -14 -14 -14 -21 a7 7 0 0 1 14 -1.6 a7 7 0 0 1 14 1.6 c0 7 -6 13 -14 21Z" fill="#D26A4A"/></svg></div>
-            <h3 data-i18n="local6.title">زيت مساج للأطفال</h3>
-            <p data-i18n="local6.desc">مزيج نباتي من اللوز الحلو، دوّار الشمس، الكالندولا، اللافندر والبابونج. للتدليك الخارجي فقط وبحسب التعليمات.</p>
-            <div class="local-meta"><span class="local-price" dir="ltr">₪35.90</span><span class="local-size" data-i18n="local6.size">100 مل</span></div>
-            <a class="btn small outline local-link" href="https://track.affiracle.com/l/BQUhjSsDzNJAHgYChDaWAh?affiracle_url=https://www.mommycare.co.il/items/2848383" target="_blank" rel="sponsored noopener" data-i18n="local.view">زيارة المنتج ↗</a>
-          </article>
-        </div>
-        <div class="local-note"><span>✦</span><span data-i18n="local.note">الأسعار والتوفر كما ظهرت في 27/12/2026 وقد تتغير. الشحن داخل إسرائيل بحسب سياسة كل متجر؛ تحقّقي من الشحن إلى منطقتك قبل الطلب. قد نربح عمولة من روابط الشركاء المعلّمة دون تكلفة إضافية عليك، وبعض الروابط لا تزال مباشرة. المعلومات عامة وليست نصيحة طبية.</span></div>
-      </div>
-    </section>
-
-    <section id="checklist">
-      <div class="wrap check-grid">
-        <div class="check-intro reveal">
-          <div class="kicker" data-i18n="check.kicker">أداة مجانية</div>
-          <h2 data-i18n="check.title">قائمة إعادة<br><em>تعبئة الرف.</em></h2>
-          <p data-i18n="check.lead">علّمي على اللي ناقص عندك هالشهر. القائمة بتنحفظ على جهازك، وفي زر طباعة إذا حبيتِ تعلّقيها على الثلاجة.</p>
-          <a class="btn outline" href="#picks" style="margin-top:24px" data-i18n="check.cta">شوفي اختياراتنا</a>
-        </div>
-        <div class="check-panel reveal">
-          <div class="check-items" id="checkItems">
-            <label class="check-item"><input type="checkbox" data-key="d3"><span data-i18n="check.d3">فيتامين D3</span></label>
-            <label class="check-item"><input type="checkbox" data-key="omega3"><span data-i18n="check.omega3">أوميغا 3</span></label>
-            <label class="check-item"><input type="checkbox" data-key="magnesium"><span data-i18n="check.magnesium">مغنيسيوم</span></label>
-            <label class="check-item"><input type="checkbox" data-key="sunscreen"><span data-i18n="check.sunscreen">واقي شمس</span></label>
-            <label class="check-item"><input type="checkbox" data-key="moisturizer"><span data-i18n="check.moisturizer">مرطب يومي</span></label>
-            <label class="check-item"><input type="checkbox" data-key="shampoo"><span data-i18n="check.shampoo">شامبو لطيف</span></label>
-            <label class="check-item"><input type="checkbox" data-key="toothpaste"><span data-i18n="check.toothpaste">معجون أسنان</span></label>
-            <label class="check-item"><input type="checkbox" data-key="tissues"><span data-i18n="check.tissues">مناديل ورقية</span></label>
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="disclosure.kicker">الشفافية أولاً</div>
+            <h2 data-i18n="disclosure.title">الإفصاح.<br><em>بسطر واضح.</em></h2>
           </div>
-          <div class="check-panel-foot">
-            <span class="progress" id="progress">0 من 8 مختارة</span>
-            <button class="btn small outline" type="button" id="printBtn" data-i18n="check.print">طباعة القائمة</button>
-          </div>
-          <p class="check-note" data-i18n="check.note">ملاحظة: القائمة للتنظيم فقط، وليست وصفة طبية. اختاري حسب احتياجك واستشارة المختص عند اللزوم.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="questions" style="padding-top:0">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div><div class="kicker" data-i18n="questions.kicker">قبل أي شراء</div><h2 data-i18n="questions.title">٣ أسئلة…<br><em>تستاهل دقيقة.</em></h2></div>
-          <p data-i18n="questions.lead">هالأسئلة بتوفّر عليك فلوس وندم أكثر من أي خصم.</p>
-        </div>
-        <div class="questions">
-          <article class="q-card reveal"><div class="q-num">01</div><h3 data-i18n="q1.title">هل عندي نقص فعلاً؟</h3><p data-i18n="q1.text">الإعلان مش تشخيص. اسألي مختصاً قبل ما تبدأين أي مكمّل.</p></article>
-          <article class="q-card reveal"><div class="q-num">02</div><h3 data-i18n="q2.title">هل الشركة شفافة؟</h3><p data-i18n="q2.text">ابحثي عن المكوّنات، شهادة تحليل طرف ثالث، وسياسة الإرجاع.</p></article>
-          <article class="q-card reveal"><div class="q-num">03</div><h3 data-i18n="q3.title">هل السعر منطقي؟</h3><p data-i18n="q3.text">قارني الجرعة وتكلفة اليوم، مش حجم العلبة بس.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <div class="wrap">
-      <section id="disclosure" class="disclosure" style="padding:46px">
-        <div>
-          <div class="kicker" style="color:var(--forest)" data-i18n="disc.kicker">الإفصاح</div>
-          <h2 data-i18n="disc.title">شفافية…<br>من أول يوم.</h2>
         </div>
         <div class="disclosure-card">
-          <p data-i18n="disc.p1"><b>قد نربح عمولة</b> عند الشراء عبر الروابط التابعة على هذا الموقع أو حساباتنا.</p>
-          <p data-i18n="disc.p2">العمولة <b>لا تغيّر رأينا</b> ولا السعر اللي تدفعينه. ما نوصي بمنتج إلا بعد مراجعة مكوناته وسمعته وسعره، وما ننشر وعوداً علاجية.</p>
-          <p data-i18n="disc.p3">المحتوى معلومات عامة فقط، وليس بديلاً عن استشارة طبية أو تغذوية مختصة.</p>
+          <p data-i18n="disclosure.lead">Routineena رفّ مختارات وليس متجراً إلكترونياً. إليك كيف يعمل الربح والشراء.</p>
+          <div class="disclosure-grid">
+            
+        <div class="disc-col">
+          <h3 data-i18n="disclosure.1.title">كيف نربح؟</h3>
+          <p data-i18n="disclosure.1.text">بعض الروابط روابط عمولة. إذا اشتريتِ عبرها، قد نحصل على عمولة من المتجر الشريك دون أي زيادة في السعر عليك.</p>
         </div>
-      </section>
-    </div>
 
-    <div class="wrap social-row">
-      <div>
-        <div class="kicker" data-i18n="follow.kicker">تابعينا</div>
-        <h2 style="font-size:clamp(32px,3.6vw,46px)" data-i18n="follow.title">روتين صغير…<br>وخطوات أوضح.</h2>
+        <div class="disc-col">
+          <h3 data-i18n="disclosure.2.title">من يبيع ويشحن؟</h3>
+          <p data-i18n="disclosure.2.text">البيع والدفع والشحن والإرجاع تتم عبر المتجر الشريك. Routineena لا تستلم طلبات ولا تحتفظ ببيانات بطاقات.</p>
+        </div>
+
+        <div class="disc-col">
+          <h3 data-i18n="disclosure.3.title">الأسعار والتوفّر</h3>
+          <p data-i18n="disclosure.3.text">الأسعار المعروضة هي ما ظهر في المتاجر الشريكة بتاريخ 28.12.2026، وقد تتغير في أي وقت. تحقّقي من السعر النهائي في صفحة المنتج.</p>
+        </div>
+
+        <div class="disc-col">
+          <h3 data-i18n="disclosure.4.title">ما لا نفعله</h3>
+          <p data-i18n="disclosure.4.text">لا نُدرج متجراً قبل اعتماد برنامج العمولة، ولا ننشر خصماً لا نستطيع تأكيده، ولا نقدّم أي منتج كعلاج. NAVA وAlchymist غير مدرجين حالياً لأن برامجهم معلّقة.</p>
+        </div>
+          </div>
+          <div class="disc-note"><span class="mini" aria-hidden="true">✦</span><span data-i18n="disclosure.note">ملاحظة عن Mommycare: المتجر يعمل ببرنامج اشتراكات؛ عند إتمام الشراء تحقّقي من نوع الطلب (شراء مرة واحدة أو اشتراك) قبل الدفع.</span></div>
+        </div>
       </div>
-      <div class="social-links" aria-label="حسابات التواصل" data-aria-key="follow.aria">
-        <a class="social" href="https://www.facebook.com/routineena/" target="_blank" rel="noopener" data-i18n="social.fb">فيسبوك</a>
-        <span class="social disabled" aria-disabled="true"><span data-i18n="social.ig">إنستغرام</span> <small data-i18n="social.soon">قريباً</small></span>
-        <span class="social disabled" aria-disabled="true"><span data-i18n="social.tt">تيك توك</span> <small data-i18n="social.soon">قريباً</small></span>
-        <span class="social disabled" aria-disabled="true"><span data-i18n="social.pt">بينترست</span> <small data-i18n="social.soon">قريباً</small></span>
+    </section>
+
+    <section id="faq" style="padding-top:24px">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="kicker" data-i18n="faq.kicker">أسئلة سريعة</div>
+            <h2 data-i18n="faq.title">قبل أن تقرّري</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+      <details class="faq">
+        <summary><span data-i18n="faq.1.q">هل أشتري من Routineena؟</span><span class="plus" aria-hidden="true">+</span></summary>
+        <p data-i18n="faq.1.a">لا. Routineena رفّ مختارات؛ زر «تسوّقي» يفتح صفحة المنتج في المتجر الشريك، والشراء يتم هناك.</p>
+      </details>
+
+      <details class="faq">
+        <summary><span data-i18n="faq.2.q">هل السعر نفسه؟</span><span class="plus" aria-hidden="true">+</span></summary>
+        <p data-i18n="faq.2.a">السعر المعروض هو سعر المنتج في المتجر الشريك وقت المراجعة. قد يتغير السعر أو تتوفر عروض في المتجر، لذا اعتمدي على السعر الظاهر في صفحة المنتج.</p>
+      </details>
+
+      <details class="faq">
+        <summary><span data-i18n="faq.3.q">هل المنتجات أصلية؟</span><span class="plus" aria-hidden="true">+</span></summary>
+        <p data-i18n="faq.3.a">نحن نختار فقط من المتاجر الرسمية الشريكة ونربط بصفحاتها المباشرة. لأي سؤال عن الأصالة أو الضمان، تواصلي مع المتجر الشريك.</p>
+      </details>
+
+      <details class="faq">
+        <summary><span data-i18n="faq.4.q">كيف تختارون المنتجات؟</span><span class="plus" aria-hidden="true">+</span></summary>
+        <p data-i18n="faq.4.a">نبحث عن منتجات تتكرر في الروتين، بأسعار متنوعة ومعروضة بوضوح لدى متجر شريك. نراجع السعر والتوفّر يدوياً كل فترة.</p>
+      </details>
+        </div>
       </div>
-    </div>
+    </section>
   </main>
 
   <footer>
     <div class="wrap foot">
-      <div>© <span id="year"></span> Routineena — Care, in a rhythm.</div>
-      <div data-i18n="foot.note">هذا الموقع قد يحتوي روابط تابعة. <a href="#disclosure">اقرئي الإفصاح</a>.</div>
+      <div class="copy"><span>© <span id="year"></span></span><span class="brandline">Routineena — Care, in a rhythm.</span></div>
+      <div data-i18n="foot.note">قد يحتوي الموقع على روابط عمولة. <a href="#disclosure">اقرئي الإفصاح الكامل</a>.</div>
     </div>
   </footer>
 
   <script>
     (function(){
-      var storeKey='routineena-checklist-v1';
       var langKey='routineena-lang-v1';
       var I18N={
         ar:{
-          'meta.title':'Routineena | عناية تتكرر… بذكاء',
-          'meta.description':'Routineena: أساسيات عناية شهرية باختيار واضح وبدون مبالغة. فيتامينات، عناية شخصية، ومنتجات مختارة من متاجر إسرائيلية — مع إفصاح كامل عن الروابط التابعة.',
-          'meta.ogDescription':'أساسيات شهرية للبيت والعيلة، ومنتجات مختارة من متاجر إسرائيلية بأسعار بالشيكل.',
-          'brand.home':'Routineena — الرئيسية',
-          'nav.aria':'التنقل',
-          'nav.why':'لماذا نحن؟',
-          'nav.picks':'اختيارات الشهر',
-          'nav.checklist':'قائمة التعبئة',
-          'nav.disclosure':'الإفصاح',
-          'cta.follow':'تابعينا على فيسبوك',
-          'hero.eyebrow':'عناية شهرية باختيار أذكى',
-          'hero.title':'عناية تتكرر…<br><em>بذكاء.</em>',
-          'hero.lead':'أساسيات شهرية للبيت والعيلة: فيتامينات، عناية شخصية، ومستلزمات يومية. نضيّق الخيارات عليك، نشرح ليش اخترناها، ونخبرك بصراحة إذا كان الرابط تابعاً.',
-          'hero.ctaPicks':'اختيارات الشهر',
-          'hero.note':'الحسابات الجديدة قيد التجهيز — فيسبوك متاح الآن.',
-          'hero.artAria':'رسم توضيحي لمنتجات Routineena الشهرية',
-          'art.top':'شنطة الشهر',
-          'art.tag':'بدون مبالغة',
-          'art.label':'فيتامين يومي',
-          'art.count':'٣ اختيارات فقط',
-          'strip.1':'منتجات شهرية متجددة',
-          'strip.2':'اختيار قبل الشراء',
-          'strip.3':'إفصاح واضح عن العمولة',
-          'strip.4':'بدون وعود خارقة',
-          'why.kicker':'ليش Routineena؟',
-          'why.title':'مش صفحة عروض…<br><em>صفحة قرار.</em>',
-          'why.lead':'في كل شهر بتعيدي تعبئة الرف: فيتامينات، عناية، ومستلزمات. مهمتنا نخليك تختاري أسرع وأذكى، بدون ما تغرقي بعشرات الروابط والخصومات.',
-          'why.1.title':'شهرياً',
-          'why.1.text':'نركّز على المنتجات الاستهلاكية اللي ترجع كل شهر، مش الصفقة الموسمية اللي بتنسى.',
-          'why.2.title':'بعناية',
-          'why.2.text':'نقارن المكوّنات، السمعة، والسعر قبل ما نقترح. وإذا ما اقتنعنا، ما بننشر الرابط.',
-          'why.3.title':'بشفافية',
-          'why.3.text':'نخبرك إذا كنا نربح عمولة من الرابط، وليش اخترنا المنتج — وليش تجاهلنا غيره.',
-          'picks.kicker':'اختيارات الشهر',
-          'picks.title':'٣ أساسيات…<br>تستاهل التكرار.',
-          'picks.lead':'نبدأ بأشهر ثلاث احتياجات يومية قابلة للتكرار. الروابط التابعة بتتفعّل بعد الموافقة على برنامج العمولة — وما رح ننشر رابط قبل ما نتأكد إنه يشتغل صح.',
-          'pick1.title':'فيتامين D3',
-          'pick1.text':'أساس يومي شائع للعائلة. نبدأ فيه لأنه سعر دخول منخفض وعادة تكراره سهلة — بعد استشارة مختص إذا عندك حالة صحية.',
-          'pick2.title':'أوميغا 3',
-          'pick2.text':'خيار شهري مناسب لروتين العائلة. الأهم عندنا: مصدر واضح، شهادة نقاء، وسعر عادل للجرعة.',
-          'pick3.title':'مغنيسيوم',
-          'pick3.text':'مكمّل شائع ضمن روتين المساء. ننبّه: النوع والجرعة مش واحد للكل، والقرار الأفضل يكون مع مختص.',
-          'badge.month':'اختيار الشهر',
-          'badge.monthly':'اختيار شهري',
-          'pick.details':'التفاصيل قريباً ←',
-          'picks.note':'<strong>تنبيه:</strong> المحتوى هنا معلومات عامة وليس تشخيصاً أو وصفة طبية. المنتجات التابعة تُضاف فقط بعد مراجعة المكوّنات والتأكد من توفر الشحن إلى منطقتك.',
-          'check.kicker':'أداة مجانية',
-          'check.title':'قائمة إعادة<br><em>تعبئة الرف.</em>',
-          'check.lead':'علّمي على اللي ناقص عندك هالشهر. القائمة بتنحفظ على جهازك، وفي زر طباعة إذا حبيتِ تعلّقيها على الثلاجة.',
-          'check.cta':'شوفي اختياراتنا',
-          'check.d3':'فيتامين D3',
-          'check.omega3':'أوميغا 3',
-          'check.magnesium':'مغنيسيوم',
-          'check.sunscreen':'واقي شمس',
-          'check.moisturizer':'مرطب يومي',
-          'check.shampoo':'شامبو لطيف',
-          'check.toothpaste':'معجون أسنان',
-          'check.tissues':'مناديل ورقية',
-          'check.progress':'{n} من {total} مختارة',
-          'check.print':'طباعة القائمة',
-          'check.note':'ملاحظة: القائمة للتنظيم فقط، وليست وصفة طبية. اختاري حسب احتياجك واستشارة المختص عند اللزوم.',
-          'questions.kicker':'قبل أي شراء',
-          'questions.title':'٣ أسئلة…<br><em>تستاهل دقيقة.</em>',
-          'questions.lead':'هالأسئلة بتوفّر عليك فلوس وندم أكثر من أي خصم.',
-          'q1.title':'هل عندي نقص فعلاً؟',
-          'q1.text':'الإعلان مش تشخيص. اسألي مختصاً قبل ما تبدأين أي مكمّل.',
-          'q2.title':'هل الشركة شفافة؟',
-          'q2.text':'ابحثي عن المكوّنات، شهادة تحليل طرف ثالث، وسياسة الإرجاع.',
-          'q3.title':'هل السعر منطقي؟',
-          'q3.text':'قارني الجرعة وتكلفة اليوم، مش حجم العلبة بس.',
-          'disc.kicker':'الإفصاح',
-          'disc.title':'شفافية…<br>من أول يوم.',
-          'disc.p1':'<b>قد نربح عمولة</b> عند الشراء عبر الروابط التابعة على هذا الموقع أو حساباتنا.',
-          'disc.p2':'العمولة <b>لا تغيّر رأينا</b> ولا السعر اللي تدفعينه. ما نوصي بمنتج إلا بعد مراجعة مكوناته وسمعته وسعره، وما ننشر وعوداً علاجية.',
-          'disc.p3':'المحتوى معلومات عامة فقط، وليس بديلاً عن استشارة طبية أو تغذوية مختصة.',
-          'follow.kicker':'تابعينا',
-          'follow.title':'روتين صغير…<br>وخطوات أوضح.',
-          'follow.aria':'حسابات التواصل',
-          'social.fb':'فيسبوك',
-          'social.ig':'إنستغرام',
-          'social.tt':'تيك توك',
-          'social.pt':'بينترست',
-          'social.soon':'قريباً',
-          'local.nextText':'أضفنا أيضاً ستة منتجات من متاجر إسرائيلية، بأسعار بالشيكل.',
-          'local.nextCta':'شوفي المنتجات المحلية',
-          'local.kicker':'متاجر إسرائيلية',
-          'local.title':'ستة منتجات…<br><em>باختيار هادئ.</em>',
-          'local.lead':'ستة منتجات أساسية من متاجر إسرائيلية: فيتامين D3، مغنيسيوم، شامبو لطيف وزيت للأطفال. الأسعار بالشيكل كما ظهرت وقت المراجعة. بعض الروابط روابط عمولة مفعّلة، وباقيها مباشر حتى الموافقة على برامج الشراكة.',
-          'local.view':'زيارة المنتج ↗',
-          'local.aff':'رابط عمولة',
-          'local.note':'الأسعار والتوفر كما ظهرت في 27/12/2026 وقد تتغير. الشحن داخل إسرائيل بحسب سياسة كل متجر؛ تحقّقي من الشحن إلى منطقتك قبل الطلب. قد نربح عمولة من روابط الشركاء المعلّمة دون تكلفة إضافية عليك، وبعض الروابط لا تزال مباشرة. المعلومات عامة وليست نصيحة طبية.',
-          'local1.cat':'فيتامين D3',
-          'local1.title':'فيتامين D3 سائل 1,000 وحدة دولية',
-          'local1.desc':'خيار الميزانية: 20 مل بسعر 25 ₪ من NAVA، متجر إسرائيلي متخصص في المكمّلات والأعشاب. سائل بسيط للاستخدام اليومي.',
-          'local1.size':'20 مل',
-          'local2.cat':'فيتامين D3',
-          'local2.title':'فيتامين D3 نقط',
-          'local2.desc':'قطرة واحدة = 1,000 وحدة دولية، و20 مل تكفي نحو 400 استخدام. أساس زيت دوّار الشمس من Alchymist، صيدلية طبيعية إسرائيلية.',
-          'local2.size':'20 مل',
-          'local3.cat':'مغنيسيوم',
-          'local3.title':'مغنيسيوم بيسغليسينات',
-          'local3.desc':'150 ملغ مغنيسيوم في الكبسولة، 180 كبسولة. تصنيع إسرائيلي بمعيار GMP وكشروت بداتز. خيار شائع لروتين المساء.',
-          'local3.size':'180 كبسولة',
-          'local4.cat':'مغنيسيوم',
-          'local4.title':'مغنيسيوم بيسغليسينات',
-          'local4.desc':'150 كبسولة نباتية من Alchymist، صيدلية طبيعية إسرائيلية تعمل منذ 2003. تركيبة بيسغليسينات مع القليل من الأوكسيد.',
-          'local4.size':'150 كبسولة',
-          'local5.cat':'عناية بالشعر',
-          'local5.title':'شامبو وبلسم بدون أملاح Agiva 2-in-1',
-          'local5.desc':'تركيبة بدون أملاح لطيفة للاستخدام اليومي ولجميع أنواع الشعر، تساعد على تقليل الجفاف. عبوة عائلية 800 مل من Lashantel.',
-          'local5.size':'800 مل',
-          'local6.cat':'عناية الطفل',
-          'local6.title':'زيت مساج للأطفال',
-          'local6.desc':'مزيج نباتي من اللوز الحلو، دوّار الشمس، الكالندولا، اللافندر والبابونج. للتدليك الخارجي فقط وبحسب التعليمات.',
-          'local6.size':'100 مل',
-          'foot.note':"هذا الموقع قد يحتوي روابط تابعة. <a href='#disclosure'>اقرئي الإفصاح</a>."
+          'meta.title':"Routineena | المتجر — رفّ صغير، عناية بإيقاع",
+          'meta.description':"متجر Routineena: 9 منتجات مختارة للعناية بالشعر والأم والطفل من متجرين إسرائيليين شريكين، بأسعار بالشيكل وروابط شراء مباشرة وإفصاح واضح.",
+          'meta.ogDescription':"رفّ صغير من 9 منتجات للعناية بالشعر والأم والطفل، من Lashantel وMommycare، بأسعار بالشيكل.",
+          'brand.home':"Routineena — المتجر، الرئيسية",
+          'nav.aria':"التنقل الرئيسي",
+          'nav.store':"المتجر",
+          'nav.routines':"الروتينات",
+          'nav.why':"معايير الاختيار",
+          'nav.disclosure':"الإفصاح",
+          'cta.shop':"تسوّقي الآن",
+          'hero.eyebrow':"متجر Routineena · تشكيلة مختارة",
+          'hero.title':"رفّ صغير.<br><em>عناية بإيقاع.</em>",
+          'hero.lead':"تسعة منتجات للشعر والأم والطفل، اخترناها من متجرين إسرائيليين شريكين لتكون أساس روتينك الشهري: خيارات أقل، أسباب أوضح، وروابط شراء مباشرة.",
+          'cta.hero':"تسوّقي التشكيلة",
+          'cta.routines':"اكتشفي الروتينات",
+          'hero.trust1':"9 منتجات مختارة",
+          'hero.trust2':"من متجرين شريكين",
+          'hero.trust3':"أسعار بالشيكل",
+          'hero.artAria':"رسم توضيحي لرفّ Routineena: شامبو وماسك وزيت على رفّ داخل قوس",
+          'art.tag':"تشكيلة مختارة",
+          'art.badge':"منتجات",
+          'art.caption':"9 منتجات · 2 متاجر",
+          'strip.1':"منتجات تتكرر في الروتين",
+          'strip.2':"سبب واضح لكل اختيار",
+          'strip.3':"إفصاح كامل عن العمولة",
+          'strip.4':"بلا وعود طبية",
+          'store.kicker':"المتجر",
+          'store.title':"التشكيلة.<br><em>تسعة، لا أكثر.</em>",
+          'store.lead':"لكل منتج هنا سبب: يتكرر استخدامه في الروتين، سعره واضح، والتوفّر مؤكَّد من المتجر الشريك وقت المراجعة. اختاري بالفئة أو خذي روتيناً كاملاً.",
+          'filter.aria':"تصفية المنتجات حسب الفئة",
+          'filter.all':"الكل · 9",
+          'filter.hair':"العناية بالشعر · 5",
+          'filter.mom':"الأم والطفل · 4",
+          'store.meta':"الأسعار كما ظهرت لدى المتاجر الشريكة في 28.12.2026 — قد تتغير.",
+          'sponsored':"رابط عمولة",
+          'cat.hair':"الشعر",
+          'cat.mom':"الأم والطفل",
+          'cta.lashantel':"تسوّقي من Lashantel",
+          'cta.mommycare':"تسوّقي من Mommycare",
+          'routines.kicker':"إيقاعات جاهزة",
+          'routines.title':"روتينان.<br><em>ابدئي من حيث ينقصك.</em>",
+          'routines.lead':"لم نصنع عبوات مجمّعة — كل منتج يُشترى فرادى. لكن ترتيب الخطوات يجعل البداية أسهل: اختاري الإيقاع الأقرب ليومك.",
+          'routines.hair.tag':"إيقاع 01 · الشعر",
+          'routines.hair.title':"إيقاع الشعر الأسبوعي",
+          'routines.hair.desc':"ترتيب بسيط حول الحمّام: علاج قبل الغسل، شامبو، ماسك بدون شطف، أمبولة، ولمسة زيت.",
+          'routines.hair.s1':"على شعر مبلل، اتركيه 10 دقائق ثم اغسليه.",
+          'routines.hair.s2':"اغسلي بالشامبو واشطفي جيداً.",
+          'routines.hair.s3':"على شعر مبلل: ماسك بدون شطف، مشّطي بالأصابع.",
+          'routines.hair.s4':"أضيفي الأمبولة كدفعة تركيز أسبوعية.",
+          'routines.hair.s5':"قطرة على الأطراف كلمسة أخيرة.",
+          'routines.hair.totalLabel':"المجموع إن اشتريتِ الخطوات الخمس",
+          'routines.baby.tag':"إيقاع 02 · المساء",
+          'routines.baby.title':"إيقاع المساء",
+          'routines.baby.desc':"من الحمّام إلى التدليك والنوم: أربع خطوات صغيرة تعيد ترتيب المساء.",
+          'routines.baby.s1':"حمّام لطيف بصابون القطيفة.",
+          'routines.baby.s2':"بعد التنشيف: تدليك هادئ بزيت الأطفال.",
+          'routines.baby.s3':"كريم الحفّاض عند كل تغيير.",
+          'routines.baby.s4':"عند الحاجة فقط: لمسة جلّ جوجوبا مهدّئة (من 6 أشهر، ليس للوجه).",
+          'routines.baby.totalLabel':"المجموع إن اشتريتِ الخطوات الأربع",
+          'routines.note':"الإيقاعات اقتراح استخدام وليست عروضاً أو عبوات مجمّعة. الأسعار الفردية في البطاقات؛ الشراء يتم من المتجر الشريك.",
+          'why.kicker':"معايير الاختيار",
+          'why.title':"لماذا هذه التسعة؟",
+          'why.lead':"الرفّ الصغير ليس شعاراً — إنه طريقة لتفادي الغرق. هذه القواعد التي استخدمناها لاختيار كل منتج.",
+          'why.1.title':"يتكرر فعلاً",
+          'why.1.text':"منتجات تُستهلك وتعود كل شهر: شامبو، ماسك، زيت، صابون. لا هدايا موسمية تنساها.",
+          'why.2.title':"سلّم أسعار واسع",
+          'why.2.text':"من ₪25 إلى ₪129: يمكنك التجربة بمبلغ صغير، أو الاستثمار في خطوة أكبر.",
+          'why.3.title':"متجران شريكان",
+          'why.3.text':"Lashantel للعناية بالشعر، وMommycare للأم والطفل. الروابط تقود مباشرة إلى صفحة المنتج الرسمية.",
+          'why.4.title':"بلا وعود طبية",
+          'why.4.text':"نصف المنتج بلغة المتجر: ما هو، ومتى يُستخدم. لا نخلق تشخيصات أو نتائج مضمونة.",
+          'disclosure.kicker':"الشفافية أولاً",
+          'disclosure.title':"الإفصاح.<br><em>بسطر واضح.</em>",
+          'disclosure.lead':"Routineena رفّ مختارات وليس متجراً إلكترونياً. إليك كيف يعمل الربح والشراء.",
+          'disclosure.1.title':"كيف نربح؟",
+          'disclosure.1.text':"بعض الروابط روابط عمولة. إذا اشتريتِ عبرها، قد نحصل على عمولة من المتجر الشريك دون أي زيادة في السعر عليك.",
+          'disclosure.2.title':"من يبيع ويشحن؟",
+          'disclosure.2.text':"البيع والدفع والشحن والإرجاع تتم عبر المتجر الشريك. Routineena لا تستلم طلبات ولا تحتفظ ببيانات بطاقات.",
+          'disclosure.3.title':"الأسعار والتوفّر",
+          'disclosure.3.text':"الأسعار المعروضة هي ما ظهر في المتاجر الشريكة بتاريخ 28.12.2026، وقد تتغير في أي وقت. تحقّقي من السعر النهائي في صفحة المنتج.",
+          'disclosure.4.title':"ما لا نفعله",
+          'disclosure.4.text':"لا نُدرج متجراً قبل اعتماد برنامج العمولة، ولا ننشر خصماً لا نستطيع تأكيده، ولا نقدّم أي منتج كعلاج. NAVA وAlchymist غير مدرجين حالياً لأن برامجهم معلّقة.",
+          'disclosure.note':"ملاحظة عن Mommycare: المتجر يعمل ببرنامج اشتراكات؛ عند إتمام الشراء تحقّقي من نوع الطلب (شراء مرة واحدة أو اشتراك) قبل الدفع.",
+          'faq.kicker':"أسئلة سريعة",
+          'faq.title':"قبل أن تقرّري",
+          'faq.1.q':"هل أشتري من Routineena؟",
+          'faq.1.a':"لا. Routineena رفّ مختارات؛ زر «تسوّقي» يفتح صفحة المنتج في المتجر الشريك، والشراء يتم هناك.",
+          'faq.2.q':"هل السعر نفسه؟",
+          'faq.2.a':"السعر المعروض هو سعر المنتج في المتجر الشريك وقت المراجعة. قد يتغير السعر أو تتوفر عروض في المتجر، لذا اعتمدي على السعر الظاهر في صفحة المنتج.",
+          'faq.3.q':"هل المنتجات أصلية؟",
+          'faq.3.a':"نحن نختار فقط من المتاجر الرسمية الشريكة ونربط بصفحاتها المباشرة. لأي سؤال عن الأصالة أو الضمان، تواصلي مع المتجر الشريك.",
+          'faq.4.q':"كيف تختارون المنتجات؟",
+          'faq.4.a':"نبحث عن منتجات تتكرر في الروتين، بأسعار متنوعة ومعروضة بوضوح لدى متجر شريك. نراجع السعر والتوفّر يدوياً كل فترة.",
+          'foot.note':"قد يحتوي الموقع على روابط عمولة. <a href=\"#disclosure\">اقرئي الإفصاح الكامل</a>.",
+          'p.hyloren.name':"Hyloren — شامبو حمض الهيالورونيك",
+          'p.hyloren.size':"500 مل",
+          'p.hyloren.step':"وقت الغسل",
+          'p.hyloren.desc':"شامبو بلا أملاح من Mon Platin، مصمم للشعر المُملّس والجاف. بداية نظيفة للروتين قبل الماسك والزيوت.",
+          'p.allinone.name':"Rosmarine — ماسك All-in-One بدون شطف",
+          'p.allinone.size':"250 مل",
+          'p.allinone.step':"بعد الغسل",
+          'p.allinone.desc':"ماسك مغذٍّ بدون شطف: يفكّ التشابك، يتعامل مع الأطراف المتقصفة، ويُستخدم قبل الحرارة. خطوة صغيرة تصنع فرق الملمس.",
+          'p.ampoule.name':"Rosmarine — أمبولات كيراتين (1×)",
+          'p.ampoule.size':"10 مل",
+          'p.ampoule.step':"دفعة أسبوعية",
+          'p.ampoule.desc':"أمبولة واحدة غنية بالكيراتين للشعر الجاف أو التالف: خطوة تركيز صغيرة تُضاف مرة في الأسبوع. الطريقة على صفحة المنتج.",
+          'p.olaplex.name':"Olaplex — N°3 Hair Perfector",
+          'p.olaplex.size':"100 مل",
+          'p.olaplex.step':"قبل الغسل · أسبوعياً",
+          'p.olaplex.desc':"علاج Olaplex المنزلي: يُوضع على شعر مبلل قبل الشامبو، مرة في الأسبوع حسب التعليمات. خطوة إضافية للشعر الذي مرّ بالصبغة أو الحرارة.",
+          'p.moroccanoil.name':"Moroccanoil — Mini",
+          'p.moroccanoil.size':"10 مل",
+          'p.moroccanoil.step':"لمسة أخيرة",
+          'p.moroccanoil.desc':"زيت الشعر المعروف بحجم مصغّر: قطرة على الأطراف، أو رفيق للسفر. أصغر منتج على الرف وأسهل طريقة للتجربة.",
+          'p.massage.name':"Mommycare — زيت تدليك الأطفال",
+          'p.massage.size':"100 مل",
+          'p.massage.step':"بعد الحمّام",
+          'p.massage.desc':"زيت تدليك للأطفال من Mommycare: لمسة هادئة بعد الحمّام، ضمن إيقاع المساء. للاستخدام الخارجي ووفق التعليمات.",
+          'p.diaper.name':"Mommycare — كريم الحفّاض بالقطيفة",
+          'p.diaper.step':"عند كل تغيير",
+          'p.diaper.desc':"كريم الحفّاض الكلاسيكي بخلاصة القطيفة: جزء من كل تغيير، وبسيط في الاستخدام.",
+          'p.soap.name':"Mommycare — صابون الأطفال بالقطيفة",
+          'p.soap.size':"400 مل",
+          'p.soap.step':"وقت الحمّام",
+          'p.soap.desc':"صابون سائل بخلاصة القطيفة، ينظّف بلطف حسب وصف المتجر. خطوة الحمّام اليومية في إيقاع المساء.",
+          'p.jojoba.name':"Mommycare — جلّ الجوجوبا المهدّئ",
+          'p.jojoba.size':"70 مل",
+          'p.jojoba.step':"عند الحاجة",
+          'p.jojoba.desc':"جلّ خفيف بزيت الجوجوبا والصبار: لمسة منعشة لبشرة تحتاج بعض الهدوء بعد لدغة أو تعرّض خفيف للشمس. من عمر 6 أشهر حسب المتجر، وليس للوجه.",
         },
         en:{
-          'meta.title':'Routineena | Care, in a rhythm.',
-          'meta.description':'Routineena: monthly care essentials with clear choices and no hype. Vitamins, personal care, and selected products from Israeli shops — with full affiliate disclosure.',
-          'meta.ogDescription':'Monthly essentials for home and family, plus selected products from Israeli shops priced in shekels.',
-          'brand.home':'Routineena — Home',
-          'nav.aria':'Navigation',
-          'nav.why':'Why Routineena?',
-          'nav.picks':"This month's picks",
-          'nav.checklist':'Restock list',
-          'nav.disclosure':'Disclosure',
-          'cta.follow':'Follow us on Facebook',
-          'hero.eyebrow':'Monthly care, chosen smarter',
-          'hero.title':'Care, on repeat…<br><em>with reason.</em>',
-          'hero.lead':'Monthly essentials for home and family: vitamins, personal care, and everyday basics. We narrow the choices, explain why we picked them, and tell you plainly when a link is an affiliate link.',
-          'hero.ctaPicks':"This month's picks",
-          'hero.note':'New accounts are being set up — Facebook is live now.',
-          'hero.artAria':"Illustration of Routineena's monthly products",
-          'art.top':"This month's bag",
-          'art.tag':'No hype',
-          'art.label':'Daily vitamin',
-          'art.count':'Just three picks',
-          'strip.1':'Renewed monthly essentials',
-          'strip.2':'We check before we recommend',
-          'strip.3':'Clear commission disclosure',
-          'strip.4':'No miracle promises',
-          'why.kicker':'Why Routineena?',
-          'why.title':'Not a deals page…<br><em>a decision page.</em>',
-          'why.lead':'Every month you restock the shelf: vitamins, personal care, and household basics. Our job is to help you choose faster and smarter — without drowning in dozens of links and discounts.',
-          'why.1.title':'Monthly',
-          'why.1.text':'We focus on the everyday products you buy again every month — not the seasonal deal you forget by next week.',
-          'why.2.title':'With care',
-          'why.2.text':"We compare ingredients, reputation, and price before we suggest anything. If we're not convinced, we don't publish the link.",
-          'why.3.title':'With transparency',
-          'why.3.text':'We tell you when we earn a commission from a link, why we chose the product — and why we left others out.',
-          'picks.kicker':"This month's picks",
-          'picks.title':'Three basics…<br>worth repeating.',
-          'picks.lead':"We start with the three most common daily needs that are easy to repeat. Affiliate links go live only after we're approved for the commission program — and we won't publish a link until we've confirmed it works properly.",
-          'pick1.title':'Vitamin D3',
-          'pick1.text':'A common everyday staple for the family. We start here because the entry price is low and the habit is easy to repeat — after checking with a professional if you have a health condition.',
-          'pick2.title':'Omega 3',
-          'pick2.text':'A monthly option that suits a family routine. What matters most to us: a clear source, a purity certificate, and a fair price per serving.',
-          'pick3.title':'Magnesium',
-          'pick3.text':"A popular supplement for an evening routine. A note: the type and dose aren't one-size-fits-all, and the best decision is made with a professional.",
-          'badge.month':'Pick of the month',
-          'badge.monthly':'Monthly pick',
-          'pick.details':'Details soon →',
-          'picks.note':'<strong>Note:</strong> The content here is general information, not a diagnosis or a prescription. Affiliate products are added only after we review the ingredients and confirm shipping to your region.',
-          'check.kicker':'Free tool',
-          'check.title':'A restock list<br><em>for your shelf.</em>',
-          'check.lead':"Tick what you're running low on this month. The list is saved on your device, and there's a print button if you'd like to put it on the fridge.",
-          'check.cta':'See our picks',
-          'check.d3':'Vitamin D3',
-          'check.omega3':'Omega 3',
-          'check.magnesium':'Magnesium',
-          'check.sunscreen':'Sunscreen',
-          'check.moisturizer':'Daily moisturizer',
-          'check.shampoo':'Gentle shampoo',
-          'check.toothpaste':'Toothpaste',
-          'check.tissues':'Tissues',
-          'check.progress':'{n} of {total} selected',
-          'check.print':'Print the list',
-          'check.note':'Note: this list is for organizing only, not a prescription. Choose what fits your needs and ask a professional when needed.',
-          'questions.kicker':'Before you buy',
-          'questions.title':'Three questions…<br><em>worth a minute.</em>',
-          'questions.lead':'These questions will save you more money and regret than any discount.',
-          'q1.title':'Do I actually have a deficiency?',
-          'q1.text':'An ad is not a diagnosis. Ask a professional before you start any supplement.',
-          'q2.title':'Is the company transparent?',
-          'q2.text':'Look for ingredients, third-party testing, and a returns policy.',
-          'q3.title':'Does the price make sense?',
-          'q3.text':'Compare the serving and the cost per day, not just the box size.',
-          'disc.kicker':'Disclosure',
-          'disc.title':'Transparency…<br>from day one.',
-          'disc.p1':'<b>We may earn a commission</b> when you buy through affiliate links on this site or our accounts.',
-          'disc.p2':"Commission <b>doesn't change our opinion</b> or the price you pay. We only recommend a product after reviewing its ingredients, reputation, and price, and we don't make medical promises.",
-          'disc.p3':'This content is general information only and is not a substitute for medical or nutritional advice from a professional.',
-          'follow.kicker':'Follow us',
-          'follow.title':'A small routine…<br>clearer steps.',
-          'follow.aria':'Social accounts',
-          'social.fb':'Facebook',
-          'social.ig':'Instagram',
-          'social.tt':'TikTok',
-          'social.pt':'Pinterest',
-          'social.soon':'Soon',
-          'local.nextText':"We've also added six products from Israeli shops, priced in shekels.",
-          'local.nextCta':'See the Israeli shop picks',
-          'local.kicker':'Israeli shops',
-          'local.title':'Six products…<br><em>chosen calmly.</em>',
-          'local.lead':'Six everyday products from Israeli shops: vitamin D3, magnesium, a gentle shampoo, and a baby oil. Prices are in shekels as shown at review time. Some links are active affiliate links; the rest remain direct until partner approvals come through.',
-          'local.view':'View product ↗',
-          'local.aff':'Affiliate link',
-          'local.note':'Prices and availability were checked on 27/12/2026 and may change. Shipping within Israel is set by each store; confirm delivery to your area before ordering. We may earn a commission from marked partner links at no extra cost to you, and some links are still direct. This is general information, not medical advice.',
-          'local1.cat':'Vitamin D3',
-          'local1.title':'Liquid Vitamin D3, 1,000 IU',
-          'local1.desc':'The budget pick: 20 ml for ₪25 from NAVA, an Israeli supplement and herbal store. A simple liquid for a daily routine.',
-          'local1.size':'20 ml',
-          'local2.cat':'Vitamin D3',
-          'local2.title':'Vitamin D3 Drops',
-          'local2.desc':'One drop delivers 1,000 IU, and the 20 ml bottle gives about 400 servings. Sunflower-oil base from Alchymist, an Israeli natural pharmacy.',
-          'local2.size':'20 ml',
-          'local3.cat':'Magnesium',
-          'local3.title':'Magnesium Bisglycinate',
-          'local3.desc':'150 mg of magnesium per capsule, 180 capsules. Made in Israel to GMP and kosher Badatz. A popular choice for an evening routine.',
-          'local3.size':'180 capsules',
-          'local4.cat':'Magnesium',
-          'local4.title':'Magnesium Bisglycinate',
-          'local4.desc':'150 vegetable capsules from Alchymist, an Israeli natural pharmacy founded in 2003. A bisglycinate formula with a small amount of oxide.',
-          'local4.size':'150 capsules',
-          'local5.cat':'Hair care',
-          'local5.title':'Agiva 2-in-1 Salt-Free Shampoo & Conditioner',
-          'local5.desc':'A salt-free formula gentle enough for daily use and suitable for all hair types, helping reduce dryness. A family-size 800 ml bottle from Lashantel.',
-          'local5.size':'800 ml',
-          'local6.cat':'Baby care',
-          'local6.title':'Baby Massage Oil',
-          'local6.desc':'A plant-oil blend of sweet almond, sunflower, calendula, lavender, and chamomile. For external massage use only, following the label.',
-          'local6.size':'100 ml',
-          'foot.note':"This site may contain affiliate links. <a href='#disclosure'>Read the disclosure</a>."
+          'meta.title':"Routineena | The Store — a small shelf, care in rhythm",
+          'meta.description':"The Routineena store: nine hand-picked hair, baby and mum essentials from two Israeli partner stores, priced in shekels, with clear affiliate disclosure.",
+          'meta.ogDescription':"A small shelf of nine hair, baby and mum picks from Lashantel and Mommycare, priced in shekels.",
+          'brand.home':"Routineena — The store, home",
+          'nav.aria':"Main navigation",
+          'nav.store':"The store",
+          'nav.routines':"Routines",
+          'nav.why':"How we pick",
+          'nav.disclosure':"Disclosure",
+          'cta.shop':"Shop now",
+          'hero.eyebrow':"The Routineena store · a curated edit",
+          'hero.title':"A small shelf.<br><em>Care, in a rhythm.</em>",
+          'hero.lead':"Nine hair, baby and mum essentials, picked from two Israeli partner stores to anchor your monthly routine: fewer choices, clearer reasons, direct links to buy.",
+          'cta.hero':"Shop the edit",
+          'cta.routines':"See the routines",
+          'hero.trust1':"9 hand-picked products",
+          'hero.trust2':"from two partner stores",
+          'hero.trust3':"prices in shekels",
+          'hero.artAria':"Illustration of the Routineena shelf: shampoo, mask and oil on a shelf inside an arch",
+          'art.tag':"The curated shelf",
+          'art.badge':"picks",
+          'art.caption':"9 products · 2 stores",
+          'strip.1':"Made for repeat routines",
+          'strip.2':"A clear reason for every pick",
+          'strip.3':"Full affiliate disclosure",
+          'strip.4':"No medical promises",
+          'store.kicker':"The store",
+          'store.title':"The edit.<br><em>Nine, no more.</em>",
+          'store.lead':"Every product here has a reason: it gets used again, its price is clear, and availability was confirmed at the partner store when we checked. Browse by category or take a whole routine.",
+          'filter.aria':"Filter products by category",
+          'filter.all':"All · 9",
+          'filter.hair':"Hair care · 5",
+          'filter.mom':"Baby & mum · 4",
+          'store.meta':"Prices as shown at the partner stores on 28 Dec 2026 — they can change.",
+          'sponsored':"Affiliate link",
+          'cat.hair':"Hair",
+          'cat.mom':"Baby & mum",
+          'cta.lashantel':"Shop at Lashantel",
+          'cta.mommycare':"Shop at Mommycare",
+          'routines.kicker':"Ready rhythms",
+          'routines.title':"Two rhythms.<br><em>Start where you are.</em>",
+          'routines.lead':"We didn't build bundles — each product is bought on its own. But the order of steps makes starting easier: choose the rhythm closest to your day.",
+          'routines.hair.tag':"Rhythm 01 · Hair",
+          'routines.hair.title':"The weekly hair rhythm",
+          'routines.hair.desc':"A simple order around wash day: a pre-wash treatment, shampoo, leave-in mask, an ampoule and a drop of oil.",
+          'routines.hair.s1':"On damp hair, leave for 10 minutes, then rinse.",
+          'routines.hair.s2':"Shampoo and rinse well.",
+          'routines.hair.s3':"On damp hair: a leave-in mask, comb through with fingers.",
+          'routines.hair.s4':"Add the ampoule as a weekly boost.",
+          'routines.hair.s5':"A drop on the ends as a finishing touch.",
+          'routines.hair.totalLabel':"Total if you buy all five steps",
+          'routines.baby.tag':"Rhythm 02 · Evening",
+          'routines.baby.title':"The evening rhythm",
+          'routines.baby.desc':"From bath to massage to sleep: four small steps that give the evening a shape.",
+          'routines.baby.s1':"A gentle bath with calendula soap.",
+          'routines.baby.s2':"After drying: a slow massage with baby oil.",
+          'routines.baby.s3':"Diaper cream at every change.",
+          'routines.baby.s4':"Only when needed: a touch of jojoba gel (from 6 months, not for the face).",
+          'routines.baby.totalLabel':"Total if you buy all four steps",
+          'routines.note':"These rhythms are usage suggestions, not bundles or offers. Individual prices are on the cards; purchase happens at the partner store.",
+          'why.kicker':"How we pick",
+          'why.title':"Why these nine?",
+          'why.lead':"A small shelf isn't a slogan — it's how we avoid overwhelm. These are the rules we used for every pick.",
+          'why.1.title':"It actually repeats",
+          'why.1.text':"Products that get used up and come back: shampoo, mask, oil, soap. No seasonal gifts you forget.",
+          'why.2.title':"A wide price ladder",
+          'why.2.text':"From ₪25 to ₪129: try something small, or invest in a bigger step.",
+          'why.3.title':"Two partner stores",
+          'why.3.text':"Lashantel for hair, Mommycare for baby and mum. Links lead straight to the official product page.",
+          'why.4.title':"No medical promises",
+          'why.4.text':"We describe a product the way the store does: what it is and when it's used. No diagnoses or guaranteed results.",
+          'disclosure.kicker':"Transparency first",
+          'disclosure.title':"The disclosure.<br><em>In plain words.</em>",
+          'disclosure.lead':"Routineena is a curated shelf, not a checkout. Here's how the money and the purchase work.",
+          'disclosure.1.title':"How we earn",
+          'disclosure.1.text':"Some links are affiliate links. If you buy through them, we may earn a commission from the partner store at no extra cost to you.",
+          'disclosure.2.title':"Who sells and ships",
+          'disclosure.2.text':"Sale, payment, shipping and returns are handled by the partner store. Routineena doesn't take orders or store card details.",
+          'disclosure.3.title':"Prices and availability",
+          'disclosure.3.text':"The prices shown are what appeared at the partner stores on 28 Dec 2026 and may change at any time. Check the final price on the product page.",
+          'disclosure.4.title':"What we don't do",
+          'disclosure.4.text':"We don't list a store before its affiliate programme is approved, we don't publish a discount we can't confirm, and we don't present any product as a treatment. NAVA and Alchymist are currently left out while their programmes are pending.",
+          'disclosure.note':"A note on Mommycare: the store runs a subscription programme; when checking out, check whether the order is one-time or a subscription before paying.",
+          'faq.kicker':"Quick questions",
+          'faq.title':"Before you choose",
+          'faq.1.q':"Do I buy from Routineena?",
+          'faq.1.a':"No. Routineena is a curated shelf; the shop button opens the product page at the partner store, and the purchase happens there.",
+          'faq.2.q':"Is the price the same?",
+          'faq.2.a':"The price shown is the product's price at the partner store when we checked. Prices and offers can change, so rely on the price on the product page.",
+          'faq.3.q':"Are the products authentic?",
+          'faq.3.a':"We only select from the official partner stores and link to their own pages. For any authenticity or warranty question, contact the partner store.",
+          'faq.4.q':"How do you choose products?",
+          'faq.4.a':"We look for products that repeat in a routine and are clearly priced at a partner store. We review price and availability by hand from time to time.",
+          'foot.note':"This site contains affiliate links. <a href=\"#disclosure\">Read the full disclosure</a>.",
+          'p.hyloren.name':"Hyloren — Hyaluronic Acid Shampoo",
+          'p.hyloren.size':"500 ml",
+          'p.hyloren.step':"Wash day",
+          'p.hyloren.desc':"A salt-free Mon Platin shampoo made for straightened or dry hair. A clean start to the routine before masks and oils.",
+          'p.allinone.name':"Rosmarine — All-in-One Leave-In Mask",
+          'p.allinone.size':"250 ml",
+          'p.allinone.step':"After wash",
+          'p.allinone.desc':"A nourishing leave-in mask that detangles, looks after split ends and can go on before heat styling. A small step that changes how hair feels.",
+          'p.ampoule.name':"Rosmarine — Keratin Ampoule (1×)",
+          'p.ampoule.size':"10 ml",
+          'p.ampoule.step':"Weekly boost",
+          'p.ampoule.desc':"One keratin-rich ampoule for dry or stressed hair: a small weekly boost to add to the routine. Directions are on the product page.",
+          'p.olaplex.name':"Olaplex — N°3 Hair Perfector",
+          'p.olaplex.size':"100 ml",
+          'p.olaplex.step':"Before wash · weekly",
+          'p.olaplex.desc':"Olaplex's at-home treatment: applied to damp hair before shampooing, once a week as directed. An extra step for hair that has seen colour or heat.",
+          'p.moroccanoil.name':"Moroccanoil — Mini",
+          'p.moroccanoil.size':"10 ml",
+          'p.moroccanoil.step':"Finishing touch",
+          'p.moroccanoil.desc':"The familiar hair oil in a mini size: a drop on the ends, or a travel companion. The smallest product on the shelf and an easy way to try it.",
+          'p.massage.name':"Mommycare — Baby Massage Oil",
+          'p.massage.size':"100 ml",
+          'p.massage.step':"After bath",
+          'p.massage.desc':"A baby massage oil from Mommycare: a calm touch after bath, part of the evening rhythm. For external use and as directed.",
+          'p.diaper.name':"Mommycare — Calendula Diaper Cream",
+          'p.diaper.step':"Every change",
+          'p.diaper.desc':"The classic diaper cream with calendula: part of every change, simple to use.",
+          'p.soap.name':"Mommycare — Calendula Baby Soap",
+          'p.soap.size':"400 ml",
+          'p.soap.step':"Bath time",
+          'p.soap.desc':"A liquid soap with calendula that cleans gently, as the store describes. The bath step of the evening rhythm.",
+          'p.jojoba.name':"Mommycare — Jojoba Soothing Gel",
+          'p.jojoba.size':"70 ml",
+          'p.jojoba.step':"As needed",
+          'p.jojoba.desc':"A light gel with jojoba and aloe: a fresh touch for skin that needs a little calm after a bite or mild sun. From six months according to the store; not for the face.",
         },
         he:{
-          'meta.title':'Routineena | טיפול שחוזר… בחכמה',
-          'meta.description':'Routineena: מוצרי טיפוח חודשיים בבחירה ברורה ובלי הגזמות. ויטמינים, טיפוח אישי ומוצרים נבחרים מחנויות ישראליות — עם גילוי נאות מלא על קישורים שיווקיים.',
-          'meta.ogDescription':'מוצרים חודשיים לבית ולמשפחה, ומוצרים נבחרים מחנויות ישראליות במחירי שקלים.',
-          'brand.home':'Routineena — דף הבית',
-          'nav.aria':'ניווט',
-          'nav.why':'למה Routineena?',
-          'nav.picks':'הבחירות של החודש',
-          'nav.checklist':'רשימת המלאי',
-          'nav.disclosure':'גילוי נאות',
-          'cta.follow':'עקבו אחרינו בפייסבוק',
-          'hero.eyebrow':'טיפול חודשי, בחירה חכמה',
-          'hero.title':'טיפול שחוזר…<br><em>מתוך מחשבה.</em>',
-          'hero.lead':'מוצרי חודש בסיסיים לבית ולמשפחה: ויטמינים, טיפוח אישי ומוצרים יומיומיים. אנחנו מצמצמים את הבחירות, מסבירים למה בחרנו בהם, ואומרים לכם בגילוי נאות אם הקישור הוא קישור שיווקי.',
-          'hero.ctaPicks':'הבחירות של החודש',
-          'hero.note':'החשבונות החדשים בהקמה — פייסבוק כבר פעיל.',
-          'hero.artAria':'איור של המוצרים החודשיים של Routineena',
-          'art.top':'שק החודש',
-          'art.tag':'בלי הגזמות',
-          'art.label':'ויטמין יומי',
-          'art.count':'שלוש בחירות בלבד',
-          'strip.1':'מוצרים חודשיים מתחדשים',
-          'strip.2':'בודקים לפני שממליצים',
-          'strip.3':'גילוי נאות על עמלות',
-          'strip.4':'בלי הבטחות קסם',
-          'why.kicker':'למה Routineena?',
-          'why.title':'לא דף מבצעים…<br><em>דף החלטות.</em>',
-          'why.lead':'בכל חודש אתם ממלאים מחדש את המדף: ויטמינים, טיפוח ומוצרי בית. התפקיד שלנו הוא לעזור לכם לבחור מהר וחכם — בלי לטבוע בעשרות קישורים והנחות.',
-          'why.1.title':'חודשי',
-          'why.1.text':'אנחנו מתמקדים במוצרים שנגמרים וחוזרים כל חודש — לא במבצע העונתי שנשכח בשבוע הבא.',
-          'why.2.title':'בקפדה',
-          'why.2.text':'אנחנו משווים רכיבים, מוניטין ומחיר לפני שאנחנו מציעים משהו. אם לא השתכנענו — לא מפרסמים את הקישור.',
-          'why.3.title':'בשקיפות',
-          'why.3.text':'אנחנו אומרים לכם אם אנחנו מרוויחים עמלה מקישור, למה בחרנו במוצר — ולמה דילגנו על אחרים.',
-          'picks.kicker':'הבחירות של החודש',
-          'picks.title':'שלושה בסיסים…<br>ששווה לחזור אליהם.',
-          'picks.lead':'אנחנו מתחילים בשלושה צרכים יומיומיים נפוצים שקל לחזור עליהם. קישורים שיווקיים יופעלו רק אחרי אישור לתוכנית העמלות — ולא נפרסם קישור לפני שנוודא שהוא עובד כמו שצריך.',
-          'pick1.title':'ויטמין D3',
-          'pick1.text':'בסיס יומיומי נפוץ למשפחה. אנחנו מתחילים בו כי מחיר הכניסה נמוך וקל לחזור על ההרגל — אחרי התייעצות עם איש מקצוע אם יש לכם מצב רפואי.',
-          'pick2.title':'אומגה 3',
-          'pick2.text':'אפשרות חודשית שמתאימה לשגרת המשפחה. מה שהכי חשוב לנו: מקור ברור, תעודת טוהר ומחיר הוגן למנה.',
-          'pick3.title':'מגנזיום',
-          'pick3.text':'תוסף נפוץ לשגרת הערב. שימו לב: הסוג והמינון אינם מתאימים לכולם באותה מידה, וההחלטה הטובה ביותר נעשית עם איש מקצוע.',
-          'badge.month':'הבחירה של החודש',
-          'badge.monthly':'בחירה חודשית',
-          'pick.details':'פרטים בקרוב ←',
-          'picks.note':'<strong>שימו לב:</strong> התוכן כאן הוא מידע כללי ואינו אבחון או מרשם. מוצרים שיווקיים מתווספים רק לאחר בדיקת הרכיבים ואישור שהמשלוח אפשרי לאזור שלכם.',
-          'check.kicker':'כלי חינמי',
-          'check.title':'רשימת מילוי<br><em>למדף שלכם.</em>',
-          'check.lead':'סמנו מה שנגמר לכם החודש. הרשימה נשמרת במכשיר שלכם, ויש כפתור הדפסה אם תרצו לתלות אותה על המקרר.',
-          'check.cta':'לבחירות שלנו',
-          'check.d3':'ויטמין D3',
-          'check.omega3':'אומגה 3',
-          'check.magnesium':'מגנזיום',
-          'check.sunscreen':'קרם הגנה',
-          'check.moisturizer':'קרם לחות יומי',
-          'check.shampoo':'שמפו עדין',
-          'check.toothpaste':'משחת שיניים',
-          'check.tissues':'טישו',
-          'check.progress':'{n} מתוך {total} נבחרו',
-          'check.print':'הדפסת הרשימה',
-          'check.note':'הערה: הרשימה היא לארגון בלבד ואינה מרשם. בחרו לפי הצורך ושאלו איש מקצוע בעת הצורך.',
-          'questions.kicker':'לפני כל קנייה',
-          'questions.title':'שלוש שאלות…<br><em>ששוות דקה.</em>',
-          'questions.lead':'השאלות האלה יחסכו לכם יותר כסף וחרטה מכל הנחה.',
-          'q1.title':'האם יש לי מחסור אמיתי?',
-          'q1.text':'פרסומת היא לא אבחון. התייעצו עם איש מקצוע לפני שמתחילים תוסף.',
-          'q2.title':'האם החברה שקופה?',
-          'q2.text':'חפשו רכיבים, בדיקת מעבדה חיצונית ומדיניות החזרה.',
-          'q3.title':'האם המחיר הגיוני?',
-          'q3.text':'השוו את המינון ואת העלות היומית — לא רק את גודל הקופסה.',
-          'disc.kicker':'גילוי נאות',
-          'disc.title':'שקיפות…<br>מהיום הראשון.',
-          'disc.p1':'<b>אנחנו עשויים להרוויח עמלה</b> عندما תקנו דרך קישורים שיווקיים באתר הזה או בחשבונות שלנו.',
-          'disc.p2':'העמלה <b>לא משנה את הדעה שלנו</b> ואת המחיר שתשלמו. אנחנו ממליצים על מוצר רק אחרי בדיקת הרכיבים, המוניטין והמחיר, ולא מפרסמים הבטחות רפואיות.',
-          'disc.p3':'התוכן הוא מידע כללי בלבד ואינו תחליף לייעוץ רפואי או תזונתי של איש מקצוע.',
-          'follow.kicker':'עקבו אחרינו',
-          'follow.title':'שגרה קטנה…<br>צעדים ברורים יותר.',
-          'follow.aria':'חשבונות ברשתות',
-          'social.fb':'פייסבוק',
-          'social.ig':'אינסטגרם',
-          'social.tt':'טיקטוק',
-          'social.pt':'פינטרסט',
-          'social.soon':'בקרוב',
-          'local.nextText':'הוספנו גם שישה מוצרים מחנויות ישראליות, במחירי שקלים.',
-          'local.nextCta':'למוצרים מחנויות ישראליות',
-          'local.kicker':'חנויות ישראליות',
-          'local.title':'שישה מוצרים…<br><em>בבחירה רגועה.</em>',
-          'local.lead':'שישה מוצרים יומיומיים מחנויות ישראליות: ויטמין D3, מגנזיום, שמפו עדין ושמן לתינוקות. המחירים בשקלים כפי שהופיעו בעת הסקירה. חלק מהקישורים הם קישורי שותפים פעילים, והשאר ישירים עד לאישור הבקשות.',
-          'local.view':'לעמוד המוצר ↗',
-          'local.aff':'קישור שותפים',
-          'local.note':'המחירים והזמינות נבדקו ב-27/12/2026 ועשויים להשתנות. המשלוח בתוך ישראל לפי כל חנות; יש לבדוק אפשרות משלוח לאזור שלכם לפני ההזמנה. אנחנו עשויים להרוויח עמלה מקישורי שותפים מסומנים ללא עלות נוספת עבורכם, וחלק מהקישורים עדיין ישירים. המידע כללי ואינו ייעוץ רפואי.',
-          'local1.cat':'ויטמין D3',
-          'local1.title':'ויטמין D3 נוזלי 1,000 יחב״ל',
-          'local1.desc':'בחירת התקציב: 20 מ״ל ב-25 ₪ מ-NAVA, חנות ישראלית לתוספים וצמחי מרפא. נוזל פשוט לשגרה יומית.',
-          'local1.size':'20 מ״ל',
-          'local2.cat':'ויטמין D3',
-          'local2.title':'טיפות ויטמין D3',
-          'local2.desc':'טיפה אחת = 1,000 יחב״ל, ובקבוק 20 מ״ל מספיק לכ-400 מנות. בסיס שמן חמניות מבית אלכימיסט, בית מרקחת טבעי ישראלי.',
-          'local2.size':'20 מ״ל',
-          'local3.cat':'מגנזיום',
-          'local3.title':'מגנזיום ביסגליצינאט',
-          'local3.desc':'150 מ״ג מגנזיום בכמוסה, 180 כמוסות. תוצרת ישראל בתקן GMP וכשר בד״ץ. בחירה נפוצה לשגרת ערב.',
-          'local3.size':'180 כמוסות',
-          'local4.cat':'מגנזיום',
-          'local4.title':'מגנזיום ביסגליצינאט',
-          'local4.desc':'150 כמוסות צמחיות מבית אלכימיסט, בית מרקחת טבעי שהוקם ב-2003. תערובת ביסגליצינאט עם מעט אוקסיד.',
-          'local4.size':'150 כמוסות',
-          'local5.cat':'טיפוח שיער',
-          'local5.title':'שמפו ומרכך ללא מלחים Agiva 2-in-1',
-          'local5.desc':'פורמולה ללא מלחים, עדינה לשימוש יומיומי ומתאימה לכל סוגי השיער, ועוזרת להפחית יובש. בקבוק משפחתי 800 מ״ל מלה שנטל.',
-          'local5.size':'800 מ״ל',
-          'local6.cat':'טיפוח תינוקות',
-          'local6.title':'שמן עיסוי תינוקות',
-          'local6.desc':'תערובת שמנים צמחיים של שקדים, חמניות, קלנדולה, לבנדר וקמומיל. לשימוש חיצוני בלבד ולפי ההוראות.',
-          'local6.size':'100 מ״ל',
-          'foot.note':"האתר הזה עשוי להכיל קישורים שיווקיים. <a href='#disclosure'>קראו את גילוי הנאות</a>."
+          'meta.title':"Routineena | החנות — מדף קטן, טיפוח בקצב",
+          'meta.description':"חנות Routineena: תשעה מוצרים נבחרים לשיער, לאמא ולתינוק משני בתי עסק ישראליים שותפים, במחירים בשקלים ובגילוי נאות ברור.",
+          'meta.ogDescription':"מדף קטן של תשעה מוצרים לשיער, לאמא ולתינוק מ-Lashantel ו-Mommycare, במחירים בשקלים.",
+          'brand.home':"Routineena — החנות, לדף הבית",
+          'nav.aria':"ניווט ראשי",
+          'nav.store':"החנות",
+          'nav.routines':"שגרות",
+          'nav.why':"איך בוחרים",
+          'nav.disclosure':"גילוי נאות",
+          'cta.shop':"לקנות עכשיו",
+          'hero.eyebrow':"החנות של Routineena · מבחר נבחר",
+          'hero.title':"מדף קטן.<br><em>טיפוח עם קצב.</em>",
+          'hero.lead':"תשעה מוצרים לשיער, לאמא ולתינוק, שנבחרו משני בתי עסק ישראליים שותפים כדי לעמוד בבסיס השגרה החודשית: פחות אפשרויות, סיבות ברורות וקישורי קנייה ישירים.",
+          'cta.hero':"לקנות את המבחר",
+          'cta.routines':"לשגרות המוצעות",
+          'hero.trust1':"9 מוצרים נבחרים",
+          'hero.trust2':"משני בתי עסק שותפים",
+          'hero.trust3':"מחירים בשקלים",
+          'hero.artAria':"איור המדף של Routineena: שמפו, מסכה ושמן על מדף בתוך קשת",
+          'art.tag':"מדף נבחר",
+          'art.badge':"מוצרים",
+          'art.caption':"9 מוצרים · 2 חנויות",
+          'strip.1':"מוצרים לשגרה שחוזרת",
+          'strip.2':"סיבה ברורה לכל בחירה",
+          'strip.3':"גילוי נאות מלא",
+          'strip.4':"בלי הבטחות רפואיות",
+          'store.kicker':"החנות",
+          'store.title':"המבחר.<br><em>תשעה, לא יותר.</em>",
+          'store.lead':"לכל מוצר כאן יש סיבה: הוא נשתמש שוב, המחיר ברור והזמינות אושרה בחנות השותפה בעת הבדיקה. אפשר לסנן לפי קטגוריה או לאמץ שגרה שלמה.",
+          'filter.aria':"סינון מוצרים לפי קטגוריה",
+          'filter.all':"הכל · 9",
+          'filter.hair':"טיפוח שיער · 5",
+          'filter.mom':"אמא ותינוק · 4",
+          'store.meta':"המחירים כפי שהוצגו בחנויות השותפות ב-28.12.2026 — הם עשויים להשתנות.",
+          'sponsored':"קישור שיווקי",
+          'cat.hair':"שיער",
+          'cat.mom':"אמא ותינוק",
+          'cta.lashantel':"לקנייה ב-Lashantel",
+          'cta.mommycare':"לקנייה ב-Mommycare",
+          'routines.kicker':"שגרות מוכנות",
+          'routines.title':"שתי שגרות.<br><em>מתחילים מאיפה שחסר.</em>",
+          'routines.lead':"לא בנינו חבילות — כל מוצר נקנה בנפרד. אבל סדר השלבים מקל על ההתחלה: בחרו את השגרה הקרובה ליום שלכם.",
+          'routines.hair.tag':"שגרה 01 · שיער",
+          'routines.hair.title':"שגרת השיער השבועית",
+          'routines.hair.desc':"סדר פשוט סביב זמן החפיפה: טיפול לפני החפיפה, שמפו, מסכה ללא שטיפה, אמפולה וטיפת שמן.",
+          'routines.hair.s1':"על שיער לח, להשאיר 10 דקות ואז לשטוף.",
+          'routines.hair.s2':"לחפוף בשמפו ולשטוף היטב.",
+          'routines.hair.s3':"על שיער לח: מסכה ללא שטיפה, להעביר באצבעות.",
+          'routines.hair.s4':"להוסיף את האמפולה כבוסט שבועי.",
+          'routines.hair.s5':"טיפה על הקצוות כנגיעת סיום.",
+          'routines.hair.totalLabel':"סה״כ אם קונים את חמשת השלבים",
+          'routines.baby.tag':"שגרה 02 · ערב",
+          'routines.baby.title':"שגרת הערב",
+          'routines.baby.desc':"מהאמבט לעיסוי ולשינה: ארבעה צעדים קטנים שנותנים לערב צורה.",
+          'routines.baby.s1':"אמבט עדין עם סבון קלנדולה.",
+          'routines.baby.s2':"אחרי ייבוש: עיסוי איטי בשמן תינוקות.",
+          'routines.baby.s3':"משחת החתלה בכל החתלה.",
+          'routines.baby.s4':"רק לפי הצורך: מגע ג׳ל חוחובה מרגיע (מגיל 6 חודשים, לא לפנים).",
+          'routines.baby.totalLabel':"סה״כ אם קונים את ארבעת השלבים",
+          'routines.note':"השגרות הן הצעת שימוש ולא חבילות או מבצעים. המחירים האישיים בכרטיסים; הקנייה מתבצעת בחנות השותפה.",
+          'why.kicker':"איך בוחרים",
+          'why.title':"למה דווקא התשעה?",
+          'why.lead':"מדף קטן הוא לא סיסמה — זו דרך להימנע מהצפה. אלה הכללים שלפיהם נבחר כל מוצר.",
+          'why.1.title':"משהו שחוזר באמת",
+          'why.1.text':"מוצרים שנגמרים וחוזרים: שמפו, מסכה, שמן, סבון. לא מתנות עונתיות שנשכחות.",
+          'why.2.title':"טווח מחירים רחב",
+          'why.2.text':"מ-25 ₪ ועד 129 ₪: אפשר להתנסות בקטן או להשקיע בצעד גדול.",
+          'why.3.title':"שני בתי עסק שותפים",
+          'why.3.text':"Lashantel לטיפוח שיער, Mommycare לאמא ולתינוק. הקישורים מובילים ישר לעמוד המוצר הרשמי.",
+          'why.4.title':"בלי הבטחות רפואיות",
+          'why.4.text':"אנחנו מתארים מוצר כמו החנות: מה הוא ומתי משתמשים בו. בלי אבחנות ובלי הבטחות לתוצאה.",
+          'disclosure.kicker':"שקיפות קודם",
+          'disclosure.title':"גילוי נאות.<br><em>במילים פשוטות.</em>",
+          'disclosure.lead':"Routineena הוא מדף נבחר, לא סל קניות. כך עובדים הרווח והקנייה.",
+          'disclosure.1.title':"איך אנחנו מרוויחים",
+          'disclosure.1.text':"חלק מהקישורים הם קישורי שיווק. אם קונים דרכם, אנחנו עשויים לקבל עמלה מהחנות השותפה בלי תוספת מחיר לכם.",
+          'disclosure.2.title':"מי מוכר ושולח",
+          'disclosure.2.text':"המכירה, התשלום, המשלוח וההחזרות מתבצעים בחנות השותפה. Routineena לא מקבלת הזמנות ולא שומרת פרטי כרטיס.",
+          'disclosure.3.title':"מחירים וזמינות",
+          'disclosure.3.text':"המחירים המוצגים הם כפי שהופיעו בחנויות השותפות ב-28.12.2026 ועשויים להשתנות. כדאי לבדוק את המחיר הסופי בעמוד המוצר.",
+          'disclosure.4.title':"מה אנחנו לא עושים",
+          'disclosure.4.text':"אנחנו לא מציגים חנות לפני תוכנית השיווק אושרה, לא מפרסמים הנחה שאי אפשר לאשר ולא מציגים מוצר כטיפול. NAVA ו-Alchymist לא מוצגים כרגע כי התוכניות שלהם בהמתנה.",
+          'disclosure.note':"הערה על Mommycare: החנות פועלת בתוכנית מנויים; בקופה כדאי לבדוק אם ההזמנה חד-פעמית או מנוי לפני התשלום.",
+          'faq.kicker':"שאלות מהירות",
+          'faq.title':"לפני שבוחרים",
+          'faq.1.q':"קונים מ-Routineena?",
+          'faq.1.a':"לא. Routineena הוא מדף נבחר; כפתור הקנייה פותח את עמוד המוצר בחנות השותפה, ושם מתבצעת הקנייה.",
+          'faq.2.q':"המחיר זהה?",
+          'faq.2.a':"המחיר המוצג הוא מחיר המוצר בחנות השותפה בעת הבדיקה. המחירים והמבצעים עשויים להשתנות, ולכן כדאי להסתמך על המחיר בעמוד המוצר.",
+          'faq.3.q':"המוצרים מקוריים?",
+          'faq.3.a':"אנחנו בוחרים רק מבתי העסק הרשמיים השותפים ומקשרים לעמודים שלהם. לשאלות על מקוריות או אחריות, פנו לחנות השותפה.",
+          'faq.4.q':"איך בוחרים מוצרים?",
+          'faq.4.a':"אנחנו מחפשים מוצרים שחוזרים בשגרה, במחירים מגוונים וזמינים בבירור בחנות שותפה. אנחנו בודקים מחיר וזמינות ידנית מדי פעם.",
+          'foot.note':"האתר עשוי להכיל קישורים שיווקיים. <a href=\"#disclosure\">קראו את גילוי הנאות המלא</a>.",
+          'p.hyloren.name':"Hyloren — שמפו חומצה היאלורונית",
+          'p.hyloren.size':"500 מ״ל",
+          'p.hyloren.step':"זמן החפיפה",
+          'p.hyloren.desc':"שמפו ללא מלחים מבית Mon Platin לשיער חלק או יבש. פתיחה נקייה לשגרה, לפני המסכות והשמנים.",
+          'p.allinone.name':"Rosmarine — מסכה All-in-One ללא שטיפה",
+          'p.allinone.size':"250 מ״ל",
+          'p.allinone.step':"אחרי החפיפה",
+          'p.allinone.desc':"מסכה מזינה ללא שטיפה שמתירה קשרים, מטפלת בקצוות מפוצלים ומתאימה לפני חום. צעד קטן שמשנה את תחושת השיער.",
+          'p.ampoule.name':"Rosmarine — אמפולת קרטין (1 יח׳)",
+          'p.ampoule.size':"10 מ״ל",
+          'p.ampoule.step':"בוסט שבועי",
+          'p.ampoule.desc':"אמפולה אחת עשירה בקרטין לשיער יבש או פגום: בוסט קטן להוספה פעם בשבוע. הוראות השימוש בעמוד המוצר.",
+          'p.olaplex.name':"Olaplex — N°3 טיפול לשיער",
+          'p.olaplex.size':"100 מ״ל",
+          'p.olaplex.step':"לפני החפיפה · שבועי",
+          'p.olaplex.desc':"הטיפול הביתי של Olaplex: מורחים על שיער לח לפני החפיפה, פעם בשבוע לפי ההוראות. צעד נוסף לשיער שעבר צבע או חום.",
+          'p.moroccanoil.name':"Moroccanoil — מיני",
+          'p.moroccanoil.size':"10 מ״ל",
+          'p.moroccanoil.step':"נגיעת סיום",
+          'p.moroccanoil.desc':"שמן השיער המוכר במיני: טיפה על הקצוות או בן לוויה לנסיעה. המוצר הקטן במדף ודרך קלה להתנסות.",
+          'p.massage.name':"Mommycare — שמן עיסוי תינוקות",
+          'p.massage.size':"100 מ״ל",
+          'p.massage.step':"אחרי האמבט",
+          'p.massage.desc':"שמן עיסוי לתינוקות מבית Mommycare: מגע רגוע אחרי האמבט, חלק מקצב הערב. לשימוש חיצוני ולפי ההוראות.",
+          'p.diaper.name':"Mommycare — משחת החתלה קלנדולה קלאסיק",
+          'p.diaper.step':"בכל החתלה",
+          'p.diaper.desc':"משחת ההחתלה הקלאסית עם קלנדולה: חלק מכל החתלה, פשוטה לשימוש.",
+          'p.soap.name':"Mommycare — סבון קלנדולה לתינוק",
+          'p.soap.size':"400 מ״ל",
+          'p.soap.step':"זמן האמבט",
+          'p.soap.desc':"סבון נוזלי עם קלנדולה שמנקה בעדינות, לפי תיאור החנות. שלב האמבט בשגרת הערב.",
+          'p.jojoba.name':"Mommycare — ג׳ל הרגעה חוחובה",
+          'p.jojoba.size':"70 מ״ל",
+          'p.jojoba.step':"לפי הצורך",
+          'p.jojoba.desc':"ג׳ל קל עם חוחובה ואלוורה: מגע מרענן לעור שצריך קצת שקט אחרי עקיצה או שמש עדינה. מגיל שישה חודשים לפי החנות; לא לפנים.",
         }
       };
       var html=document.documentElement;
-      var langButtons=[...document.querySelectorAll('.lang-btn')];
-      var boxes=[...document.querySelectorAll('#checkItems input[type=checkbox]')];
-      var progressEl=document.getElementById('progress');
-      var currentLang='ar';
-      var saved={};
-      try{saved=JSON.parse(localStorage.getItem(storeKey)||'{}')}catch(e){}
+      var langButtons=[].slice.call(document.querySelectorAll('.lang-btn'));
+      var filterButtons=[].slice.call(document.querySelectorAll('.filter'));
+      var cards=[].slice.call(document.querySelectorAll('.product'));
 
-      function saveChecklist(){
-        boxes.forEach(function(b){saved[b.dataset.key]=b.checked});
-        try{localStorage.setItem(storeKey,JSON.stringify(saved))}catch(e){}
-      }
-      function updateProgress(){
-        var n=boxes.filter(function(b){return b.checked}).length;
-        var t=I18N[currentLang]['check.progress'];
-        progressEl.textContent=t.replace('{n}',n).replace('{total}',boxes.length);
-      }
-      boxes.forEach(function(b){
-        b.checked=!!saved[b.dataset.key];
-        b.addEventListener('change',function(){saveChecklist();updateProgress()});
-      });
       function setMeta(sel,val){
         var el=document.querySelector(sel);
         if(el){el.setAttribute('content',val)}
       }
       function applyLanguage(lang,persist){
         if(!I18N[lang]){lang='ar'}
-        currentLang=lang;
         var d=I18N[lang];
         html.lang=lang;
         html.dir=(lang==='en')?'ltr':'rtl';
@@ -924,16 +1325,9 @@
           var v=d[el.dataset.ariaKey];
           if(v){el.setAttribute('aria-label',v)}
         });
-        var label=document.getElementById('artLabel');
-        if(label){
-          label.textContent=d['art.label'];
-          label.setAttribute('font-family',lang==='en'?'DM Sans':(lang==='he'?'Heebo':'Tajawal'));
-          label.setAttribute('font-size',lang==='en'?'17':'18');
-        }
         langButtons.forEach(function(b){
           b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false');
         });
-        updateProgress();
         if(persist){try{localStorage.setItem(langKey,lang)}catch(e){}}
       }
       function syncUrl(lang){
@@ -943,11 +1337,24 @@
           history.replaceState(null,'',url.pathname+url.search+url.hash);
         }catch(e){}
       }
+      function applyFilter(f){
+        cards.forEach(function(c){
+          c.hidden=!(f==='all'||c.dataset.cat===f);
+        });
+      }
       langButtons.forEach(function(b){
         b.addEventListener('click',function(){
           var l=b.dataset.lang;
           applyLanguage(l,true);
           syncUrl(l);
+        });
+      });
+      filterButtons.forEach(function(b){
+        b.addEventListener('click',function(){
+          filterButtons.forEach(function(x){
+            x.setAttribute('aria-pressed',x===b?'true':'false');
+          });
+          applyFilter(b.dataset.filter);
         });
       });
       var initial='ar';
@@ -958,17 +1365,8 @@
         else if(s&&I18N[s]){initial=s}
       }catch(e){}
       applyLanguage(initial,true);
-
-      document.getElementById('printBtn').addEventListener('click',function(){window.print()});
-      document.getElementById('year').textContent=new Date().getFullYear();
-      if('IntersectionObserver' in window){
-        var io=new IntersectionObserver(function(entries){
-          entries.forEach(function(en){
-            if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}
-          });
-        },{threshold:.1});
-        document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-      }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+      var yearEl=document.getElementById('year');
+      if(yearEl){yearEl.textContent=String(new Date().getFullYear())}
     })();
   </script>
 </body>
