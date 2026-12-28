@@ -124,9 +124,10 @@
     .grid-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
     .product{background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:15px 15px 20px;display:flex;flex-direction:column;box-shadow:0 14px 34px rgba(32,56,45,.05);transition:transform .25s,box-shadow .25s;scroll-margin-top:84px}
     .product:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-    .product-media{position:relative;border-radius:20px;aspect-ratio:4/3.05;display:flex;align-items:center;justify-content:center;padding:8px 12px;margin-bottom:18px;overflow:hidden}
+    .product-media{position:relative;border-radius:20px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;margin-bottom:18px;overflow:hidden;background:#fff}
     .product-media:before{content:"";position:absolute;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.38);top:-70px;inset-inline-end:-60px}
     .product-media svg{position:relative;z-index:1;width:100%;height:100%;max-height:100%;display:block}
+    .product-media img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;display:block}
     .product-tags{position:absolute;z-index:2;top:11px;inset-inline:11px;display:flex;justify-content:space-between;gap:8px;pointer-events:none}
     .tag{font-size:11.5px;font-weight:700;letter-spacing:.01em;padding:5px 10px;border-radius:999px;background:rgba(255,252,247,.88);backdrop-filter:blur(6px);color:var(--forest);display:inline-flex;align-items:center;gap:5px;border:1px solid rgba(32,56,45,.06);line-height:1.3}
     .tag.aff{color:#8a4a31;background:rgba(255,246,238,.92)}
@@ -183,7 +184,7 @@
     .new-all:hover{background:var(--peach);color:var(--forest)}
     .new-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
     .fcard{background:var(--paper);color:var(--ink);border-radius:26px;padding:13px 13px 18px;display:flex;flex-direction:column;box-shadow:0 20px 44px rgba(0,0,0,.2)}
-    .fcard .product-media{aspect-ratio:4/3.1;margin-bottom:14px;border-radius:18px;padding:6px 10px}
+    .fcard .product-media{aspect-ratio:1/1;margin-bottom:14px;border-radius:18px}
     .fcard .product-tags{top:9px;inset-inline:9px}
     .fcard .product-tags .tag{font-size:10.5px;padding:4px 8px}
     .fcard .product-brand{font-size:10.5px;letter-spacing:.16em;margin-bottom:6px}
@@ -437,30 +438,7 @@
             <span class="tag" data-i18n="cat.hair">الشعر</span>
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="136" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="104" y="98" width="40" height="15" rx="7.5" fill="#16382E"/>
-      <rect x="74" y="102" width="36" height="9" rx="4.5" fill="#16382E"/>
-      <rect x="122" y="112" width="10" height="16" fill="#244C3F"/>
-      <rect x="106" y="126" width="36" height="14" rx="6" fill="#E3B263"/>
-      <rect x="82" y="138" width="84" height="120" rx="22" fill="#16382E"/>
-      <rect x="92" y="150" width="7" height="94" rx="3.5" fill="#F7F0E4" opacity=".12"/>
-      <rect x="96" y="164" width="56" height="78" rx="10" fill="#F7F0E4"/>
-      <circle cx="124" cy="190" r="13" fill="#DDE4D3"/>
-      <path d="M124 181 C116 184 114 190 115 196 C121 194 125 188 124 181 Z" fill="#16382E"/>
-      <rect x="105" y="212" width="38" height="4.5" rx="2.25" fill="#16382E" opacity=".75"/>
-      <rect x="110" y="222" width="28" height="3.5" rx="1.75" fill="#16382E" opacity=".3"/>
-      <rect x="228" y="198" width="112" height="60" rx="18" fill="#D26A4A"/>
-      <rect x="222" y="174" width="124" height="34" rx="13" fill="#16382E"/>
-      <rect x="232" y="181" width="46" height="5" rx="2.5" fill="#F7F0E4" opacity=".12"/>
-      <rect x="240" y="213" width="88" height="34" rx="8" fill="#F7F0E4"/>
-      <circle cx="284" cy="228" r="10" fill="#EDC4A9"/>
-      <path d="M284 221 C278 223 277 228 278 232 C282 231 285 226 284 221 Z" fill="#16382E"/>
-      <path d="M50.0 108.0 Q51.8 114.2 58.0 116.0 Q51.8 117.8 50.0 124.0 Q48.2 117.8 42.0 116.0 Q48.2 114.2 50.0 108.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M352.0 86.0 Q353.3 90.7 358.0 92.0 Q353.3 93.3 352.0 98.0 Q350.7 93.3 346.0 92.0 Q350.7 90.7 352.0 86.0 Z" fill="#E3B263" opacity="0.95"/>
-      <circle cx="356" cy="232" r="4" fill="#16382E" opacity=".16"/>
-          </svg>
+          <img class="product-photo" src="assets/products/haset.webp" alt="H.A — طقم شامبو وماسك الكيراتين بدون أملاح" data-alt-i18n="p.haset.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">H.A</span>
         <h3 class="fcard-name" data-i18n="p.haset.name">H.A — طقم شامبو وماسك الكيراتين بدون أملاح</h3>
@@ -478,24 +456,7 @@
             <span class="tag" data-i18n="cat.hair">الشعر</span>
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="72" ry="10" fill="#16382E" opacity=".10"/>
-      <rect x="176" y="58" width="48" height="40" rx="10" fill="#0F2A22"/>
-      <rect x="183" y="66" width="8" height="24" rx="4" fill="#F7F0E4" opacity=".10"/>
-      <rect x="188" y="94" width="24" height="14" fill="#0F2A22"/>
-      <rect x="160" y="106" width="80" height="152" rx="18" fill="#16382E"/>
-      <rect x="170" y="118" width="8" height="118" rx="4" fill="#F7F0E4" opacity=".12"/>
-      <rect x="172" y="128" width="56" height="106" rx="9" fill="#F7F0E4"/>
-      <text x="200" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#16382E">K18</text>
-      <rect x="184" y="180" width="32" height="2.5" rx="1.25" fill="#16382E" opacity=".55"/>
-      <text x="200" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="5.4" font-weight="700" letter-spacing="0.8" fill="#16382E">MOLECULAR</text>
-      <text x="200" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="5.4" font-weight="700" letter-spacing="0.8" fill="#16382E">REPAIR MASK</text>
-      <text x="200" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.4" font-weight="600" letter-spacing="1.2" fill="#16382E" opacity=".6">50 ML</text>
-      <path d="M96.0 133.0 Q98.0 140.0 105.0 142.0 Q98.0 144.0 96.0 151.0 Q94.0 144.0 87.0 142.0 Q94.0 140.0 96.0 133.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M304.0 95.0 Q305.5 100.5 311.0 102.0 Q305.5 103.5 304.0 109.0 Q302.5 103.5 297.0 102.0 Q302.5 100.5 304.0 95.0 Z" fill="#E3B263" opacity="0.95"/>
-      <circle cx="306" cy="212" r="5" fill="#16382E" opacity=".12"/>
-          </svg>
+          <img class="product-photo" src="assets/products/k18.webp" alt="K18 — ماسك الترميم الجزيئي" data-alt-i18n="p.k18.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">K18</span>
         <h3 class="fcard-name" data-i18n="p.k18.name">K18 — ماسك الترميم الجزيئي</h3>
@@ -513,26 +474,7 @@
             <span class="tag" data-i18n="cat.mom">الأم والطفل</span>
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="72" ry="10" fill="#16382E" opacity=".10"/>
-      <rect x="174" y="228" width="52" height="28" rx="9" fill="#16382E"/>
-      <rect x="162" y="96" width="76" height="140" rx="20" fill="#F7F0E4"/>
-      <rect x="162" y="96" width="76" height="140" rx="20" fill="none" stroke="#16382E" stroke-opacity=".12" stroke-width="2"/>
-      <rect x="170" y="84" width="60" height="14" rx="6" fill="#BFD0D0"/>
-      <rect x="174" y="124" width="52" height="90" rx="10" fill="#D7E4E2"/>
-      <g stroke="#16382E" stroke-width="2.2" stroke-linecap="round" opacity=".7">
-        <path d="M200 140 V172"/>
-        <path d="M185 148 L215 164"/>
-        <path d="M215 148 L185 164"/>
-      </g>
-      <circle cx="200" cy="156" r="3.2" fill="#16382E"/>
-      <rect x="185" y="196" width="30" height="4" rx="2" fill="#16382E" opacity=".6"/>
-      <rect x="190" y="205" width="20" height="3.5" rx="1.75" fill="#16382E" opacity=".3"/>
-      <path d="M104.0 111.0 Q106.0 118.0 113.0 120.0 Q106.0 122.0 104.0 129.0 Q102.0 122.0 95.0 120.0 Q102.0 118.0 104.0 111.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M300.0 91.0 Q301.5 96.5 307.0 98.0 Q301.5 99.5 300.0 105.0 Q298.5 99.5 293.0 98.0 Q298.5 96.5 300.0 91.0 Z" fill="#E3B263" opacity="0.95"/>
-      <circle cx="306" cy="214" r="5" fill="#7FA3A0" opacity=".6"/>
-          </svg>
+          <img class="product-photo" src="assets/products/drycream.webp" alt="Mommycare — كريم الأطفال للبشرة الجافة والبرد" data-alt-i18n="p.drycream.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOMMYCARE</span>
         <h3 class="fcard-name" data-i18n="p.drycream.name">Mommycare — كريم الأطفال للبشرة الجافة والبرد</h3>
@@ -550,24 +492,7 @@
             <span class="tag" data-i18n="cat.mom">الأم والطفل</span>
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="84" ry="10" fill="#16382E" opacity=".10"/>
-      <rect x="178" y="66" width="44" height="34" rx="10" fill="#16382E"/>
-      <rect x="184" y="73" width="7" height="18" rx="3.5" fill="#F7F0E4" opacity=".12"/>
-      <rect x="188" y="98" width="24" height="16" fill="#C98A3E"/>
-      <rect x="154" y="112" width="92" height="146" rx="28" fill="#E3B263"/>
-      <rect x="164" y="126" width="8" height="116" rx="4" fill="#FFFCF7" opacity=".3"/>
-      <rect x="168" y="142" width="64" height="80" rx="10" fill="#F7F0E4"/>
-      <circle cx="207.7" cy="170.1" r="4.8" fill="#E3B263"/><circle cx="202.1" cy="175.7" r="4.8" fill="#E3B263"/><circle cx="194.3" cy="173.7" r="4.8" fill="#E3B263"/><circle cx="192.3" cy="165.9" r="4.8" fill="#E3B263"/><circle cx="197.9" cy="160.3" r="4.8" fill="#E3B263"/><circle cx="205.7" cy="162.3" r="4.8" fill="#E3B263"/><circle cx="200.0" cy="168.0" r="4" fill="#D26A4A"/>
-      <rect x="180" y="198" width="40" height="4.5" rx="2.25" fill="#16382E" opacity=".7"/>
-      <rect x="186" y="208" width="28" height="3.5" rx="1.75" fill="#16382E" opacity=".28"/>
-      <circle cx="292" cy="112" r="10" fill="none" stroke="#E3B263" stroke-width="2.4" opacity=".85"/>
-      <circle cx="316" cy="84" r="5" fill="none" stroke="#D26A4A" stroke-width="2.2" opacity=".8"/>
-      <circle cx="312" cy="150" r="3.5" fill="#A8B99A" opacity=".8"/>
-      <path d="M108.0 107.0 Q110.0 114.0 117.0 116.0 Q110.0 118.0 108.0 125.0 Q106.0 118.0 99.0 116.0 Q106.0 114.0 108.0 107.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M286.0 190.0 Q287.3 194.7 292.0 196.0 Q287.3 197.3 286.0 202.0 Q284.7 197.3 280.0 196.0 Q284.7 194.7 286.0 190.0 Z" fill="#E3B263" opacity="0.95"/>
-          </svg>
+          <img class="product-photo" src="assets/products/bathoil.webp" alt="Mommycare — زيت حمّام الأطفال بالقطيفة" data-alt-i18n="p.bathoil.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOMMYCARE</span>
         <h3 class="fcard-name" data-i18n="p.bathoil.name">Mommycare — زيت حمّام الأطفال بالقطيفة</h3>
@@ -608,25 +533,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="86" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="176" y="58" width="48" height="18" rx="9" fill="#16382E"/>
-      <rect x="148" y="62" width="42" height="11" rx="5.5" fill="#16382E"/>
-      <rect x="196" y="76" width="12" height="20" fill="#244C3F"/>
-      <rect x="178" y="94" width="44" height="16" rx="7" fill="#E3B263"/>
-      <rect x="148" y="108" width="104" height="152" rx="26" fill="#16382E"/>
-      <rect x="160" y="122" width="9" height="116" rx="4.5" fill="#F7F0E4" opacity=".12"/>
-      <rect x="162" y="146" width="76" height="92" rx="12" fill="#F7F0E4"/>
-      <circle cx="200" cy="175" r="16" fill="#DDE4D3"/>
-      <path d="M200 164 C190 168 187 178 190 186 C198 183 202 174 200 164 Z" fill="#16382E"/>
-      <rect x="176" y="200" width="48" height="5" rx="2.5" fill="#16382E" opacity=".78"/>
-      <rect x="182" y="212" width="36" height="4" rx="2" fill="#16382E" opacity=".32"/>
-      <rect x="188" y="222" width="24" height="4" rx="2" fill="#16382E" opacity=".22"/>
-      <path d="M92.0 101.0 Q94.0 108.0 101.0 110.0 Q94.0 112.0 92.0 119.0 Q90.0 112.0 83.0 110.0 Q90.0 108.0 92.0 101.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M308.0 80.0 Q309.3 84.7 314.0 86.0 Q309.3 87.3 308.0 92.0 Q306.7 87.3 302.0 86.0 Q306.7 84.7 308.0 80.0 Z" fill="#E3B263" opacity="0.95"/>
-      <circle cx="310" cy="198" r="4" fill="#16382E" opacity=".16"/>
-          </svg>
+          <img class="product-photo" src="assets/products/hyloren.webp" alt="Hyloren — شامبو حمض الهيالورونيك" data-alt-i18n="p.hyloren.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MON PLATIN</span>
         <h3 class="product-name" data-i18n="p.hyloren.name">Hyloren — شامبو حمض الهيالورونيك</h3>
@@ -645,21 +552,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="92" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="126" y="150" width="148" height="104" rx="26" fill="#D26A4A"/>
-      <rect x="138" y="160" width="11" height="80" rx="5.5" fill="#F7F0E4" opacity=".16"/>
-      <rect x="118" y="104" width="164" height="56" rx="20" fill="#16382E"/>
-      <rect x="132" y="114" width="58" height="8" rx="4" fill="#F7F0E4" opacity=".12"/>
-      <rect x="150" y="176" width="100" height="64" rx="12" fill="#F7F0E4"/>
-      <circle cx="200" cy="198" r="14" fill="#EDC4A9"/>
-      <path d="M200 189 C192 192 190 199 191 205 C197 203 201 197 200 189 Z" fill="#16382E"/>
-      <rect x="170" y="220" width="60" height="4.5" rx="2.25" fill="#16382E" opacity=".75"/>
-      <rect x="180" y="230" width="40" height="4" rx="2" fill="#16382E" opacity=".28"/>
-      <path d="M302.0 114.0 Q303.8 120.2 310.0 122.0 Q303.8 123.8 302.0 130.0 Q300.2 123.8 294.0 122.0 Q300.2 120.2 302.0 114.0 Z" fill="#E3B263" opacity="0.9"/>
-      <path d="M96.0 184.0 Q97.3 188.7 102.0 190.0 Q97.3 191.3 96.0 196.0 Q94.7 191.3 90.0 190.0 Q94.7 188.7 96.0 184.0 Z" fill="#16382E" opacity="0.25"/>
-          </svg>
+          <img class="product-photo" src="assets/products/allinone.webp" alt="Rosmarine — ماسك All-in-One بدون شطف" data-alt-i18n="p.allinone.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">ROSMARINE</span>
         <h3 class="product-name" data-i18n="p.allinone.name">Rosmarine — ماسك All-in-One بدون شطف</h3>
@@ -678,22 +571,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="70" ry="10" fill="#16382E" opacity=".10"/>
-      <rect x="178" y="76" width="44" height="30" rx="9" fill="#16382E"/>
-      <rect x="184" y="82" width="7" height="18" rx="3.5" fill="#F7F0E4" opacity=".14"/>
-      <rect x="190" y="106" width="20" height="16" fill="#EAD7BB"/>
-      <rect x="174" y="120" width="52" height="136" rx="20" fill="#F3E5D0"/>
-      <rect x="174" y="120" width="52" height="136" rx="20" fill="none" stroke="#16382E" stroke-opacity=".28" stroke-width="2"/>
-      <path d="M180 190 h40 v42 a16 16 0 0 1 -16 16 h-8 a16 16 0 0 1 -16 -16 z" fill="#D26A4A"/>
-      <rect x="183" y="132" width="7" height="92" rx="3.5" fill="#FFFCF7" opacity=".72"/>
-      <rect x="187" y="144" width="26" height="26" rx="6" fill="#F7F0E4" opacity=".92"/>
-      <path d="M200 151 C194 154 193 160 194 165 C199 163 201 158 200 151 Z" fill="#16382E"/>
-      <path d="M122.0 131.0 Q124.0 138.0 131.0 140.0 Q124.0 142.0 122.0 149.0 Q120.0 142.0 113.0 140.0 Q120.0 138.0 122.0 131.0 Z" fill="#E3B263" opacity="0.92"/>
-      <path d="M292.0 85.0 Q293.5 90.5 299.0 92.0 Q293.5 93.5 292.0 99.0 Q290.5 93.5 285.0 92.0 Q290.5 90.5 292.0 85.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <circle cx="296" cy="210" r="5" fill="#16382E" opacity=".12"/>
-          </svg>
+          <img class="product-photo" src="assets/products/ampoule.webp" alt="Rosmarine — أمبولات كيراتين (1×)" data-alt-i18n="p.ampoule.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">ROSMARINE</span>
         <h3 class="product-name" data-i18n="p.ampoule.name">Rosmarine — أمبولات كيراتين (1×)</h3>
@@ -712,20 +590,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="84" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="176" y="64" width="48" height="46" rx="11" fill="#0F2A22"/>
-      <rect x="183" y="72" width="8" height="30" rx="4" fill="#F7F0E4" opacity=".10"/>
-      <rect x="188" y="108" width="24" height="12" fill="#0F2A22"/>
-      <rect x="150" y="118" width="100" height="142" rx="24" fill="#16382E"/>
-      <rect x="164" y="134" width="72" height="94" rx="12" fill="#F7F0E4"/>
-      <circle cx="200" cy="161" r="16" fill="#DDE4D3"/>
-      <path d="M200 150 C208 155 209 165 206 172 C199 169 197 161 200 150 Z" fill="#16382E"/>
-      <text x="200" y="215" text-anchor="middle" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#16382E">N°3</text>
-      <path d="M94.0 141.0 Q96.0 148.0 103.0 150.0 Q96.0 152.0 94.0 159.0 Q92.0 152.0 85.0 150.0 Q92.0 148.0 94.0 141.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M306.0 207.0 Q307.5 212.5 313.0 214.0 Q307.5 215.5 306.0 221.0 Q304.5 215.5 299.0 214.0 Q304.5 212.5 306.0 207.0 Z" fill="#E3B263" opacity="0.95"/>
-          </svg>
+          <img class="product-photo" src="assets/products/olaplex.webp" alt="Olaplex — N°3 Hair Perfector" data-alt-i18n="p.olaplex.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">OLAPLEX</span>
         <h3 class="product-name" data-i18n="p.olaplex.name">Olaplex — N°3 Hair Perfector</h3>
@@ -744,26 +609,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="88" ry="11" fill="#16382E" opacity=".10"/>
-      <g opacity=".45" transform="translate(13 88) scale(.66)">
-        <rect x="176" y="64" width="48" height="34" rx="10" fill="#E3B263"/>
-        <rect x="188" y="96" width="24" height="16" fill="#C98A3E"/>
-        <rect x="162" y="110" width="76" height="148" rx="20" fill="#C98A3E"/>
-      </g>
-      <rect x="176" y="62" width="48" height="36" rx="10" fill="#E3B263"/>
-      <rect x="183" y="70" width="8" height="20" rx="4" fill="#FFFCF7" opacity=".35"/>
-      <rect x="188" y="98" width="24" height="16" fill="#C98A3E"/>
-      <rect x="162" y="112" width="76" height="146" rx="22" fill="#C98A3E"/>
-      <rect x="172" y="126" width="8" height="102" rx="4" fill="#FFFCF7" opacity=".24"/>
-      <rect x="172" y="148" width="56" height="78" rx="9" fill="#F7F0E4"/>
-      <path d="M200 162 C190 168 187 178 191 186 C199 183 203 172 200 162 Z" fill="#16382E"/>
-      <rect x="184" y="198" width="32" height="4" rx="2" fill="#16382E" opacity=".7"/>
-      <rect x="188" y="208" width="24" height="4" rx="2" fill="#16382E" opacity=".28"/>
-      <path d="M310.0 80.0 Q311.8 86.2 318.0 88.0 Q311.8 89.8 310.0 96.0 Q308.2 89.8 302.0 88.0 Q308.2 86.2 310.0 80.0 Z" fill="#E3B263" opacity="0.95"/>
-      <path d="M92.0 115.0 Q93.5 120.5 99.0 122.0 Q93.5 123.5 92.0 129.0 Q90.5 123.5 85.0 122.0 Q90.5 120.5 92.0 115.0 Z" fill="#D26A4A" opacity="0.8"/>
-          </svg>
+          <img class="product-photo" src="assets/products/moroccanoil.webp" alt="Moroccanoil — Mini" data-alt-i18n="p.moroccanoil.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOROCCANOIL</span>
         <h3 class="product-name" data-i18n="p.moroccanoil.name">Moroccanoil — Mini</h3>
@@ -782,22 +628,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="90" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="182" y="62" width="44" height="16" rx="8" fill="#16382E"/>
-      <rect x="150" y="66" width="42" height="10" rx="5" fill="#16382E"/>
-      <rect x="196" y="76" width="12" height="20" fill="#244C3F"/>
-      <rect x="178" y="94" width="44" height="16" rx="7" fill="#E3B263"/>
-      <rect x="148" y="108" width="108" height="150" rx="34" fill="#E9BFA3"/>
-      <rect x="160" y="122" width="9" height="114" rx="4.5" fill="#FFFCF7" opacity=".35"/>
-      <circle cx="200" cy="178" r="30" fill="#F7F0E4"/>
-      <path d="M200 160 C190 174 186 180 186 188 A14 14 0 0 0 214 188 C214 180 210 174 200 160 Z" fill="#16382E"/>
-      <rect x="186" y="220" width="28" height="4" rx="2" fill="#16382E" opacity=".3"/>
-      <path d="M94.0 107.0 Q96.0 114.0 103.0 116.0 Q96.0 118.0 94.0 125.0 Q92.0 118.0 85.0 116.0 Q92.0 114.0 94.0 107.0 Z" fill="#E3B263" opacity="0.9"/>
-      <path d="M306.0 89.0 Q307.5 94.5 313.0 96.0 Q307.5 97.5 306.0 103.0 Q304.5 97.5 299.0 96.0 Q304.5 94.5 306.0 89.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <circle cx="304" cy="204" r="5" fill="#A8B99A" opacity=".9"/>
-          </svg>
+          <img class="product-photo" src="assets/products/massage.webp" alt="Mommycare — زيت تدليك الأطفال" data-alt-i18n="p.massage.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOMMYCARE</span>
         <h3 class="product-name" data-i18n="p.massage.name">Mommycare — زيت تدليك الأطفال</h3>
@@ -816,19 +647,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="92" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="128" y="150" width="144" height="102" rx="26" fill="#F7F0E4"/>
-      <rect x="128" y="150" width="144" height="102" rx="26" fill="none" stroke="#16382E" stroke-opacity=".12" stroke-width="2"/>
-      <rect x="120" y="106" width="160" height="54" rx="20" fill="#E3B263"/>
-      <rect x="134" y="116" width="58" height="8" rx="4" fill="#FFFCF7" opacity=".35"/>
-      <rect x="156" y="170" width="88" height="66" rx="12" fill="#DDE4D3"/>
-      <circle cx="208.2" cy="202.2" r="5.2" fill="#E3B263"/><circle cx="202.2" cy="208.2" r="5.2" fill="#E3B263"/><circle cx="194.0" cy="206.0" r="5.2" fill="#E3B263"/><circle cx="191.8" cy="197.8" r="5.2" fill="#E3B263"/><circle cx="197.8" cy="191.8" r="5.2" fill="#E3B263"/><circle cx="206.0" cy="194.0" r="5.2" fill="#E3B263"/><circle cx="200.0" cy="200.0" r="4.5" fill="#D26A4A"/>
-      <rect x="176" y="224" width="48" height="4" rx="2" fill="#16382E" opacity=".55"/>
-      <path d="M302.0 120.0 Q303.8 126.2 310.0 128.0 Q303.8 129.8 302.0 136.0 Q300.2 129.8 294.0 128.0 Q300.2 126.2 302.0 120.0 Z" fill="#16382E" opacity="0.22"/>
-      <path d="M94.0 145.0 Q95.5 150.5 101.0 152.0 Q95.5 153.5 94.0 159.0 Q92.5 153.5 87.0 152.0 Q92.5 150.5 94.0 145.0 Z" fill="#E3B263" opacity="0.95"/>
-          </svg>
+          <img class="product-photo" src="assets/products/diaper.webp" alt="Mommycare — كريم الحفّاض بالقطيفة" data-alt-i18n="p.diaper.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOMMYCARE</span>
         <h3 class="product-name" data-i18n="p.diaper.name">Mommycare — كريم الحفّاض بالقطيفة</h3>
@@ -847,24 +666,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="90" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="182" y="58" width="44" height="16" rx="8" fill="#16382E"/>
-      <rect x="152" y="62" width="40" height="10" rx="5" fill="#16382E"/>
-      <rect x="196" y="72" width="12" height="22" fill="#244C3F"/>
-      <rect x="176" y="92" width="48" height="16" rx="7" fill="#16382E"/>
-      <rect x="146" y="106" width="112" height="152" rx="32" fill="#A8B99A"/>
-      <rect x="158" y="120" width="9" height="116" rx="4.5" fill="#FFFCF7" opacity=".3"/>
-      <rect x="166" y="144" width="72" height="88" rx="12" fill="#F7F0E4"/>
-      <circle cx="207.7" cy="174.1" r="4.8" fill="#E3B263"/><circle cx="202.1" cy="179.7" r="4.8" fill="#E3B263"/><circle cx="194.3" cy="177.7" r="4.8" fill="#E3B263"/><circle cx="192.3" cy="169.9" r="4.8" fill="#E3B263"/><circle cx="197.9" cy="164.3" r="4.8" fill="#E3B263"/><circle cx="205.7" cy="166.3" r="4.8" fill="#E3B263"/><circle cx="200.0" cy="172.0" r="4" fill="#D26A4A"/>
-      <rect x="172" y="200" width="60" height="5" rx="2.5" fill="#16382E" opacity=".75"/>
-      <rect x="180" y="212" width="44" height="4" rx="2" fill="#16382E" opacity=".3"/>
-      <rect x="187" y="222" width="30" height="4" rx="2" fill="#16382E" opacity=".2"/>
-      <path d="M94.0 99.0 Q96.0 106.0 103.0 108.0 Q96.0 110.0 94.0 117.0 Q92.0 110.0 85.0 108.0 Q92.0 106.0 94.0 99.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <circle cx="306" cy="196" r="5" fill="#E3B263" opacity=".95"/>
-      <path d="M300.0 78.0 Q301.3 82.7 306.0 84.0 Q301.3 85.3 300.0 90.0 Q298.7 85.3 294.0 84.0 Q298.7 82.7 300.0 78.0 Z" fill="#16382E" opacity="0.2"/>
-          </svg>
+          <img class="product-photo" src="assets/products/soap.webp" alt="Mommycare — صابون الأطفال بالقطيفة" data-alt-i18n="p.soap.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOMMYCARE</span>
         <h3 class="product-name" data-i18n="p.soap.name">Mommycare — صابون الأطفال بالقطيفة</h3>
@@ -883,22 +685,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="80" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="170" y="76" width="60" height="14" rx="6" fill="#D4B267"/>
-      <rect x="160" y="86" width="80" height="142" rx="22" fill="#E3B263"/>
-      <rect x="170" y="100" width="8" height="100" rx="4" fill="#FFFCF7" opacity=".28"/>
-      <rect x="172" y="134" width="56" height="76" rx="10" fill="#F7F0E4"/>
-      <circle cx="200" cy="160" r="15" fill="#DDE4D3"/>
-      <path d="M200 150 C192 153 190 160 191 166 C197 164 201 158 200 150 Z" fill="#16382E"/>
-      <rect x="184" y="186" width="32" height="4" rx="2" fill="#16382E" opacity=".65"/>
-      <rect x="188" y="196" width="24" height="4" rx="2" fill="#16382E" opacity=".28"/>
-      <rect x="172" y="222" width="56" height="30" rx="9" fill="#16382E"/>
-      <path d="M100.0 107.0 Q102.0 114.0 109.0 116.0 Q102.0 118.0 100.0 125.0 Q98.0 118.0 91.0 116.0 Q98.0 114.0 100.0 107.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M300.0 85.0 Q301.5 90.5 307.0 92.0 Q301.5 93.5 300.0 99.0 Q298.5 93.5 293.0 92.0 Q298.5 90.5 300.0 85.0 Z" fill="#E3B263" opacity="0.95"/>
-      <circle cx="304" cy="206" r="5" fill="#A8B99A" opacity=".9"/>
-          </svg>
+          <img class="product-photo" src="assets/products/jojoba.webp" alt="Mommycare — جلّ الجوجوبا المهدّئ" data-alt-i18n="p.jojoba.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOMMYCARE</span>
         <h3 class="product-name" data-i18n="p.jojoba.name">Mommycare — جلّ الجوجوبا المهدّئ</h3>
@@ -917,30 +704,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           <span class="new-pill" data-i18n="tag.new">جديد</span>
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="136" ry="11" fill="#16382E" opacity=".10"/>
-      <rect x="104" y="98" width="40" height="15" rx="7.5" fill="#16382E"/>
-      <rect x="74" y="102" width="36" height="9" rx="4.5" fill="#16382E"/>
-      <rect x="122" y="112" width="10" height="16" fill="#244C3F"/>
-      <rect x="106" y="126" width="36" height="14" rx="6" fill="#E3B263"/>
-      <rect x="82" y="138" width="84" height="120" rx="22" fill="#16382E"/>
-      <rect x="92" y="150" width="7" height="94" rx="3.5" fill="#F7F0E4" opacity=".12"/>
-      <rect x="96" y="164" width="56" height="78" rx="10" fill="#F7F0E4"/>
-      <circle cx="124" cy="190" r="13" fill="#DDE4D3"/>
-      <path d="M124 181 C116 184 114 190 115 196 C121 194 125 188 124 181 Z" fill="#16382E"/>
-      <rect x="105" y="212" width="38" height="4.5" rx="2.25" fill="#16382E" opacity=".75"/>
-      <rect x="110" y="222" width="28" height="3.5" rx="1.75" fill="#16382E" opacity=".3"/>
-      <rect x="228" y="198" width="112" height="60" rx="18" fill="#D26A4A"/>
-      <rect x="222" y="174" width="124" height="34" rx="13" fill="#16382E"/>
-      <rect x="232" y="181" width="46" height="5" rx="2.5" fill="#F7F0E4" opacity=".12"/>
-      <rect x="240" y="213" width="88" height="34" rx="8" fill="#F7F0E4"/>
-      <circle cx="284" cy="228" r="10" fill="#EDC4A9"/>
-      <path d="M284 221 C278 223 277 228 278 232 C282 231 285 226 284 221 Z" fill="#16382E"/>
-      <path d="M50.0 108.0 Q51.8 114.2 58.0 116.0 Q51.8 117.8 50.0 124.0 Q48.2 117.8 42.0 116.0 Q48.2 114.2 50.0 108.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M352.0 86.0 Q353.3 90.7 358.0 92.0 Q353.3 93.3 352.0 98.0 Q350.7 93.3 346.0 92.0 Q350.7 90.7 352.0 86.0 Z" fill="#E3B263" opacity="0.95"/>
-      <circle cx="356" cy="232" r="4" fill="#16382E" opacity=".16"/>
-          </svg>
+          <img class="product-photo" src="assets/products/haset.webp" alt="H.A — طقم شامبو وماسك الكيراتين بدون أملاح" data-alt-i18n="p.haset.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">H.A</span>
         <h3 class="product-name" data-i18n="p.haset.name">H.A — طقم شامبو وماسك الكيراتين بدون أملاح</h3>
@@ -959,24 +723,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           <span class="new-pill" data-i18n="tag.new">جديد</span>
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="72" ry="10" fill="#16382E" opacity=".10"/>
-      <rect x="176" y="58" width="48" height="40" rx="10" fill="#0F2A22"/>
-      <rect x="183" y="66" width="8" height="24" rx="4" fill="#F7F0E4" opacity=".10"/>
-      <rect x="188" y="94" width="24" height="14" fill="#0F2A22"/>
-      <rect x="160" y="106" width="80" height="152" rx="18" fill="#16382E"/>
-      <rect x="170" y="118" width="8" height="118" rx="4" fill="#F7F0E4" opacity=".12"/>
-      <rect x="172" y="128" width="56" height="106" rx="9" fill="#F7F0E4"/>
-      <text x="200" y="166" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#16382E">K18</text>
-      <rect x="184" y="180" width="32" height="2.5" rx="1.25" fill="#16382E" opacity=".55"/>
-      <text x="200" y="196" text-anchor="middle" font-family="Arial, sans-serif" font-size="5.4" font-weight="700" letter-spacing="0.8" fill="#16382E">MOLECULAR</text>
-      <text x="200" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="5.4" font-weight="700" letter-spacing="0.8" fill="#16382E">REPAIR MASK</text>
-      <text x="200" y="224" text-anchor="middle" font-family="Arial, sans-serif" font-size="6.4" font-weight="600" letter-spacing="1.2" fill="#16382E" opacity=".6">50 ML</text>
-      <path d="M96.0 133.0 Q98.0 140.0 105.0 142.0 Q98.0 144.0 96.0 151.0 Q94.0 144.0 87.0 142.0 Q94.0 140.0 96.0 133.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M304.0 95.0 Q305.5 100.5 311.0 102.0 Q305.5 103.5 304.0 109.0 Q302.5 103.5 297.0 102.0 Q302.5 100.5 304.0 95.0 Z" fill="#E3B263" opacity="0.95"/>
-      <circle cx="306" cy="212" r="5" fill="#16382E" opacity=".12"/>
-          </svg>
+          <img class="product-photo" src="assets/products/k18.webp" alt="K18 — ماسك الترميم الجزيئي" data-alt-i18n="p.k18.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">K18</span>
         <h3 class="product-name" data-i18n="p.k18.name">K18 — ماسك الترميم الجزيئي</h3>
@@ -995,26 +742,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           <span class="new-pill" data-i18n="tag.new">جديد</span>
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="72" ry="10" fill="#16382E" opacity=".10"/>
-      <rect x="174" y="228" width="52" height="28" rx="9" fill="#16382E"/>
-      <rect x="162" y="96" width="76" height="140" rx="20" fill="#F7F0E4"/>
-      <rect x="162" y="96" width="76" height="140" rx="20" fill="none" stroke="#16382E" stroke-opacity=".12" stroke-width="2"/>
-      <rect x="170" y="84" width="60" height="14" rx="6" fill="#BFD0D0"/>
-      <rect x="174" y="124" width="52" height="90" rx="10" fill="#D7E4E2"/>
-      <g stroke="#16382E" stroke-width="2.2" stroke-linecap="round" opacity=".7">
-        <path d="M200 140 V172"/>
-        <path d="M185 148 L215 164"/>
-        <path d="M215 148 L185 164"/>
-      </g>
-      <circle cx="200" cy="156" r="3.2" fill="#16382E"/>
-      <rect x="185" y="196" width="30" height="4" rx="2" fill="#16382E" opacity=".6"/>
-      <rect x="190" y="205" width="20" height="3.5" rx="1.75" fill="#16382E" opacity=".3"/>
-      <path d="M104.0 111.0 Q106.0 118.0 113.0 120.0 Q106.0 122.0 104.0 129.0 Q102.0 122.0 95.0 120.0 Q102.0 118.0 104.0 111.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M300.0 91.0 Q301.5 96.5 307.0 98.0 Q301.5 99.5 300.0 105.0 Q298.5 99.5 293.0 98.0 Q298.5 96.5 300.0 91.0 Z" fill="#E3B263" opacity="0.95"/>
-      <circle cx="306" cy="214" r="5" fill="#7FA3A0" opacity=".6"/>
-          </svg>
+          <img class="product-photo" src="assets/products/drycream.webp" alt="Mommycare — كريم الأطفال للبشرة الجافة والبرد" data-alt-i18n="p.drycream.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOMMYCARE</span>
         <h3 class="product-name" data-i18n="p.drycream.name">Mommycare — كريم الأطفال للبشرة الجافة والبرد</h3>
@@ -1033,24 +761,7 @@
             <span class="tag aff"><span class="dot" aria-hidden="true"></span><span data-i18n="sponsored">رابط عمولة</span></span>
           </div>
           <span class="new-pill" data-i18n="tag.new">جديد</span>
-          <svg viewBox="0 0 400 300" aria-hidden="true" focusable="false">
-            
-      <ellipse cx="200" cy="268" rx="84" ry="10" fill="#16382E" opacity=".10"/>
-      <rect x="178" y="66" width="44" height="34" rx="10" fill="#16382E"/>
-      <rect x="184" y="73" width="7" height="18" rx="3.5" fill="#F7F0E4" opacity=".12"/>
-      <rect x="188" y="98" width="24" height="16" fill="#C98A3E"/>
-      <rect x="154" y="112" width="92" height="146" rx="28" fill="#E3B263"/>
-      <rect x="164" y="126" width="8" height="116" rx="4" fill="#FFFCF7" opacity=".3"/>
-      <rect x="168" y="142" width="64" height="80" rx="10" fill="#F7F0E4"/>
-      <circle cx="207.7" cy="170.1" r="4.8" fill="#E3B263"/><circle cx="202.1" cy="175.7" r="4.8" fill="#E3B263"/><circle cx="194.3" cy="173.7" r="4.8" fill="#E3B263"/><circle cx="192.3" cy="165.9" r="4.8" fill="#E3B263"/><circle cx="197.9" cy="160.3" r="4.8" fill="#E3B263"/><circle cx="205.7" cy="162.3" r="4.8" fill="#E3B263"/><circle cx="200.0" cy="168.0" r="4" fill="#D26A4A"/>
-      <rect x="180" y="198" width="40" height="4.5" rx="2.25" fill="#16382E" opacity=".7"/>
-      <rect x="186" y="208" width="28" height="3.5" rx="1.75" fill="#16382E" opacity=".28"/>
-      <circle cx="292" cy="112" r="10" fill="none" stroke="#E3B263" stroke-width="2.4" opacity=".85"/>
-      <circle cx="316" cy="84" r="5" fill="none" stroke="#D26A4A" stroke-width="2.2" opacity=".8"/>
-      <circle cx="312" cy="150" r="3.5" fill="#A8B99A" opacity=".8"/>
-      <path d="M108.0 107.0 Q110.0 114.0 117.0 116.0 Q110.0 118.0 108.0 125.0 Q106.0 118.0 99.0 116.0 Q106.0 114.0 108.0 107.0 Z" fill="#D26A4A" opacity="0.85"/>
-      <path d="M286.0 190.0 Q287.3 194.7 292.0 196.0 Q287.3 197.3 286.0 202.0 Q284.7 197.3 280.0 196.0 Q284.7 194.7 286.0 190.0 Z" fill="#E3B263" opacity="0.95"/>
-          </svg>
+          <img class="product-photo" src="assets/products/bathoil.webp" alt="Mommycare — زيت حمّام الأطفال بالقطيفة" data-alt-i18n="p.bathoil.name" width="1000" height="1000" loading="eager" decoding="async">
         </div>
         <span class="product-brand">MOMMYCARE</span>
         <h3 class="product-name" data-i18n="p.bathoil.name">Mommycare — زيت حمّام الأطفال بالقطيفة</h3>
@@ -1789,6 +1500,10 @@
         document.querySelectorAll('[data-aria-key]').forEach(function(el){
           var v=d[el.dataset.ariaKey];
           if(v){el.setAttribute('aria-label',v)}
+        });
+        document.querySelectorAll('[data-alt-i18n]').forEach(function(el){
+          var v=d[el.dataset.altI18n];
+          if(v){el.setAttribute('alt',v)}
         });
         langButtons.forEach(function(b){
           b.setAttribute('aria-pressed',b.dataset.lang===lang?'true':'false');
