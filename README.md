@@ -4,9 +4,9 @@
 
 - الملف الرئيسي: `site/index.html`
 - الأصول: `site/assets/logo-mark.svg` و`site/assets/og-cover.png`
-- رابط مؤقت يعمل الآن (العربية افتراضياً): `https://rawcdn.githack.com/SD9905/routineena/972bd1a32a67e4d8e48f0c2c5bd5357f602fa915/site/index.html`
-- النسخة الإنجليزية: `https://rawcdn.githack.com/SD9905/routineena/972bd1a32a67e4d8e48f0c2c5bd5357f602fa915/site/index.html?lang=en`
-- النسخة العبرية: `https://rawcdn.githack.com/SD9905/routineena/972bd1a32a67e4d8e48f0c2c5bd5357f602fa915/site/index.html?lang=he`
+- رابط مؤقت يعمل الآن (العربية افتراضياً): `https://rawcdn.githack.com/SD9905/routineena/4f6510843635c643316018119dc809ef5bc1d961/site/index.html`
+- النسخة الإنجليزية: `https://rawcdn.githack.com/SD9905/routineena/4f6510843635c643316018119dc809ef5bc1d961/site/index.html?lang=en`
+- النسخة العبرية: `https://rawcdn.githack.com/SD9905/routineena/4f6510843635c643316018119dc809ef5bc1d961/site/index.html?lang=he`
 - رابط GitHub Pages الرسمي بعد التفعيل: `https://sd9905.github.io/routineena/`
 - تحتوي الصفحة على: تعريف بالهوية، اختيارات الشهر، قائمة إعادة تعبئة محلية، إفصاح واضح، وروابط التواصل.
 - الروابط التابعة تُضاف لاحقاً في بطاقات «اختيارات الشهر» بعد الموافقة على برنامج iHerb عبر Impact.
@@ -33,8 +33,8 @@
 | Mommycare | زيت مساج للأطفال 100 مل | 10–15% ضمن حملات عبر Affiracle |
 
 - الأسعار والتوفر تم التحقق منها في 27‏/12‏/2026؛ راجع التاريخ عند كل تحديث.
-- **الروابط الحالية مباشرة وليست روابط عمولة**، ولم يُنشأ حساب Affiracle بعد. نص الصفحة يوضح ذلك.
-- بعد الموافقة على البرامج تُستبدل الروابط بروابط التتبع وتُحدَّث الملاحظة أسفل القسم. لا تنشري روابط عمولة قبل الموافقة.
+- **الحالة (28‏/12‏/2026):** حساب Affiracle نشط. **Lashantel مفعّل** برابط عمولة مُعلَّم؛ روابط NAVA وAlchymist وMommycare ما زالت مباشرة لأن طلباتها معلّقة. نص الصفحة في اللغات الثلاث يوضح أن بعض الروابط عمولة وبعضها مباشر.
+- بعد الموافقة على أي برنامج معلّق تُستبدل روابطه بروابط التتبع وتُحدَّث الملاحظة أسفل القسم. لا تنشري روابط عمولة قبل الموافقة.
 - التفاصيل الكاملة والأسعار والمنتجات وما استُبعد من متاجر: [docs/israeli-affiliates.md](docs/israeli-affiliates.md).
 
 ## ملاحظات
