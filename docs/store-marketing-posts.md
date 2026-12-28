@@ -11,9 +11,9 @@
 
 الصور بقياس **1080×1350 (4:5)** بهوية Routineena (الأخضر الداكن، الكريمي، الطيني، الذهبي، خطوط Fraunces وDM Sans). نصوص الصور بالإنجليزية (أسماء المنتجات والأسعار)، أما الكابشنات فمجهّزة بالعربية والعبرية والإنجليزية — تُستخدم نسخة واحدة لكل نشر.
 
-**روابط المتجر في الكابشنات** تشير إلى commit الموقع الحالي `baa68a1`:
+**روابط المتجر في الكابشنات** تشير إلى commit الموقع الحالي `a239b20`:
 
-- الأساس: `https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html`
+- الأساس: `https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html`
 - مع اللغات والمرساة: `?lang=ar|he|en` ثم `#store` أو `#p-haset` / `#p-k18` / `#p-drycream` / `#p-bathoil`.
 
 > RawCDN قد يعرض صفحة «One more step» قبل الموقع؛ هذا طبيعي. إن أردت رابطاً أنظف لاحقاً ففعّل GitHub Pages.
@@ -87,7 +87,7 @@
 
 إفصاح: قد نربح عمولة عند الشراء عبر روابط المتجر دون تكلفة إضافية عليك. #إعلان #Routineena
 
-المتجر: https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=ar#store
+المتجر: https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=ar#store
 ```
 
 ### העברית
@@ -106,7 +106,7 @@
 
 גילוי נאות: אנחנו עשויים לקבל עמלה מקנייה דרך קישורי החנות, בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-החנות: https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=he#store
+החנות: https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=he#store
 ```
 
 ### English
@@ -125,7 +125,7 @@ Prices are as of 28 Dec 2026 and can change; purchase, payment and shipping happ
 
 Disclosure: we may earn a commission when you buy through our store links, at no extra cost to you. #ad #Routineena
 
-The store: https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=en#store
+The store: https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=en#store
 ```
 
 ---
@@ -145,7 +145,7 @@ The store: https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866
 
 إفصاح: قد نربح عمولة دون تكلفة إضافية عليك. #إعلان #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=ar#p-haset
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=ar#p-haset
 ```
 
 ### העברית
@@ -159,7 +159,7 @@ https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad
 
 גילוי נאות: אנחנו עשויים לקבל עמלה בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=he#p-haset
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=he#p-haset
 ```
 
 ### English
@@ -173,7 +173,7 @@ Via Lashantel. Link on the store page.
 
 Disclosure: we may earn a commission at no extra cost to you. #ad #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=en#p-haset
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=en#p-haset
 ```
 
 ---
@@ -192,7 +192,7 @@ K18 — ماسك بدون شطف على شعر نظيف ورطب: اتركيه 4
 
 إفصاح: قد نربح عمولة دون تكلفة إضافية عليك. #إعلان #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=ar#p-k18
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=ar#p-k18
 ```
 
 ### העברית
@@ -205,7 +205,7 @@ K18 — מסכה ללא שטיפה על שיער נקי ולח: להמתין 4 �
 
 גילוי נאות: אנחנו עשויים לקבל עמלה בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=he#p-k18
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=he#p-k18
 ```
 
 ### English
@@ -218,7 +218,7 @@ The winter step for hair that has seen colour or heat. Via Lashantel.
 
 Disclosure: we may earn a commission at no extra cost to you. #ad #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=en#p-k18
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=en#p-k18
 ```
 
 ---
@@ -238,7 +238,7 @@ https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad
 
 إفصاح: قد نربح عمولة دون تكلفة إضافية عليك. #إعلان #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=ar#p-drycream
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=ar#p-drycream
 ```
 
 ### העברית
@@ -252,7 +252,7 @@ https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad
 
 גילוי נאות: אנחנו עשויים לקבל עמלה בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=he#p-drycream
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=he#p-drycream
 ```
 
 ### English
@@ -266,7 +266,7 @@ Note: the store runs a subscription programme — check whether your order is on
 
 Disclosure: we may earn a commission at no extra cost to you. #ad #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=en#p-drycream
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=en#p-drycream
 ```
 
 ---
@@ -286,7 +286,7 @@ https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad
 
 إفصاح: قد نربح عمولة دون تكلفة إضافية عليك. #إعلان #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=ar#p-bathoil
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=ar#p-bathoil
 ```
 
 ### העברית
@@ -300,7 +300,7 @@ https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad
 
 גילוי נאות: אנחנו עשויים לקבל עמלה בלי תוספת מחיר לכם. #פרסומת #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=he#p-bathoil
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=he#p-bathoil
 ```
 
 ### English
@@ -314,7 +314,7 @@ Note: the store runs a subscription programme — check the order type before pa
 
 Disclosure: we may earn a commission at no extra cost to you. #ad #Routineena
 
-https://rawcdn.githack.com/SD9905/routineena/baa68a1ed83a5b530d5ad866cd094f2b1ad60581/site/index.html?lang=en#p-bathoil
+https://rawcdn.githack.com/SD9905/routineena/a239b2021975559b5322bbf14be07f645451380a/site/index.html?lang=en#p-bathoil
 ```
 
 ---
